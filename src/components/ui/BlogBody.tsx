@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import type { BlogBodyItem } from "@/data/blog";
 
 const LINK_PATTERN = /\[([^\]]+)\]\(([^)]+)\)/g;
@@ -103,6 +104,25 @@ export default function BlogBody({ body }: { body: BlogBodyItem[] }) {
                 </table>
                 {item.caption && (
                   <figcaption className="mt-3 text-sm text-stone">{inline(item.caption)}</figcaption>
+                )}
+              </figure>
+            );
+
+          case "figure":
+            return (
+              <figure key={i} className="!mt-8 -mx-4 sm:mx-0">
+                <Image
+                  src={item.src}
+                  alt={item.alt}
+                  width={item.width}
+                  height={item.height}
+                  sizes="(max-width: 768px) 100vw, 768px"
+                  className="h-auto w-full rounded-2xl border border-stone/15"
+                />
+                {item.caption && (
+                  <figcaption className="mt-3 px-4 text-sm text-stone sm:px-0">
+                    {inline(item.caption)}
+                  </figcaption>
                 )}
               </figure>
             );
