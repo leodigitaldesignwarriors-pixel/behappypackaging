@@ -1,0 +1,1177 @@
+// Blog content.
+// A body item is either a plain string (rendered as a paragraph) or a typed block.
+// Inline links use [label](/href) syntax and are parsed by <BlogBody />.
+
+export type BlogBlock =
+  | { type: "h2"; text: string }
+  | { type: "p"; text: string }
+  | { type: "list"; items: string[]; ordered?: boolean }
+  | { type: "table"; head: string[]; rows: string[][]; caption?: string }
+  | { type: "figure"; src: string; alt: string; width: number; height: number; caption?: string }
+  | { type: "faq"; items: { q: string; a: string }[] };
+
+export type BlogBodyItem = string | BlogBlock;
+
+export interface BlogPost {
+  slug: string;
+  title: string;
+  excerpt: string;
+  date: string;
+  category: string;
+  author: string;
+  body: BlogBodyItem[];
+}
+
+export const blogPosts: BlogPost[] = [
+  {
+    slug: "rigid-boxes-dallas",
+    title: "Custom Rigid Boxes in Dallas: Styles, Costs and Lead Times",
+    excerpt:
+      "Which closure style fits your product, what actually drives the unit price, and when the clock really starts on a quoted lead time.",
+    date: "2026-12-01",
+    category: "Rigid Boxes",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "Most brands in Dallas who ask us about rigid boxes are really asking three questions: which style fits the product, what it will cost at the quantity they can afford, and whether it will arrive before their launch date. This guide answers all three." },
+      { type: "p", text: "Rigid boxes are the heaviest-feeling packaging you can buy — the setup box used for fragrance, jewellery, premium spirits, candle sets and gifting. They also cost two to four times what a folding carton costs, take longer to make, and carry minimums that stop a lot of small brands in their tracks. Knowing that in advance is the difference between a launch that ships on time and a quote that sits unanswered in your inbox for three weeks." },
+      { type: "p", text: "We make rigid boxes for DFW brands at a 300-unit minimum per design, printed in our own facility. What follows is how the product actually works, and what to send us so your first quote is a number you can act on." },
+
+      { type: "h2", text: "What makes a box rigid" },
+      { type: "p", text: "A rigid box is built, not folded. The structure is a thick greyboard core — usually 1.5mm to 3mm — cut into panels, taped at the corners, then wrapped by hand in a printed paper sheet. That is why it holds its shape out of the carton, why the walls do not flex when you pick it up, and why it costs what it costs." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/rigid-box-anatomy.png",
+        alt: "Exploded view of a rigid box: printed wrap, greyboard lid, greyboard base and insert",
+        width: 1600,
+        height: 900,
+      },
+      { type: "p", text: "Compare that to the two alternatives:" },
+      {
+        type: "list",
+        items: [
+          "Folding cartons are printed on a single sheet of thin paperboard, die-cut and creased, then shipped flat. They pop open at your end. Cheapest to make, cheapest to ship, lowest perceived value.",
+          "Corrugated has a fluted layer sandwiched between liners. It is built to survive transit, not to look expensive. This is your mailer box and your shipper.",
+          "Rigid arrives assembled and takes up full volume in the freight. You are paying for the greyboard, the hand assembly, and the shipping of air.",
+        ],
+      },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/box-construction-compared.png",
+        alt: "Edge-on comparison of folding carton, corrugated and rigid box construction with relative unit costs",
+        width: 1600,
+        height: 900,
+      },
+      { type: "p", text: "The upgrade is worth paying for when the box is part of the product experience rather than a container for it — when the customer keeps it, photographs it, or gives it to someone else. A $14 candle in a rigid box is usually a mistake. A $90 fragrance set in a folding carton usually is too. Our [comparison of folding carton, corrugated and rigid](/blog/folding-carton-vs-corrugated-vs-rigid) covers where each one earns its place." },
+      { type: "p", text: "One honest note: rigid boxes are the least recyclable of the three. The greyboard and the wrap are different materials bonded together, and a laminated wrap makes it worse. If curbside recyclability is a brand promise you have made publicly, read our piece on [sustainable packaging materials](/blog/sustainable-packaging-materials-explained) before you commit to rigid." },
+
+      { type: "h2", text: "The four closure styles" },
+      { type: "p", text: "Nearly every rigid box you have handled is one of four styles. The choice drives cost, assembly time and how the box behaves on camera." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/closure-styles.png",
+        alt: "The four rigid box closure styles: lid and base, magnetic flip-top, drawer slide and book-fold",
+        width: 1600,
+        height: 1080,
+      },
+      {
+        type: "table",
+        head: ["Style", "How it opens", "Best for", "Relative cost"],
+        rows: [
+          ["Lid and base (two-piece)", "Lift-off telescoping lid", "Apparel, candle sets, gifting, anything with an insert tray", "Lowest"],
+          ["Magnetic flip-top", "Hinged front-flap lid with concealed magnets", "Fragrance, jewellery, electronics, PR and influencer kits", "Highest"],
+          ["Drawer or slide", "Sleeve with a pull-out tray", "Chocolate, small-format beauty, tea and spice sets", "Middle"],
+          ["Book-fold", "Hinged cover that opens like a hardcover book", "Sample kits, press kits, multi-SKU sets", "Middle to high"],
+        ],
+      },
+      { type: "p", text: "Lid and base is the workhorse. There is no hardware, no hinge and no ribbon to align, so it is the fastest to assemble and the cheapest to quote. It is also the easiest to get right on a first run. If your budget is tight, start here." },
+      { type: "p", text: "Magnetic flip-top is what people picture when they say \"luxury box\". The cost comes from the magnets themselves, the extra scoring to form the hinge, and the hand work to seat each magnet square. Expect it to be the most expensive style per unit by a clear margin. It is also the most satisfying to open, which is why beauty and fragrance brands keep paying for it." },
+      { type: "p", text: "Drawer boxes read as considered rather than expensive. The trade-off is tolerance: the tray has to slide freely when the box is cold and still feel snug, which makes the dieline fussier than it looks. Build in a sample round." },
+      { type: "p", text: "Book-fold gives you the largest printable interior of the four. If your packaging has to carry copy, instructions or a story inside the lid, this is the style that earns its cost." },
+      { type: "p", text: "For how these choices play out in a specific category, see [rigid boxes for Dallas beauty and fragrance brands](/blog/rigid-boxes-dallas-beauty-brands)." },
+
+      { type: "h2", text: "What rigid boxes cost" },
+      { type: "p", text: "Nobody can quote a rigid box from a photograph. Six things move the number, and they move it a lot." },
+      {
+        type: "table",
+        head: ["Variable", "Why it moves the price"],
+        rows: [
+          ["Finished size", "Bigger boxes eat more greyboard and more wrap sheet, and fewer wraps fit on a parent sheet"],
+          ["Greyboard thickness", "2mm feels substantially better than 1.5mm and costs more per box"],
+          ["Wrap stock", "Uncoated fine paper, textured stock and specialty wraps sit well above standard coated"],
+          ["Finishes", "Foil, embossing and spot UV are each a separate pass with its own setup"],
+          ["Inserts", "A moulded pulp or foam insert can cost as much as the box around it"],
+          ["Quantity", "300 units carries the same tooling and setup as 1,000, spread across a third of the boxes"],
+        ],
+      },
+      { type: "p", text: "Two of those deserve a note. Tooling is one-time: the cutting die for the greyboard, the die for the wrap, and the printing plates are paid once and reused on every reorder of that design. On a 300-unit first run, tooling can be a meaningful slice of your unit price. On the reorder, it is gone. This is why your second order of the same box is cheaper than your first, and why changing the dieline between runs resets that saving." },
+      { type: "p", text: "Hand assembly does not get cheaper with volume the way printing does. A rigid box is wrapped by a person. Printing 1,000 wraps costs barely more than printing 300 once the plates exist, but assembling 1,000 boxes costs roughly three times assembling 300. That is the reason rigid unit prices fall less steeply with quantity than folding carton prices do." },
+      { type: "p", text: "As a rough shape: a simple lid-and-base box in a standard wrap with no insert sits at the bottom of the range, and a magnetic-close box in a textured wrap with foil and a moulded insert can sit three to four times higher per unit at the same quantity. For the full breakdown of how a quote is built, see our [custom box pricing guide](/blog/custom-box-pricing-guide)." },
+
+      { type: "h2", text: "Lead times" },
+      { type: "p", text: "The single most common packaging delay has nothing to do with the factory. It is the three weeks a brand spends getting its own artwork signed off while believing the clock is already running." },
+      { type: "p", text: "Here is the honest sequence, and who holds the ball at each stage:" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Quote and spec — a few days. You send dimensions and a reference; we come back with a price and a dieline.",
+          "Artwork on the dieline — you hold this. A day if your designer is ready, three weeks if the brand guidelines are still being argued about.",
+          "Digital proof — 1 to 2 days. We lay your artwork onto the structure and show you exactly what prints where.",
+          "Printed sample, if you want one — about a week, plus shipping to you, plus however long you take to approve it.",
+          "Production — this is the number most suppliers quote as \"lead time\". Print, finish, die-cut, assemble.",
+          "Freight to DFW — our standard window is 12–15 days door to door from final artwork approval.",
+        ],
+      },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/rigid-box-lead-time.png",
+        alt: "Rigid box production timeline showing where a quoted 15-day lead time actually starts",
+        width: 1600,
+        height: 820,
+      },
+      { type: "p", text: "Ask any supplier, us included, when their clock starts. If a quote says \"15 days\" it almost always means working days from final artwork approval, not from the day you paid your deposit. Those are very different dates on a launch calendar." },
+      { type: "p", text: "What actually makes jobs slip, in order of how often we see it: artwork that arrives without bleed or outlined fonts; a colour the brand expects to match a Pantone chip that was never specified in the file; a product dimension that changes after the dieline is cut; and approval sitting with someone who is on holiday." },
+      { type: "p", text: "The fix is unglamorous. Decide your deadline backwards from the launch date, add two weeks of slack you do not tell your own team about, and get the printed sample approved by whoever has final say — not by whoever is managing the project. If you do not have print-ready files, add about a week for our [design service](/design-services)." },
+
+      { type: "h2", text: "Artwork and approval" },
+      { type: "p", text: "We send you a dieline — a flat template with the panels, fold lines, bleed and safe area marked. Your designer places artwork onto it. Everything downstream depends on that file being right." },
+      { type: "p", text: "What we need in a print-ready file:" },
+      {
+        type: "list",
+        items: [
+          "Vector artwork, with all fonts outlined or the font files supplied",
+          "3mm bleed past every trimmed edge, and nothing critical inside 5mm of a fold or edge",
+          "Spot colours named as Pantone references, not left as CMYK builds you hope will match",
+          "Images at 300dpi at final size — not a 72dpi web asset scaled up",
+          "Foil, emboss and spot UV supplied as separate solid-black layers, so we know exactly where each pass goes",
+        ],
+      },
+      { type: "p", text: "On colour, one thing worth being blunt about. A digital proof on your screen tells you about layout and position. It tells you almost nothing reliable about colour, because your monitor is backlit and emitting light while a printed box is reflecting it. If an exact colour match matters — and for beauty, fragrance and anything with a brand-critical shade, it does — order the [printed sample](/samples). It is the cheapest insurance in the whole process." },
+      { type: "p", text: "Approval is a gate, not a formality. Once you sign off the printed sample, we print. If something was wrong in the file you approved, the run is still wrong, and a reprint costs the full run again. Read the proof slowly, check the barcode scans, check every claim and net weight on the panel, and have someone who did not write the copy read it." },
+
+      { type: "h2", text: "Wrap stock, inserts and finishes" },
+      { type: "p", text: "The wrap is the printed paper bonded to the greyboard, and it is the entire tactile impression of the box. Standard coated stock prints the widest colour gamut and costs least. Uncoated fine papers feel more expensive and mute your colours — a trade most premium brands accept happily. Textured and specialty stocks feel best of all and restrict what you can print on them, because fine detail and large solid blocks both struggle on a textured surface." },
+      { type: "p", text: "If you are using a dark solid colour across the whole box, ask for a sample. Dark solids on rigid boxes show every handling mark, and a matte dark wrap will pick up fingerprints in a way that looks fine in the factory and tired on a shelf." },
+      { type: "p", text: "The insert does two jobs: it stops the product moving in transit, and it stages the product for the moment the lid comes off. Three common options:" },
+      {
+        type: "list",
+        items: [
+          "Foam — best protection and the snuggest hold, worst sustainability story, and it looks cheap unless it is covered",
+          "Moulded pulp — recyclable, increasingly the default for beauty, and it requires its own tooling with its own minimum",
+          "Card platforms and fitments — cheapest, fully recyclable, and perfectly adequate for anything that is not fragile",
+        ],
+      },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/rigid-box-inserts.png",
+        alt: "Foam, moulded pulp and card platform inserts for rigid boxes compared",
+        width: 1600,
+        height: 820,
+      },
+      { type: "p", text: "A mistake we see constantly: the insert is specified last, after the box dimensions are already locked. Do it the other way round. Measure the product, design the [box insert](/products/box-inserts), then size the box to the insert. A box sized first and an insert forced in afterwards is how you end up with a product that rattles." },
+      { type: "p", text: "Each finish is a separate production pass with its own setup cost, so three finishes on one box is three setups. Soft-touch lamination gives the velvety feel and kills glare, which most changes how a box photographs. Foil stamping gives metallic shine no ink can reproduce — best on a logo, not on body copy. Embossing and debossing are felt before they are seen. Spot UV gives gloss over matte, for contrast without colour." },
+      { type: "p", text: "Restraint reads as expensive. One finish used confidently beats four competing for attention. If you are designing for camera — and for most D2C brands, the box's main job is being photographed — see [designing an unboxing experience](/blog/unboxing-design-tips)." },
+
+      { type: "h2", text: "The minimum order: 300 units" },
+      { type: "p", text: "Most rigid box suppliers quote a 1,000-unit minimum, per design. If you are launching one SKU and you have no idea how it will sell, that is a large bet on a box." },
+      { type: "p", text: "Our minimum is 300 units per design. The reason most factories will not go that low is straightforward: the tooling, the plate setup and the press make-ready cost the same whether you run 300 or 1,000, and the hand assembly line has to be set up and staffed either way. At 300 units, the setup is spread thinner, so the unit price is higher. The factory would rather fill the slot with a bigger job." },
+      { type: "p", text: "What changes at 300 is the unit price, not the quality. Same greyboard, same wrap, same finishes, same assembly. You pay more per box and less in total, and you find out whether the SKU sells before committing to four figures of inventory." },
+      { type: "p", text: "Five ways to make a short run work economically:" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Share a size across SKUs. One dieline, one set of tooling, different printed wraps. Three variants at 300 each is 900 units of assembly against one tooling bill.",
+          "Cut a finish, not the stock. Dropping the foil saves a whole pass. Dropping to thinner greyboard saves pennies and costs you the feel you bought rigid for.",
+          "Print a shared base, vary the sleeve. The expensive structural piece stays identical; the cheap printed piece carries the variation.",
+          "Right-size the dieline. A box 15mm smaller in each dimension can change how many wraps fit on a parent sheet. Ask us to check the sheet yield before you lock dimensions.",
+          "Plan the reorder at the same time. Tooling is already paid. If you expect to reorder, say so — it changes how we set the job up.",
+        ],
+      },
+      { type: "p", text: "And the honest counter-case: if you have sold through a previous run, your dimensions are settled and your artwork is final, order 1,000. The per-unit saving is real and you are no longer guessing. The 300-unit run is for the launch, not forever. More on this in [how Dallas brands order 300 instead of 1,000](/blog/rigid-box-minimums-dallas)." },
+
+      { type: "h2", text: "Choosing a supplier in Dallas and DFW" },
+      { type: "p", text: "A fair question to put to us directly: does it matter whether your packaging supplier is in Dallas? For rigid boxes, less than you would think — with two real exceptions." },
+      { type: "p", text: "Where a local DFW supplier genuinely wins:" },
+      {
+        type: "list",
+        items: [
+          "You need it in two weeks and are willing to pay for it. Domestic production and a truck beat any overseas lead time, every time.",
+          "You want to stand in a room and handle board stocks and wrap swatches before deciding.",
+          "Your volumes are small enough that freight is a large share of landed cost, and a short drive beats a container.",
+        ],
+      },
+      { type: "p", text: "Where it makes little difference: everything else. Artwork moves as a file. Proofs are a PDF. A printed sample goes in a courier bag. We print in our own facility in Lahore and ship to DFW, which is how the 300-unit minimum and the pricing work at all — and for a launch planned six to eight weeks out, the lead time difference stops mattering." },
+      { type: "p", text: "What matters far more than a supplier's zip code is whether they do their own printing. A broker takes your file, marks up a factory's quote and forwards your questions. You can usually tell within two emails: ask which production steps happen under their own roof. A factory answers specifically. A broker answers vaguely." },
+      { type: "p", text: "Before you commit, work through [the seven questions to ask a packaging company](/blog/choosing-a-packaging-company-dallas) — minimums per design versus per order, when the turnaround clock starts, proofing and sample costs, certifications, and what happens if the run comes back wrong." },
+
+      { type: "h2", text: "A spec checklist for your quote request" },
+      { type: "p", text: "Send these nine things and you will get a real number back the same week instead of a conversation that takes three." },
+      {
+        type: "list",
+        items: [
+          "Product dimensions in mm, including the tallest point — not the box size you guessed",
+          "Closure style — lid and base, magnetic, drawer, or book-fold (or tell us the use case and let us recommend)",
+          "Quantity, and whether that is per design or across designs",
+          "Number of designs sharing the same size",
+          "Wrap preference — coated, uncoated, textured, or \"show me options\"",
+          "Finishes you want, in priority order, so we can tell you what each one adds",
+          "Insert requirement — what has to be held, and whether it is fragile",
+          "In-hand date, and whether that is a hard launch date or a target",
+          "Reference photo of a box you like, even a competitor's — this communicates more than a paragraph",
+        ],
+      },
+      { type: "p", text: "If you do not have dimensions yet, send the product. We can measure it and design the box around it. The [quote form](/get-a-quote) collects exactly these fields." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the minimum order for custom rigid boxes?",
+            a: "Most suppliers start at 1,000 units per design. Ours is 300 per design. Below roughly 250 units, the setup costs dominate so heavily that a rigid box stops making commercial sense — at that point a well-finished folding carton with a good insert is usually the better buy.",
+          },
+          {
+            q: "Why are rigid boxes so much more expensive than folding cartons?",
+            a: "Three reasons, in order of weight: they are assembled by hand rather than by machine, they use several times more board, and they ship assembled so you pay freight on empty volume. A rigid box typically lands at two to four times the per-unit cost of a comparable folding carton.",
+          },
+          {
+            q: "How long do custom rigid boxes take?",
+            a: "Our production and delivery window is 12–15 days door to door from final artwork approval. Budget six to eight weeks from first enquiry to boxes on your shelf once you add artwork, proofing and one printed sample round — artwork is usually the longest single stage, because it sits with you.",
+          },
+          {
+            q: "Can I get a sample before ordering?",
+            a: "Yes, and you should. A structural sample shows you the build and the fit. A printed sample shows you colour, finish and how your artwork actually lands on the panels. Printed samples are $99 for small-format boxes. For anything colour-critical, the printed sample is not optional — a screen proof cannot tell you what the ink will do.",
+          },
+          {
+            q: "Do you design the box, or only print what I send?",
+            a: "We design. If you have a dieline and print-ready artwork, we will print it. If you have a product and a rough idea, we will measure it, build the structure and design the artwork. Design turnaround is about a week.",
+          },
+          {
+            q: "What is the thickest greyboard you offer?",
+            a: "Common rigid construction runs 1.5mm to 3mm. Heavier than 3mm is possible and rarely worth it — the added weight costs you in freight and the perceived quality gain flattens out above about 2.5mm.",
+          },
+          {
+            q: "Are rigid boxes recyclable?",
+            a: "Partly. The greyboard and the paper wrap are both paper-based, but they are bonded together, and most curbside programs are not set up to separate them. A laminated wrap makes it harder still. If recyclability is central to your brand, an uncoated or water-based-varnish wrap is a meaningful improvement over a plastic lamination.",
+          },
+          {
+            q: "Do you work with brands outside Dallas?",
+            a: "Yes. Dallas and DFW are where most of our rigid box clients are, but the process is the same wherever you ship. We deliver to the USA, UK and Canada.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "rigid-boxes-dallas-beauty-brands",
+    title: "Rigid Boxes for Dallas Beauty and Fragrance Brands: Closures, Inserts and Finishes",
+    excerpt:
+      "Which closure suits which beauty SKU, how to spec an insert for glass, which finishes survive a ring light, and how to get a colour match you can trust.",
+    date: "2026-12-01",
+    category: "Rigid Boxes",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "A beauty box has three jobs, and most briefs we receive account for one of them." },
+      { type: "p", text: "It has to hold up on a shelf or a counter, next to competitors who have spent more than you have. It has to get a glass bottle from a warehouse to a doorstep without a single chip. And it has to photograph — on your product page, in a creator's unboxing video, on the customer's own feed. Those three jobs pull in different directions. The finish that looks richest under store lighting can be the one that throws glare on camera. The insert that protects best is the one that looks cheapest when the lid comes off." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/beauty-box-three-jobs.png",
+        alt: "The three jobs of a beauty box: shelf presence, transit protection and photographing well on camera",
+        width: 1600,
+        height: 860,
+      },
+      { type: "p", text: "This guide is about resolving those trade-offs for beauty and fragrance specifically: which closure suits which kind of SKU, how to spec an insert for glass, which finishes survive a camera, and how to get a colour match you can trust before you commit to a run." },
+      { type: "p", text: "We make rigid boxes for beauty and fragrance brands at a 300-unit minimum per design, printed in our own facility. If you want the general grounding first — styles, costs, lead times — start with [custom rigid boxes in Dallas](/blog/rigid-boxes-dallas)." },
+
+      { type: "h2", text: "What beauty asks of a box that other categories don't" },
+      { type: "p", text: "If you have ordered packaging for apparel or a food product before, beauty will surprise you in five places." },
+      { type: "p", text: "Glass is unforgiving. A fragrance bottle, a serum dropper, a glass jar — these do not survive a loose fit. Apparel tolerates a box 10mm too big. A 50ml bottle in a cavity 3mm too wide will arrive with a chipped shoulder often enough to hurt your margin. Transit protection is a structural requirement here, not a nice-to-have." },
+      { type: "p", text: "Droppers and pumps add height you forget to measure. The most common dimension error we see in beauty is a brand measuring the bottle and not the bottle with its dropper assembly seated. Measure the tallest point of the product as it will actually sit in the box." },
+      { type: "p", text: "Shade ranges multiply your SKUs fast. A foundation in twelve shades is twelve printed designs if each carries its own shade name and swatch. That is the single biggest cost driver in beauty packaging, and the one with the most room to be designed around." },
+      { type: "p", text: "Your box colour has to agree with your product colour. Nobody checks whether a cereal carton matches the cereal. Customers absolutely notice when a blush box is a different pink from the blush. This is why colour matching gets its own section below." },
+      { type: "p", text: "Gifting season compresses everything. A large share of beauty and fragrance volume moves in Q4, which means the whole industry is ordering packaging in the same three months. Lead times stretch. If you are launching for holiday, your artwork needs to be final by late summer, not late autumn." },
+
+      { type: "h2", text: "Choosing a closure for a beauty SKU" },
+      { type: "p", text: "The closure decides how the product is revealed, how well it travels, and a large share of what the box costs." },
+      {
+        type: "table",
+        head: ["Product", "Closure that usually wins", "Why"],
+        rows: [
+          ["Fragrance, 30–100ml", "Magnetic flip-top", "The hinge holds the reveal open on camera while both hands are free"],
+          ["Serum or dropper skincare", "Lid and base, or drawer", "Tall narrow products need a deep cavity; a lift-off lid gives the cleanest access"],
+          ["Palettes and compacts", "Book-fold", "Flat and wide; the hinged cover matches the product's own form"],
+          ["Gift and discovery sets", "Lid and base with a tray insert", "Multiple cavities need a full-area reveal, and it keeps the cost down across many units"],
+          ["PR and influencer kits", "Magnetic flip-top", "These exist to be filmed; this is the one place the premium is always worth it"],
+          ["Refills and repeat purchases", "Folding carton, not rigid", "A box the customer buys monthly does not need to be kept"],
+        ],
+      },
+      { type: "p", text: "Two notes worth more than the table. A magnetic close is the most filmed moment in beauty packaging, and the most expensive to build. The cost is in the magnets, the extra scoring for the hinge, and the hand work to seat each magnet square. If your budget only stretches to one premium element across a range, put it on the hero SKU and the PR kit, and run lid-and-base for everything else. A range does not need to be uniform; it needs to be coherent." },
+      { type: "p", text: "Drawer boxes are harder than they look for beauty. A tray holding a heavy glass bottle wants to slide open in transit. It needs either a deliberate friction fit or a retention feature, and the tolerance for that is tight enough that it is worth a structural sample before you commit. Budget the extra week." },
+
+      { type: "h2", text: "Inserts are not an accessory" },
+      { type: "p", text: "In most categories the insert is a detail. In beauty it is half the engineering, and it should be designed before the box, not after." },
+      { type: "p", text: "The order that works: measure the product at its tallest and widest as it will sit, design the insert around it, then size the box to the insert. The order that produces rattling boxes and chipped bottles: pick box dimensions you like, then try to make an insert fit." },
+      { type: "p", text: "Foam gives the snuggest hold and the best protection, which matters for heavy glass. Two caveats. Bare foam looks cheap the moment the lid lifts, so it needs a covering or a card facing if the customer will see it. And it is the weakest sustainability story of the three, which is an awkward position for a category where most brands are making environmental claims on the panel." },
+      { type: "p", text: "Moulded pulp has become the default for prestige skincare, and deservedly. It is recyclable, it holds a contoured shape well, and it photographs as considered rather than cheap. The catch is that it needs its own tooling with its own minimum, separate from the box tooling. On a 300-unit first run, that tooling can be a real share of the cost. Ask for it to be quoted as a separate line so you can see it." },
+      { type: "p", text: "Card platforms and fitments are the cheapest, fully recyclable, and genuinely adequate for anything that is not fragile — palettes, compacts, sachets, tubes, most colour cosmetics. For a glass fragrance bottle they are usually not enough on their own. Our [box insert](/products/box-inserts) page covers the materials in more detail." },
+      { type: "p", text: "One detail specific to this category: if your product is a dropper bottle, the insert has to hold the bottle, not the dropper. A cavity sized to grip the neck puts load on the dropper assembly every time the box is handled, and droppers loosen. Grip the body." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/dropper-insert-grip.png",
+        alt: "Correct and incorrect insert cavity design for a glass dropper bottle in a rigid box",
+        width: 1600,
+        height: 820,
+      },
+
+      { type: "h2", text: "Finishes that photograph" },
+      { type: "p", text: "For most beauty brands the box's single largest job is being on camera — your own product shots, creator content, customer posts. Finishes behave differently on camera than they do in your hand, and that is worth designing around." },
+      { type: "p", text: "Soft-touch lamination is the finish that most improves how a box photographs, because it kills glare. A glossy box under a ring light produces a hot white blowout exactly where your logo is. Soft-touch absorbs it. It also gives the velvety hand-feel that reads as expensive in an unboxing video where the viewer cannot touch anything." },
+      { type: "p", text: "Foil stamping gives a metallic shine no ink can reproduce, and it is the one finish that genuinely sparkles on video as the box moves. Use it on a logo or a single rule. Foiled body copy is hard to read and harder to photograph." },
+      { type: "p", text: "Embossing and debossing are felt before they are seen, which makes them the least camera-dependent choice. A debossed logo under soft-touch is a combination that works in almost every beauty context — subtle in a photo, obvious in the hand." },
+      { type: "p", text: "Spot UV gives gloss over matte: contrast without adding a colour. It photographs as a pattern that appears and disappears as the box turns, which is why it works well in video and can be invisible in a flat product shot." },
+      { type: "p", text: "Two warnings from production. First, dark solid colours show everything. A matte black or deep navy box picks up fingerprints, scuffs and handling marks that look fine leaving the factory and tired on a shelf. If your brand is built on a dark box, specify a scuff-resistant lamination and ask to see a sample that has been handled, not one fresh from the press." },
+      { type: "p", text: "Second, each finish is a separate production pass with its own setup. Three finishes means three setups in your unit price. Restraint is not only a design virtue here; one finish used confidently costs less and usually looks better than four competing for attention. See [designing an unboxing experience](/blog/unboxing-design-tips) for how this plays out on camera." },
+
+      { type: "h2", text: "Colour matching and the printed sample" },
+      { type: "p", text: "This is the section beauty brands most often skip and most often regret." },
+      { type: "p", text: "A screen proof cannot tell you about colour. Your monitor emits light; a printed box reflects it. A digital proof is excellent for checking layout, position, type size and whether the barcode landed in the right place. It is close to useless as a colour decision. Approving a shade from a PDF is how a blush box arrives a visibly different pink from the blush." },
+      { type: "p", text: "Name your colours as Pantone references, not CMYK builds. A four-colour build is mixed from process inks and shifts with press conditions, stock and coating. A spot Pantone is a pre-mixed ink that hits the same target every run — including your reorder in eight months, which is when a drifted colour becomes obvious sitting next to the first batch on a shelf. Spot colours cost more per run. For a brand shade that defines you, they are worth it." },
+      { type: "p", text: "The substrate changes the colour. The same ink prints differently on coated, uncoated and textured stock. Uncoated papers absorb ink and mute everything by a noticeable degree — a trade many premium brands accept deliberately, but you should accept it knowingly rather than discover it. If you are switching stock between runs, treat the colour as unproven again." },
+      { type: "p", text: "Lamination shifts it again. Soft-touch in particular slightly darkens and desaturates what is underneath. If your sample was approved unlaminated and the production run is laminated, those are two different colours." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/colour-drift.png",
+        alt: "Four stages where a brand colour drifts between screen proof and printed beauty box",
+        width: 1600,
+        height: 800,
+      },
+      { type: "p", text: "So: order the [printed sample](/samples), on the actual stock, with the actual lamination. Check it in daylight and under the lighting your product will actually sit in. Hold it against the physical product. For anything colour-critical in this category — which is most things — a printed sample is the cheapest insurance in the entire process, and the only approval that means anything." },
+
+      { type: "h2", text: "Three things to get right before artwork goes to print" },
+      { type: "p", text: "Once you approve the sample, we print. If something was wrong in the file you approved, the run is still wrong, and a reprint costs the full run again. These are the three that catch beauty brands." },
+      { type: "p", text: "1. The regulatory panel. Cosmetics carry obligations that apparel and gifting do not: the ingredient listing in descending order, net contents, the responsible party's name and address, and any warnings your formulation requires. Rules differ by market, and a box printed for one market may not be compliant in another. We print what you supply — the content of that panel is yours to verify, ideally with someone who does this professionally rather than whoever wrote the marketing copy." },
+      { type: "p", text: "2. The barcode. Check that it scans, from the printed sample, not from the PDF. Two things break barcodes on rigid boxes: insufficient contrast when the code is placed on a dark or metallic background, and placing it across a fold or too close to a wrapped edge where the paper curves. Keep it flat, keep it dark on light, and scan the physical sample before you sign." },
+      { type: "p", text: "3. The dieline, after the insert is settled. Every panel's artwork is positioned relative to a dieline, and the dieline follows the box dimensions, which follow the insert, which follows the product. If the insert changes after artwork is placed, the artwork moves. Lock the structure, then design onto it — not in parallel." },
+      { type: "p", text: "One more that is not a file issue: get the approval from whoever actually has final say. The most expensive delays we see are samples sitting with a project manager while the founder, who will have opinions, is on holiday." },
+
+      { type: "h2", text: "Minimums and launch volume" },
+      { type: "p", text: "Most rigid box suppliers quote 1,000 units per design. For a beauty brand that is a particularly bad fit, because beauty launches in ranges. Six shades at 1,000 each is 6,000 boxes of a product nobody has bought yet." },
+      { type: "p", text: "Our minimum is 300 units per design. The quality is identical at that quantity — same greyboard, same wrap, same finishes, same hand assembly. What changes is the unit price, because tooling and press setup cost the same whether you run 300 or 1,000 and get spread across fewer boxes." },
+      { type: "p", text: "Four ways beauty brands specifically make small runs work:" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "One structure across the whole range. If every shade uses the same box size, you pay for the dieline and the cutting die once, and only the printed wrap changes between variants. This is the single biggest saving available to a shade range.",
+          "A neutral box and a variable sticker or belly band. The rigid box prints once in a single design; the shade name and swatch live on an applied label. Twelve shades become one box order plus a cheap label order. Many prestige brands do exactly this.",
+          "Put the premium on the hero. Magnetic close and foil on the lead SKU and the PR kit; lid-and-base in the same wrap and colourway for the rest. The range still reads as one family.",
+          "Order the gift set structure once. Holiday sets usually reuse a size from your core range with a different insert. The insert is cheaper to re-tool than the box.",
+        ],
+      },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/shade-range-strategy.png",
+        alt: "Cost comparison of printing twelve shade-specific boxes versus one box with variable shade labels",
+        width: 1600,
+        height: 860,
+      },
+      { type: "p", text: "The honest counter-case: once a shade has sold through, its dimensions are settled and its artwork is final, order 1,000 of that one. The per-unit saving is real and you are no longer guessing. Short runs are for the launch and for the long tail of the range, not forever. More on the economics in [how Dallas brands order 300 instead of 1,000](/blog/rigid-box-minimums-dallas)." },
+
+      { type: "h2", text: "A spec checklist for your quote request" },
+      { type: "p", text: "Send these and you will get a real number back the same week." },
+      {
+        type: "list",
+        items: [
+          "Product dimensions in mm, measured at the tallest point as the product will sit — dropper or pump seated, cap on",
+          "Product weight, and whether it is glass",
+          "Number of SKUs, and whether they share one box size",
+          "Closure preference, or just tell us the product and let us recommend",
+          "Quantity per design",
+          "Insert requirement — what has to be held, and how fragile it is",
+          "Brand colours as Pantone references, if you have them",
+          "Finishes in priority order, so we can tell you what each adds",
+          "In-hand date, and whether it is a hard launch or a target",
+          "A reference photo of a box you admire, even a competitor's",
+        ],
+      },
+      { type: "p", text: "If you do not have dimensions yet, send the product. We will measure it and design the box around it. The [quote form](/get-a-quote) collects these fields." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the best box for a fragrance bottle?",
+            a: "A rigid box with a magnetic flip-top and a snug insert, in most cases. Fragrance is bought as a gift and filmed as a reveal, so the hinge earns its cost — it holds the box open on camera. The insert matters more than the closure though: glass needs a cavity that grips the body, not the neck.",
+          },
+          {
+            q: "What is the minimum order for custom beauty boxes?",
+            a: "Most suppliers start at 1,000 per design. Ours is 300. For a shade range, run one box size across all variants so the tooling is paid once and only the printed wrap changes.",
+          },
+          {
+            q: "How do I make sure the box colour matches my product?",
+            a: "Specify the colour as a spot Pantone rather than a CMYK build, and approve it from a printed sample on the actual stock with the actual lamination — never from a screen proof. Hold the sample against the physical product in daylight.",
+          },
+          {
+            q: "Which finish is best for product photography?",
+            a: "Soft-touch lamination, because it kills the glare that ruins shots under studio lighting. Foil on a logo adds movement in video. Avoid a full-gloss laminate on anything you will photograph a lot.",
+          },
+          {
+            q: "Are rigid boxes recyclable?",
+            a: "Partly. The greyboard and paper wrap are both paper-based but bonded together, and most curbside programs cannot separate them. A plastic lamination makes it harder. If sustainability claims are central to your brand, moulded pulp inserts and an uncoated or water-based-varnish wrap are meaningful improvements — see [what actually matters in sustainable packaging](/blog/sustainable-packaging-materials-explained).",
+          },
+          {
+            q: "How long does beauty packaging take?",
+            a: "Our production and delivery window is 12–15 days door to door from final artwork approval. Budget six to eight weeks from enquiry to boxes in hand once you add artwork, proofing and one printed sample round. If you are launching for the holiday season, work backwards and add slack — Q4 is when the whole category is ordering at once.",
+          },
+          {
+            q: "Can you design the packaging, or only print it?",
+            a: "We design. Send the product and a sense of the brand, and we will build the structure and the artwork in about a week. If you already have a dieline and print-ready files, we will print those.",
+          },
+          {
+            q: "Do you work with brands outside Dallas?",
+            a: "Yes. Dallas and DFW are where most of our beauty clients are, but the process is identical wherever you ship. We deliver to the USA, UK and Canada.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "rigid-box-minimums-dallas",
+    title: "Quoted 1,000 Rigid Boxes? How Dallas Brands Order 300 Instead",
+    excerpt:
+      "What a 1,000-unit minimum is actually protecting, what changes when you drop to 300, and the five levers that make a short rigid run work.",
+    date: "2026-12-01",
+    category: "Rigid Boxes",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "You found a rigid box you liked, asked for a quote, and got a number attached to a condition: minimum order 1,000 units. Per design." },
+      { type: "p", text: "If you are launching one SKU and have no idea how it will sell, that is a large bet on a box. If you are launching a range, it is an enormous one. And the frustrating part is that the minimum is rarely explained — it arrives as a rule, as though it were a law of physics rather than a commercial decision somebody made." },
+      { type: "p", text: "It is a commercial decision. There are real costs underneath it, and they are worth understanding, because once you know what the 1,000 is protecting you can usually find a way around it — or decide, with open eyes, that 1,000 is genuinely the right call for you." },
+      { type: "p", text: "Our minimum is 300 units per design. This article explains why most suppliers' is not, what actually changes when you drop to 300, and the five levers that make a short run work economically." },
+
+      { type: "h2", text: "Why rigid minimums start so high" },
+      { type: "p", text: "Three costs sit behind every rigid box quote, and only one of them scales with how many boxes you order." },
+      { type: "p", text: "Tooling is a one-time cost. A cutting die for the greyboard, a second die for the wrap, and printing plates for each colour. These are physical objects made for your specific dieline. They cost the same whether you then run 300 boxes or 10,000, and they are reused on every reorder of that same design — which is why your second order is always cheaper than your first." },
+      { type: "p", text: "Press make-ready is a one-time cost per run. Before a single good sheet comes off, the press has to be set up: plates mounted, ink keys adjusted, colour brought to target, and a stack of sheets run and discarded until it matches. That waste and that labour are identical for a 300-unit run and a 1,000-unit run." },
+      { type: "p", text: "Hand assembly is the one that does scale — and it is the reason rigid is different. A folding carton is cut, creased and glued by machine, then shipped flat. A rigid box is assembled by a person: greyboard panels cornered and taped, the printed wrap aligned and bonded, edges turned in, insert fitted. Printing 1,000 wraps costs barely more than printing 300 once the plates exist. Assembling 1,000 boxes costs roughly three times assembling 300." },
+      { type: "p", text: "That last point is the whole story. In most print products, volume spreads fixed costs and the unit price falls away sharply. In rigid boxes, a large share of the cost is labour that does not get cheaper with scale, so the curve flattens out much earlier. Suppliers set a high minimum to make sure the fixed costs land on enough boxes to be worth the slot." },
+
+      { type: "h2", text: "What the 1,000-unit quote is really protecting" },
+      { type: "p", text: "Here is the part most suppliers will not put in writing." },
+      { type: "p", text: "A factory's capacity is measured in line slots, not in boxes. Setting up an assembly line for a particular box — briefing the team, staging the materials, dialling in the first few units until they are square — takes most of a shift whatever the run length. A 300-unit job occupies nearly as much of that slot as a 1,000-unit job, and earns a third of the revenue." },
+      { type: "p", text: "So a high minimum is not usually a statement about what is technically possible. It is a filter. It keeps the line full of jobs that pay for their slot, and it quietly screens out the customers most likely to need extra hand-holding: first-time brands, unproven artwork, dimensions that will change twice before production." },
+      { type: "p", text: "That is a legitimate way to run a factory. It is just not the only way. A supplier set up for short runs schedules differently — batching several small jobs through a shared setup, keeping common sizes tooled, and accepting a lower revenue per slot in exchange for working with brands earlier in their life. The economics still have to work; they just work differently." },
+      { type: "p", text: "What it means for you: when a supplier says 1,000 minimum, the useful question is not \"can you do less\" but \"what would make a shorter run work for you?\" Sometimes the answer is a shared size across your SKUs. Sometimes it is a longer lead time, letting them slot you in around bigger jobs. Sometimes the honest answer is that they are not set up for it, and you are better off with someone who is." },
+
+      { type: "h2", text: "What actually changes at 300" },
+      { type: "p", text: "The most common worry we hear is that a short run means a lesser box. It does not." },
+      {
+        type: "table",
+        head: ["", "At 300 units", "At 1,000 units"],
+        rows: [
+          ["Greyboard, wrap stock, finishes", "Identical", "Identical"],
+          ["Assembly method and quality standard", "Identical", "Identical"],
+          ["Tooling you pay for", "The same tooling", "The same tooling"],
+          ["Cost per box", "Higher", "Lower"],
+          ["Total cash out the door", "Much lower", "Much higher"],
+          ["Inventory risk if it doesn't sell", "300 boxes", "1,000 boxes"],
+          ["Cost of discovering a design flaw", "300 boxes", "1,000 boxes"],
+        ],
+      },
+      { type: "p", text: "That last row is the one brands underweight. A first run is not only a production order; it is a test. You find out whether the insert really holds the product through a courier network, whether the colour looks right in a customer's hand, whether the box survives your actual fulfilment process, and whether anyone buys the thing. Discovering a problem across 300 boxes is a lesson. Discovering it across 1,000 is a write-off." },
+      { type: "p", text: "What you give up is per-unit efficiency, and it is real — you will pay meaningfully more per box at 300. The question is not which number is lower. It is which risk you would rather carry: a higher unit cost on a run you can sell through, or a lower unit cost on inventory you might be sitting on next year." },
+
+      { type: "h2", text: "Where the money goes" },
+      { type: "p", text: "Split any rigid box quote into two buckets and the minimum stops being mysterious." },
+      { type: "p", text: "Fixed costs are paid once per run, whatever the quantity: tooling (first run only), plate setup, press make-ready and its waste sheets, the assembly line setup, and the quality check at the front of the run." },
+      { type: "p", text: "Variable costs are paid per box: the greyboard, the wrap sheet, the ink, each finishing pass, the insert, and the minutes of hand assembly." },
+      { type: "p", text: "At 300 units, the fixed bucket is divided across 300 boxes. At 1,000, across 1,000. That is the entire mechanism." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/fixed-vs-variable-300-1000.png",
+        alt: "Fixed and variable cost per rigid box compared at 300 units and 1,000 units",
+        width: 1600,
+        height: 880,
+      },
+      { type: "p", text: "Three consequences follow:" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Your first run is your most expensive, and your reorder is noticeably cheaper — the tooling is already paid. If you expect to reorder, say so at quote stage; it changes how the job is set up.",
+          "Changing the dieline between runs resets that saving. New dimensions mean new dies. A 5mm change to make the box \"a bit neater\" can cost you the entire reorder discount. Get the structure right once.",
+          "The jump from 300 to 1,000 saves less than you expect. Because so much of a rigid box is hand labour, the curve flattens early. Ask your supplier to quote both quantities side by side — the gap is usually smaller than the pressure to order 1,000 implies.",
+        ],
+      },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/unit-price-curve.png",
+        alt: "Indexed unit price curve showing rigid box prices flattening earlier than folding carton prices as quantity rises",
+        width: 1600,
+        height: 840,
+      },
+      { type: "p", text: "That third point is worth acting on. Many brands accept a 1,000 minimum assuming the per-unit saving is dramatic. Get the actual numbers for 300, 500 and 1,000 on the same spec, and decide from the figures rather than the assumption. For the full anatomy of a quote, see our [custom box pricing guide](/blog/custom-box-pricing-guide)." },
+
+      { type: "h2", text: "Five ways to make a short run work" },
+      { type: "p", text: "1. Share one size across several SKUs. This is the biggest lever available, and most brands miss it. One dieline means one set of tooling; only the printed wrap changes between variants. Three products at 300 each is 900 units of assembly against a single tooling bill, and it usually prices better per box than one product at 500. If your products are close in size, make them identical in size." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/shared-size-lever.png",
+        alt: "Three SKUs with separate dielines versus three SKUs sharing one box size and one tooling bill",
+        width: 1600,
+        height: 840,
+      },
+      { type: "p", text: "2. Cut a finish, not the stock. Each finish is a separate pass with its own setup. Dropping the foil removes a whole pass from a short run, where setup costs bite hardest. Dropping from 2mm to 1.5mm greyboard saves pennies per box and costs you the substance you were buying rigid for in the first place. Cut passes, not structure." },
+      { type: "p", text: "3. Print a shared base, vary the sleeve or label. Keep the expensive structural piece identical across the range and put the variation on a cheap printed element — a belly band, a sleeve, an applied [label or sticker](/products/labels-stickers). Prestige brands do this constantly. It turns twelve box designs into one box order plus a trivial label order." },
+      { type: "p", text: "4. Right-size the dieline for the sheet. Boxes are printed on parent sheets, and how many wraps fit on a sheet is a step function, not a smooth one. A box 15mm smaller in one dimension can occasionally fit an extra wrap per sheet, which changes your material cost per box more than any negotiation will. Before you lock dimensions, ask the supplier to check the sheet yield and tell you whether a small change helps." },
+      { type: "p", text: "5. Tell them about the reorder. A supplier who knows a 300-unit run is a test ahead of a larger order will set the job up for repeatability — keeping the tooling, recording the ink formulations, filing the press settings. That costs them nothing extra and saves you real money on run two. Say it at quote stage, not after." },
+
+      { type: "h2", text: "Broker or factory?" },
+      { type: "p", text: "A large share of the high minimums quoted to small brands come from brokers rather than factories, and the distinction matters more than almost anything else in this process." },
+      { type: "p", text: "A broker takes your enquiry, sends it to a factory, adds a margin and forwards the answer. They are not necessarily doing anything wrong — a good broker earns their margin in project management and quality oversight. But a broker's minimum is the factory's minimum plus whatever makes the job worth handling, and they cannot flex it, because it is not their line." },
+      { type: "p", text: "You can usually tell within two emails. Ask: which production steps happen under your own roof?" },
+      { type: "p", text: "A factory answers specifically and without hesitating — printing, lamination, foiling, die-cutting, gluing, assembly, and which of those it outsources, because almost everyone outsources something. A broker answers in generalities: \"we have a network of trusted partners\", \"we work with the best facilities\", \"our production team handles everything\"." },
+      { type: "p", text: "Two more that separate them quickly:" },
+      {
+        type: "list",
+        items: [
+          "\"Can I see a photograph of my job on your line?\" A factory can. A broker has to ask someone.",
+          "\"What happens if the run comes back off-spec?\" A factory tells you their remedy. A broker tells you they will take it up with the supplier.",
+        ],
+      },
+      { type: "p", text: "For the rest of the questions worth asking before you commit, see [choosing a packaging company in Dallas](/blog/choosing-a-packaging-company-dallas)." },
+      { type: "p", text: "For the record: we print in our own facility — printing, lamination, foiling, die-cutting, gluing and assembly in house — which is the only reason a 300-unit minimum is possible to offer. You can read more about [our process](/our-process)." },
+
+      { type: "h2", text: "When you should just order 1,000" },
+      { type: "p", text: "A short run is a tool for a specific situation, not a principle. Order the larger quantity when all three of these are true:" },
+      {
+        type: "list",
+        items: [
+          "You have sold through a previous run of the same product. Demand is evidenced, not forecast.",
+          "Your dimensions are settled. The product is not changing, the insert works, and nobody is going to want the box 10mm shorter.",
+          "Your artwork is final. No pending rebrand, no regulatory text under review, no new claim going on the panel next quarter.",
+        ],
+      },
+      { type: "p", text: "When those hold, the per-unit saving is money you keep, and the inventory risk you are taking is small and quantified. Ordering 300 in that situation is paying a premium for flexibility you no longer need." },
+      { type: "p", text: "There is also a volume below which rigid stops making sense at all. Under roughly 250 units, the fixed costs dominate so heavily that the per-box number becomes hard to justify against what the packaging contributes. At that point the better buy is usually a well-finished folding carton with a good insert — which can look genuinely premium for a fraction of the cost. We would rather tell you that than sell you 300 rigid boxes you will regret. See [folding carton vs corrugated vs rigid](/blog/folding-carton-vs-corrugated-vs-rigid) for where each one earns its place." },
+
+      { type: "h2", text: "How to get a number you can act on" },
+      { type: "p", text: "Most quote requests come back slowly because they arrive incomplete. Send these and you will get a real figure the same week." },
+      {
+        type: "list",
+        items: [
+          "Product dimensions in mm, at the tallest and widest point as the product will sit",
+          "Closure style, or the use case so we can recommend one",
+          "Quantities to price — ask for 300, 500 and 1,000 side by side on the same spec",
+          "Number of designs, and whether they can share one size",
+          "Wrap preference, or ask to see options",
+          "Finishes in priority order, so we can tell you what each pass adds",
+          "Insert requirement — what is being held and how fragile it is",
+          "Whether you expect to reorder, and roughly when",
+          "In-hand date, and whether it is a hard launch",
+        ],
+      },
+      { type: "p", text: "Ask for the quote itemised, with tooling shown as a separate line from the per-unit price. A supplier who will not separate them is either hiding the markup or has not built the quote themselves. Either way, you want to know. Our [quote form](/get-a-quote) collects these fields." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the minimum order quantity for custom rigid boxes?",
+            a: "Most suppliers quote 1,000 units per design. Ours is 300 per design. The limiting factor is that rigid boxes are assembled by hand, so fixed setup costs land on fewer boxes at low volumes — not that short runs are technically harder.",
+          },
+          {
+            q: "Why is the minimum \"per design\" rather than per order?",
+            a: "Because the cost that drives it is tooling and press setup, and those are specific to one dieline and one artwork. Three designs is three setups even if they ship together. This is also why sharing one box size across several SKUs saves so much — the tooling is paid once.",
+          },
+          {
+            q: "How much more does a box cost at 300 than at 1,000?",
+            a: "More per unit, less in total. The gap is smaller than most brands assume, because hand assembly does not get much cheaper with volume. Ask any supplier to quote 300, 500 and 1,000 on the same spec so you can see the curve rather than guess at it.",
+          },
+          {
+            q: "Can I order fewer than 300?",
+            a: "Below roughly 250 units the fixed costs dominate to the point where rigid is hard to justify commercially. At that volume a well-finished folding carton with a good insert is usually the better buy, and we will say so.",
+          },
+          {
+            q: "Will a 300-unit run be lower quality?",
+            a: "No. Same greyboard, same wrap, same finishes, same assembly standard, same quality checks. Only the unit price changes.",
+          },
+          {
+            q: "Is my reorder cheaper?",
+            a: "Yes, provided the dieline does not change. Tooling is a one-time cost reused on every run of that design. Change the dimensions and you pay for new dies, which resets the saving.",
+          },
+          {
+            q: "Do you charge for samples?",
+            a: "Printed samples are $99 for small-format boxes, and worth every cent on a first run. A printed sample is the only reliable way to approve colour and finish — a screen proof cannot tell you what the ink will do.",
+          },
+          {
+            q: "Can I mix quantities across designs?",
+            a: "Yes. Three designs at 300 each is a normal order. What you cannot do is split 300 across three designs at 100 apiece, because each design carries its own setup.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "custom-box-pricing-guide",
+    title: "How Much Do Custom Boxes Cost? A Pricing Guide for 300–1,000 Unit Orders",
+    excerpt:
+      "The six variables behind every quote, the sheet-yield trick nobody explains, what tooling really buys you, and seven ways to bring the number down.",
+    date: "2026-12-01",
+    category: "Pricing",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "The honest short answer: nobody can quote a custom box from a photograph, and anyone who does is guessing." },
+      { type: "p", text: "That sounds evasive. It isn't. Two boxes that look identical in a product shot can differ by three times in price, because the things that drive cost — board thickness, how many fit on a printing sheet, whether that gold is foil or printed, whether the colour is a mixed Pantone or a process build — are mostly invisible in a photo." },
+      { type: "p", text: "What we can do is show you exactly how the number is built. Once you can see the components, you can see which ones you are paying for, which ones you could drop, and where a supplier has padded. That is more useful than a price range you cannot apply to your own box." },
+      { type: "p", text: "This guide covers quantities between 300 and 1,000 units, which is where most first runs and small-brand reorders sit." },
+
+      { type: "h2", text: "The six variables behind every quote" },
+      {
+        type: "table",
+        head: ["Variable", "How much it moves the price", "Why"],
+        rows: [
+          ["Box style", "Very high", "A rigid box costs 2–4× a folding carton of the same size, mostly in hand assembly"],
+          ["Dimensions", "High, and underestimated", "Bigger boxes use more board, and fewer fit on a printing sheet — a step change, not a smooth one"],
+          ["Board and stock", "Medium", "Thickness, grade, and whether the wrap is standard coated or a specialty paper"],
+          ["Print method", "Medium", "Number of colours, and whether they are process builds or mixed spot inks"],
+          ["Finishes", "High if you stack them", "Each of foil, emboss and spot UV is a separate pass with its own setup"],
+          ["Quantity", "High at the bottom end", "Fixed costs spread across fewer boxes; the effect is severe below 500"],
+        ],
+      },
+      { type: "p", text: "Two of these get far less attention than they deserve: dimensions, because brands pick a size by eye and treat it as fixed, and finishes, because each one looks like a small addition and they compound. The rest of this guide goes through the ones you can actually act on." },
+
+      { type: "h2", text: "Sheet yield, the variable nobody explains" },
+      { type: "p", text: "This is the single most useful thing in this guide, and almost no supplier volunteers it." },
+      { type: "p", text: "Boxes are not printed one at a time. They are printed on large parent sheets, several boxes to a sheet, then die-cut apart. The number that matters is how many of your flattened boxes fit on one sheet — the sheet yield." },
+      { type: "p", text: "You pay for whole sheets. If 12 of your boxes fit on a sheet, your material cost is one twelfth of a sheet per box. If 15 fit, it is one fifteenth. That is a 20% difference in material cost, and it comes from nothing but how your dimensions happen to tile against a standard sheet size." },
+      { type: "p", text: "Here is the part that catches people: yield is a step function, not a smooth one. Making your box 5% smaller usually saves you 5% of material. But occasionally it crosses a threshold where an extra box fits per sheet, and the saving jumps. Equally, adding 8mm to make the box \"a bit more generous\" can drop you from 12-up to 10-up and raise your material cost by 17% for a change nobody will ever notice." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/sheet-yield.png",
+        alt: "Two parent sheet layouts showing nine boxes per sheet versus twelve after a small dimensional change",
+        width: 1600,
+        height: 880,
+      },
+      { type: "p", text: "The same logic applies to the offcut. A layout that leaves a wide strip of unusable sheet is waste you are paying for." },
+      { type: "p", text: "What to do about it: before you lock dimensions, ask your supplier to check the sheet yield and tell you whether a small dimensional change would improve it. Phrase it exactly like that — \"how many up is this on your sheet, and is there a nearby size that fits more?\" A factory can answer in a few minutes. It is the cheapest cost reduction available to you, it costs you nothing in quality, and it is invisible to your customer." },
+      { type: "p", text: "Do this before artwork, not after. Once artwork is placed on a dieline, changing dimensions means redoing both." },
+
+      { type: "h2", text: "Tooling: what you pay once" },
+      { type: "p", text: "Three items on your quote are one-time costs tied to your specific design, not to how many boxes you order." },
+      { type: "p", text: "The dieline is the flat template — panels, fold lines, glue tabs, bleed and safe area. It is drawing work, produced once per structure. If you supply a print-ready dieline from a previous supplier, you may not need to pay for it; most brands do not have one." },
+      { type: "p", text: "The cutting die is a physical tool: steel rule bent to your dieline and set into a board, used to stamp out every sheet. It is made for your box and reused on every run of that design. Rigid boxes typically need two — one for the greyboard and one for the wrap." },
+      { type: "p", text: "Printing plates carry your artwork onto the press, one per colour. Four-colour process means four plates. Add a spot Pantone and that is a fifth. Change the artwork and you remake them." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/quote-anatomy.png",
+        alt: "One-time tooling costs and per-unit costs separated as they should appear on a custom box quote",
+        width: 1600,
+        height: 860,
+      },
+      { type: "p", text: "Two things follow. Ask for tooling as a separate line: a quote that bundles tooling into the per-unit price hides your reorder saving and makes two suppliers impossible to compare honestly. If a supplier will not itemise it, that tells you something." },
+      { type: "p", text: "And tooling is why reorders are cheaper. It is paid, it exists, it sits on a shelf with your name on it. Which also means changing your dimensions later throws it away — more on that below." },
+
+      { type: "h2", text: "Print decisions that move the price" },
+      { type: "p", text: "CMYK process versus spot Pantone. Process printing mixes every colour from four inks. A spot Pantone is a pre-mixed ink that needs its own plate and its own unit on the press." },
+      { type: "p", text: "So a spot colour costs more. The case for paying it: process builds shift between runs, between stocks and between presses, so a brand colour built from CMYK will not be reliably the same on your reorder. A spot ink will. If your box carries a colour that defines you — and customers notice when a brand's shade drifts — a spot is worth the plate. If your artwork is photographic or multi-coloured, process is the only sensible option anyway." },
+      { type: "p", text: "The expensive middle ground is CMYK plus two or three spots, which some brands drift into without deciding to. Count your plates before you approve artwork." },
+      { type: "p", text: "One colour prints cheaper than you think. A single dark ink on uncoated kraft, done confidently, is a look rather than a compromise — and it is the cheapest print there is. Plenty of premium brands print one colour on purpose." },
+      { type: "p", text: "Finishing passes compound. Foil, embossing and spot UV are not inks; each is a separate run through separate equipment with its own setup. On a 300-unit order, three finishes can mean three setup charges spread across 300 boxes. Pick the one that carries your brand and drop the rest — restraint usually looks better anyway." },
+      { type: "p", text: "Printing inside costs extra. An interior print or a printed insert means another pass. Worth it for a book-fold where the interior is the point; rarely worth it on a lid and base." },
+
+      { type: "h2", text: "Material decisions that move the price" },
+      { type: "p", text: "Kraft versus bleached white. Kraft is unbleached — brown, cheaper, and it reads as natural or utilitarian depending on what you put on it. Bleached white costs more and gives you a clean white ground that makes colours sing. The catch with kraft is that every ink you print on it shifts towards brown. A bright colour on kraft will not be bright. If your artwork needs accurate colour, the cheaper board costs you more than it saves." },
+      { type: "p", text: "Board weight and calliper. Heavier board feels more substantial and costs more per sheet. There is a point of diminishing returns: the jump from flimsy to solid is obvious to a customer, the jump from solid to very solid is not. Ask to feel [samples](/samples) at two weights before deciding, rather than choosing a number from a spec sheet." },
+      { type: "p", text: "Greyboard thickness, for rigid boxes. Common construction is 1.5mm to 3mm. 2mm is where most brands land. Above about 2.5mm the perceived quality gain flattens while the weight — and therefore your freight cost — keeps climbing." },
+      { type: "p", text: "Flute grade, for corrugated. E-flute is thin and prints well; B and C flutes are thicker and stronger. Over-speccing the flute for a lightweight product is a common and avoidable cost. Tell your supplier the weight and the shipping route and let them specify it." },
+      { type: "p", text: "One rule across all of these: cut passes before you cut structure. Removing a finishing pass saves real money and costs you one effect. Dropping to thinner board saves pennies per box and costs you the substance the customer actually feels." },
+
+      { type: "h2", text: "Seven ways to bring the number down" },
+      { type: "p", text: "In rough order of how much they actually save." },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Check the sheet yield before locking dimensions. Free, invisible to the customer, and occasionally worth 15–20% of your material cost. Nothing else on this list beats it for effort-to-saving.",
+          "Share one size across several SKUs. One dieline, one cutting die, one set of tooling; only the printed artwork changes. The more SKUs, the bigger this gets.",
+          "Drop a finishing pass. Each one carries a setup charge that lands hardest on short runs. Keep the one that carries your brand.",
+          "Reduce your colour count. Fewer plates, fewer press units, less make-ready. One well-chosen colour on the right stock beats four badly chosen ones.",
+          "Step down a box style, not a board weight. A well-finished folding carton with a good insert can read as more premium than a cheap rigid box. If budget is tight, change category rather than degrade the category you are in.",
+          "Quote 300, 500 and 1,000 side by side. You may find the step to 500 costs little and the step to 1,000 saves less than you assumed. Decide from the figures.",
+          "Commit to the reorder out loud. A supplier who knows run two is coming will set up for repeatability. It costs them nothing and saves you real money later.",
+        ],
+      },
+      { type: "p", text: "What is usually not worth it: haggling the unit price. On a 300-unit order the margin is thin and the real money is in the spec. A supplier who drops their price 15% without changing anything was overcharging you, which is its own warning." },
+
+      { type: "h2", text: "What stops a quote being accurate" },
+      { type: "p", text: "Most quotes come back slow, vague or wrong for the same handful of reasons." },
+      { type: "p", text: "No dimensions, or the wrong ones. \"About the size of a candle box\" cannot be priced. Send millimetres, measured at the tallest and widest point of the product as it will actually sit — cap on, dropper seated, lid closed." },
+      { type: "p", text: "The insert is undecided. Insert tooling and material can be a meaningful share of the total, and the insert determines the box size. A quote issued before the insert is settled is provisional whether or not it says so." },
+      { type: "p", text: "\"Premium finish\" with no specifics. Foil, soft-touch lamination, embossing and spot UV have very different costs. A quote against a vague brief gets priced defensively, which means high." },
+      { type: "p", text: "Quantity given as a range with no anchor. \"Somewhere between 200 and 2,000\" forces the supplier to pick one, usually the one that flatters their number. Name the quantities you want priced." },
+      { type: "p", text: "No in-hand date. Timing changes freight mode, and air versus sea is a large swing in landed cost. A quote without a date assumes the cheap option, which may not be available to you." },
+      { type: "p", text: "Send dimensions, quantity, style, finishes and a date, and you should have a real number within a few days. If a supplier takes two weeks to produce a quote from a complete brief, that is a preview of how the job will run." },
+
+      { type: "h2", text: "Reorder pricing" },
+      { type: "p", text: "Your second order of the same box is cheaper than your first, and it is worth knowing exactly why so you do not accidentally throw the saving away." },
+      { type: "p", text: "What you do not pay again: the dieline, the cutting die, and the printing plates. They exist, they are yours, and they sit in the factory ready to run." },
+      { type: "p", text: "What you still pay: materials, ink, press make-ready for that run, finishing passes, hand assembly, and freight. Make-ready recurs every run — the press still has to be set up and brought to colour." },
+      { type: "p", text: "So the saving is the tooling, spread across the run. On a 300-unit reorder, that is a noticeable drop. On larger reorders it matters less per box, because tooling was a smaller slice of the unit price to begin with." },
+      { type: "p", text: "Three things reset it:" },
+      {
+        type: "list",
+        items: [
+          "Changing dimensions. New size, new dies. Even a few millimetres. This is the expensive one, and brands do it casually.",
+          "Changing artwork that alters the colour count. New plates. Changing the artwork within the same colours is cheaper than adding a colour.",
+          "Leaving it too long. Suppliers do not store tooling indefinitely. Ask how long yours is kept — and if a reorder is more than a year out, confirm the tooling still exists before assuming the saving.",
+        ],
+      },
+      { type: "p", text: "If you expect to reorder, say so at quote stage. It changes how the job is set up, and good suppliers record ink formulations and press settings so run two matches run one. For why the quantity itself matters so much at the bottom end, see [how Dallas brands order 300 instead of 1,000](/blog/rigid-box-minimums-dallas)." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How much does a custom box cost?",
+            a: "It depends on six things: style, dimensions, board, print method, finishes and quantity. A folding carton at 1,000 units is the cheapest end; a rigid box with foil and a moulded insert at 300 units is many times that. The useful move is not to look for a price range but to get an itemised quote you can read.",
+          },
+          {
+            q: "What is the cheapest custom box?",
+            a: "A one-colour folding carton on kraft, at the largest quantity you can justify, with no finishes and a dieline sized to fit the sheet efficiently. That is genuinely a good-looking box if the design is confident.",
+          },
+          {
+            q: "Why is my quote so much higher than the prices I see advertised online?",
+            a: "Advertised prices are usually for a stock size at high volume with no finishes and no tooling. The moment the box is custom, you are paying for a dieline, a cutting die and plates, and those land on your run alone.",
+          },
+          {
+            q: "What is a typical setup or tooling cost?",
+            a: "It varies with the complexity of the structure and the number of colours. What matters more than the figure is that it should appear as a separate line on your quote, not be folded into the unit price.",
+          },
+          {
+            q: "Do I pay for samples?",
+            a: "Printed samples are $99 for small-format boxes, and unprinted paper samples are $99 for large-format work. It is worth it: a printed sample is the only reliable way to approve colour and finish before you commit to the full run.",
+          },
+          {
+            q: "Will my second order be cheaper?",
+            a: "Yes, provided the dieline and the colour count do not change. The tooling is already paid and reused.",
+          },
+          {
+            q: "Does a bigger box cost proportionally more?",
+            a: "Not proportionally — in steps. Material cost tracks how many boxes fit on a printing sheet, so crossing a sheet-yield threshold moves the price more than the extra board alone would suggest.",
+          },
+          {
+            q: "Is it cheaper to order from a local supplier?",
+            a: "For the box itself, usually not. Local wins on speed and on being able to handle stocks in person. For small runs, freight is a real share of landed cost, so ask for a delivered price rather than an ex-works one and compare like for like.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "choosing-a-packaging-company-dallas",
+    title: "Choosing a Packaging Company in Dallas: 7 Questions to Ask Before You Order",
+    excerpt:
+      "Seven questions that separate a factory from a reseller, what a good answer sounds like, and a scorecard for comparing three suppliers fairly.",
+    date: "2026-12-01",
+    category: "Buying Guide",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "Every packaging supplier's website says the same four things: premium quality, fast turnaround, competitive pricing, dedicated service. None of it tells you anything." },
+      { type: "p", text: "What separates suppliers is not what they claim but how they answer specific questions — and crucially, how specifically they answer them. A factory gives you numbers and process. A reseller gives you adjectives. You can usually tell which you are dealing with inside two emails, if you ask the right things." },
+      { type: "p", text: "These are the seven questions worth asking before you send money. They take one email to send and they will save you the two most expensive outcomes in packaging: a run that arrives wrong, and a run that arrives late." },
+      { type: "p", text: "We answer all seven for ourselves at the end of each section, so you can see what a direct answer looks like — and use it as a benchmark against whoever else you are talking to." },
+
+      { type: "h2", text: "1. What is your minimum, and is it per design or per order?" },
+      { type: "p", text: "This is the question most brands forget to finish. \"Our minimum is 500\" means something completely different depending on the second half." },
+      { type: "p", text: "Per order means you can split 500 units across three designs — roughly 167 each. Per design means three designs is 1,500 units. For anyone launching a range, a shade run or a gift set, that distinction is the difference between a viable order and an impossible one." },
+      { type: "p", text: "Most rigid box minimums are per design, for a reason worth understanding: the cost that drives the minimum is tooling and press setup, and both are specific to one dieline and one artwork. Three designs means three setups even if they ship on the same pallet." },
+      { type: "p", text: "The follow-up that matters: \"if my SKUs share one box size, does that change the minimum or the price?\" A supplier who immediately understands why you are asking is thinking about your cost. One who says no without pausing probably is not." },
+      { type: "p", text: "Watch for: a minimum quoted per order that quietly becomes per design once you send your actual SKU list." },
+      { type: "p", text: "Our answer: 300 units per design. If your SKUs share one box size, you pay for the tooling once and only the printed artwork changes between them — which is usually the cheapest way to run a range. More on that in [how Dallas brands order 300 instead of 1,000](/blog/rigid-box-minimums-dallas)." },
+
+      { type: "h2", text: "2. When does the clock start on your quoted turnaround?" },
+      { type: "p", text: "\"15 day turnaround\" is the most reliably misleading number in packaging." },
+      { type: "p", text: "It almost never means 15 days from when you pay. It usually means working days of production, starting from final artwork approval — which is itself after quoting, dieline, your artwork, a digital proof, a printed sample and your sign-off on that sample. Those stages can easily take longer than the production they precede. Then there is freight, which is often quoted separately or not at all." },
+      { type: "p", text: "So ask three things, and write the answers down:" },
+      {
+        type: "list",
+        items: [
+          "Working days or calendar days? Fifteen working days is three weeks.",
+          "From what event? Payment, artwork receipt, or final artwork approval are three very different start dates.",
+          "Does that include freight to my door, or is it ex-works? For an overseas supplier this is the difference between six weeks and ten.",
+        ],
+      },
+      { type: "p", text: "Watch for: a supplier who gives a single number for the whole process without being asked to break it down. Either they have not thought about it, or they are quoting the fastest leg and letting you assume the rest." },
+      { type: "p", text: "Our answer: 12–15 days door to door from final artwork approval, shipping from our facility to the US, UK or Canada. Everything before approval — quoting, dieline, your artwork, proofing, sampling — sits on top of that, and the artwork stage is usually the longest because it sits with you. There is a full stage-by-stage breakdown in [custom rigid boxes in Dallas](/blog/rigid-boxes-dallas)." },
+
+      { type: "h2", text: "3. What does your proofing process look like, and what does a sample cost?" },
+      { type: "p", text: "There are three different things suppliers call a \"proof\", and they are not interchangeable." },
+      { type: "p", text: "A digital proof is a PDF showing your artwork laid onto the dieline. It is free, it arrives in a day, and it is excellent for checking layout, position, type size and whether the barcode landed where you intended. It tells you close to nothing reliable about colour, because your screen emits light and a box reflects it." },
+      { type: "p", text: "A structural sample is an unprinted or plain box in the real material. It tells you whether the size is right, whether the product fits, whether the closure feels how you imagined and whether the insert holds. For anything with a tight fit, this is the one that prevents disasters." },
+      { type: "p", text: "A printed sample is the real thing: your artwork, your stock, your finishes. It is the only approval that means anything for colour, foil placement or how a lamination actually feels. It costs money and takes about a week plus shipping." },
+      { type: "p", text: "Ask which of these are included, which are charged, and what each costs. A supplier who only offers digital proofs on a colour-critical job is cutting a corner that will end up being yours to pay for." },
+      { type: "p", text: "Watch for: \"we'll send you a proof\" with no further detail, and any reluctance to produce a printed sample before a first run." },
+      { type: "p", text: "Our answer: digital proofs are included. Printed samples are $99 for small boxes; for large-format boxes, unprinted paper samples are also $99. On a first run, and on anything where colour matters, [order the printed sample](/samples) — it is the cheapest insurance in the process." },
+
+      { type: "h2", text: "4. Which steps happen under your own roof?" },
+      { type: "p", text: "This is the highest-information question on the list, because the answer tells you what kind of company you are dealing with without you having to ask directly." },
+      { type: "p", text: "A packaging job has six or seven distinct production steps: printing, lamination, foiling, embossing, die-cutting, gluing and assembly. Almost nobody does all of them in house, and that is fine. What matters is whether your supplier knows and will tell you." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/factory-or-broker.png",
+        alt: "How a factory answers the in-house production question compared with how a broker answers it",
+        width: 1600,
+        height: 900,
+      },
+      { type: "p", text: "A factory answers specifically: \"Printing, lamination, die-cutting, gluing and assembly in house; we send foiling out to a specialist two miles away.\" That answer is detailed, it includes an admission, and it is checkable." },
+      { type: "p", text: "A reseller answers in adjectives: \"We have a network of trusted partners.\" \"We work with the best facilities in the industry.\" \"Our production team handles everything end to end.\" None of these name a step or a place." },
+      { type: "p", text: "The distinction matters for three practical reasons. A broker's minimum is the factory's minimum plus their margin, and they cannot flex it. Their lead time includes a relay in both directions. And when something goes wrong, they are negotiating on your behalf rather than fixing it." },
+      { type: "p", text: "Two follow-ups that settle it quickly: \"Can you send a photo of my job on your line?\" A factory can; a broker has to ask someone. And \"Who do I talk to if the colour is off mid-run?\" A factory names a person or a role; a broker describes a process." },
+      { type: "p", text: "Watch for: stock photography of a factory floor with no company signage, and a reluctance to say where production actually happens." },
+      { type: "p", text: "Our answer: printing, lamination, foiling, die-cutting, gluing and assembly all happen in our own facility in Lahore, Pakistan. We are a manufacturer, not a broker, and we ship to the USA, UK and Canada. That is the reason a 300-unit minimum is possible to offer at all — see [our process](/our-process)." },
+
+      { type: "h2", text: "5. Can you design the packaging, or only print what I send?" },
+      { type: "p", text: "There is a large gap between a supplier who prints files and one who will design the thing with you, and it changes what you need to have ready before you start." },
+      { type: "p", text: "Print-only suppliers need a print-ready file on their dieline: vector artwork, fonts outlined, correct bleed, spot colours named, finishes supplied as separate layers. If your designer has not done packaging before, this is where projects stall for weeks." },
+      { type: "p", text: "Suppliers who design will take a product, a brand and a rough idea and come back with structure and artwork. That is slower at the start and faster overall, because the dieline and the artwork are developed together rather than negotiated between two parties who each think the other is wrong." },
+      { type: "p", text: "Three things to pin down either way:" },
+      {
+        type: "list",
+        items: [
+          "Will you supply a dieline, and is it free? Most factories will. If they want to charge for one before you have placed an order, ask why.",
+          "Who owns the artwork files afterwards? You should. Get it in writing, because a supplier holding your print files is a supplier you cannot leave.",
+          "What is the revision policy? Two rounds included is normal. Unlimited is unusual. None is a warning.",
+        ],
+      },
+      { type: "p", text: "Watch for: design offered free with no scope, which usually means a template with your logo dropped in." },
+      { type: "p", text: "Our answer: we design. Typical [design turnaround](/design-services) is about a week, covering inspiration gathering, mockups, revisions and final artwork. We also print files you supply. One thing to be clear about: we give an accurate quotation once the design is finalised, because the design determines the dimensions, the passes and the sheet yield — anything quoted before that is an estimate." },
+
+      { type: "h2", text: "6. What certifications do you hold, and can I see the documentation?" },
+      { type: "p", text: "The second half of that question is the real one. Certifications are claimed far more often than they are held, and the documentation either exists or it does not." },
+      { type: "p", text: "ISO 9001 is a quality management standard. It does not certify that the boxes are good; it certifies that the company has documented processes and follows them. In practice that means consistency between runs, which is what you care about on a reorder." },
+      { type: "p", text: "FSC chain of custody certifies that the paper is traceable to responsibly managed forests. Note the words chain of custody: it is not enough for the mill to be certified, the converter has to be too, or the chain is broken and you cannot make the claim on your packaging. If you intend to print an FSC logo on your box, your supplier's certification is what entitles you to." },
+      { type: "p", text: "Food-grade stock and inks are mandatory if your product is edible, and the requirement covers both the board and the ink, including anything printed on an inner surface. Ask for the specific certificates, not a general assurance of food safety. Our guide to [what actually matters in sustainable packaging](/blog/sustainable-packaging-materials-explained) covers how these claims are substantiated." },
+      { type: "p", text: "Watch for: logos on a website with no certificate numbers. A real certification has a number, an issuing body and an expiry date, and a certified company will send the PDF without hesitating." },
+      { type: "p", text: "Our answer: we hold ISO 9001, FSC chain of custody, and food-grade stock and ink certifications. Ask and we will send the documentation. If you are printing an FSC logo on your packaging, say so early — it affects which stocks we quote." },
+
+      { type: "h2", text: "7. What are your payment terms, and what happens if the run is wrong?" },
+      { type: "p", text: "Two questions, and the second is the one nobody asks until they need the answer." },
+      { type: "p", text: "On payment: custom packaging is made for you and resellable to nobody, so suppliers front-load payment. Full payment upfront, or a deposit with the balance before dispatch, are both normal for custom work with a new customer. Net terms are rare until you have a history. What matters is that you know before you commit, because it changes your cash flow. A deposit structure that is vague in the quote and firm in the invoice is a bad sign." },
+      { type: "p", text: "On the remedy: ask directly. If the run comes back off-spec — wrong colour, wrong size, a finish that failed — what happens?" },
+      { type: "p", text: "A real answer describes a process: how a claim is raised, what evidence is needed, who inspects, and what the outcomes are — reprint, partial credit, refund. A bad answer is reassurance. \"That won't happen\" is not a remedy." },
+      { type: "p", text: "Two things to establish while you are there: what counts as off-spec (print trade tolerances are real — a slight colour variation from the approved sample is usually within tolerance, a different Pantone is not), and what the approved printed sample counts for. It should be the reference the run is measured against. That is the main reason to order one." },
+      { type: "p", text: "Watch for: no written terms, remedy described only verbally, or a supplier who gets uncomfortable at the question. You are asking what happens on a bad day; a confident supplier has an answer ready." },
+      { type: "p", text: "Our answer: full payment at order confirmation. On remedy, the approved printed sample is the reference — if a run does not match it within normal print tolerance, we deal with it. Ask us to put the terms in the quote, and we will." },
+
+      { type: "h2", text: "Do you actually need a Dallas supplier?" },
+      { type: "p", text: "Worth asking plainly, since we are not one. Where local genuinely wins:" },
+      {
+        type: "list",
+        items: [
+          "You need boxes in two weeks. Domestic production plus a truck beats any overseas lead time. If your date is immovable and close, buy local and pay for it.",
+          "You want to handle materials before deciding. Sitting in a room with board stocks and wrap swatches is faster than three rounds of posted samples, and better for a brand still finding its look.",
+          "Your order is small and bulky. Freight is a real share of landed cost on short runs of large boxes. Sometimes the drive wins on total cost.",
+          "You need to visit the floor. Some brands need to see where their product is made. That is a legitimate requirement.",
+        ],
+      },
+      { type: "p", text: "Where it makes little difference: everything else. Artwork is a file. Proofs are PDFs. Printed samples go in a courier bag. For a launch planned six to eight weeks out, the lead time gap stops mattering, and the cost gap usually does not." },
+      { type: "p", text: "The thing that matters far more than a supplier's zip code is whether they print your boxes themselves. A local broker is still a broker. An overseas factory still answers question 4 specifically. Judge on the seven answers, not the postcode." },
+      { type: "p", text: "Our answer: we are a manufacturer in Lahore, Pakistan, shipping to the USA, UK and Canada, with DHL, FedEx and USPS. Most of our US clients are in Dallas and DFW. If your deadline is inside two weeks, buy local — we will tell you that rather than take the order." },
+
+      { type: "h2", text: "A scoring sheet you can actually fill in" },
+      { type: "p", text: "Send the same seven questions to two or three suppliers on the same day, then fill this in from their replies. Score each answer 0, 1 or 2." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/supplier-scorecard.png",
+        alt: "A printable scorecard for rating packaging suppliers on seven questions, scored out of fourteen",
+        width: 1600,
+        height: 980,
+      },
+      {
+        type: "table",
+        head: ["Question", "0 points", "1 point", "2 points"],
+        rows: [
+          ["Minimum", "Vague, or shifts when you send your SKU list", "A number, no detail", "A number, per design or per order stated, flexibility explained"],
+          ["Turnaround", "One number, no breakdown", "Production days given", "Start event, working vs calendar days, and freight all stated"],
+          ["Proofing", "Digital only", "Samples offered, cost unclear", "Three types explained with prices"],
+          ["In-house steps", "Adjectives and partners", "Some steps named", "Every step named, including what is outsourced"],
+          ["Design", "Print-only, no dieline", "Dieline supplied", "Design service, revision policy and file ownership stated"],
+          ["Certifications", "Logos only", "Named, documents promised", "Documents sent without being chased"],
+          ["Terms and remedy", "No written terms", "Payment terms clear", "Payment terms and a described remedy process, in writing"],
+        ],
+      },
+      { type: "p", text: "Two notes on using it. Speed of reply is itself data: a supplier who takes nine days to answer seven questions before they have your money is showing you what the project will feel like." },
+      { type: "p", text: "And do not pick on price alone. The cheapest quote on this list is frequently the one with the vaguest answers, and the gap gets paid later — in a reprint, a missed launch, or a run you cannot sell. A supplier scoring 12 or above has told you how they work. One scoring under 7 has told you something too. Our [pricing guide](/blog/custom-box-pricing-guide) covers how to compare quotes that are not quite like for like." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How do I check a packaging supplier is legitimate?",
+            a: "Ask which production steps happen in their own facility and ask for certification documents with numbers on them. A real factory answers specifically and sends the PDFs. Then order a sample — a physical box in your hands tells you more than any amount of due diligence.",
+          },
+          {
+            q: "Do I need a packaging company based in Dallas?",
+            a: "Only if your deadline is inside about two weeks, you want to handle materials in person, or you need to visit the floor. Otherwise artwork, proofs and samples all move perfectly well remotely, and what matters is whether the supplier prints your boxes themselves.",
+          },
+          {
+            q: "What are the warning signs of a bad packaging supplier?",
+            a: "Adjectives instead of process. A turnaround quoted as a single number. Certification logos with no documents. No written payment terms. Reluctance to produce a printed sample. And a quote that is dramatically cheaper than everyone else's on the same spec — something has been left out, and you will find out what.",
+          },
+          {
+            q: "Should I always pick the cheapest quote?",
+            a: "Compare the specs before comparing the prices. Different board weights, a CMYK build instead of a spot Pantone, or tooling bundled into the unit price can all make one quote look cheaper than it is. Ask for tooling as a separate line so the comparison is honest.",
+          },
+          {
+            q: "How many suppliers should I get quotes from?",
+            a: "Three is plenty. Send all three the same brief on the same day, including quantities and finishes, so you are comparing like for like.",
+          },
+          {
+            q: "What should I have ready before asking for a quote?",
+            a: "Product dimensions in millimetres, the quantities you want priced, box style, finishes in priority order, your in-hand date, and a reference photo. That is enough for a real number.",
+          },
+          {
+            q: "Can I switch suppliers after my first run?",
+            a: "Yes, but check who owns the artwork and dieline files, and remember that tooling sits with the supplier who made it — a new supplier will make new dies, so your first run with them prices like a first run.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "food-and-bakery-packaging-dallas",
+    title: "Custom Food & Bakery Packaging for Dallas Food Brands: Boxes, Pouches and Labels",
+    excerpt:
+      "Food packaging has rules the rest of packaging does not. Here is what Dallas food and bakery brands need to get right on stock, grease, labelling and minimums.",
+    date: "2026-11-03",
+    category: "Food & Beverage",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "Dallas has a deep food and beverage scene — early-stage brands, established processors, and the brokers and distributors that help them scale. What it does not have much of is a supplier willing to print a few hundred food-safe boxes for a brand that is still finding its market." },
+      { type: "p", text: "Food packaging also carries constraints the rest of packaging does not. Grease, moisture, direct contact, and a set of material questions you need to answer before the die is cut rather than after." },
+
+      { type: "h2", text: "Food-grade is a specification, not a claim" },
+      { type: "p", text: "If your packaging touches food, the stock and the inks both have to be rated for it. This changes the board you can use and the inks that can be printed on the contact side, and it is not something to raise after artwork is approved." },
+      { type: "p", text: "Tell your supplier at quote stage. Direct contact, indirect contact through a liner or wrapper, and no contact at all are three different specifications at three different prices." },
+
+      { type: "h2", text: "Grease and moisture are the two failure modes" },
+      { type: "p", text: "Most food packaging that fails in the field fails for one of two reasons, and both are predictable." },
+      {
+        type: "list",
+        items: [
+          "Grease strike-through — oil migrating into the board and darkening the print. Pastries, fried items and anything buttery. A grease-resistant liner or coating solves it; plain uncoated kraft does not.",
+          "Moisture and steam — a warm product sealed in a tight box turns crisp into soggy. Vented structures and the right board weight matter more than the print does.",
+        ],
+      },
+      { type: "p", text: "Both are worth testing on a sample with your real product in it, warm, for as long as it would sit before a customer opens it. A sample that looked fine empty on a desk tells you very little." },
+
+      { type: "h2", text: "What suits what" },
+      {
+        type: "table",
+        head: ["Product", "Usual format", "Watch out for"],
+        rows: [
+          ["Cookies, pastries, bakery", "[Folding carton](/products/folding-carton) with a window or vent", "Grease resistance; a window film that fogs"],
+          ["Cakes and larger bakery", "[Corrugated](/products/corrugated) for rigidity, with an insert", "Board weight under load; base sag"],
+          ["Chocolate and confectionery", "Folding carton, often with a [box insert](/products/box-inserts)", "Heat; scuffing in transit"],
+          ["Coffee, granola, dry snacks", "[Pouches](/products/pouches) with a label, or a carton", "Pouch minimums are high — see below"],
+          ["Gift and hamper sets", "[Rigid](/products/rigid) box with a fitted insert", "Cost per unit; assembly time"],
+          ["Jars, bottles, retail jars", "[Labels and stickers](/products/labels-stickers)", "Adhesive on cold or wet surfaces"],
+          ["Farmers market and takeaway", "Corrugated or [paper shopping bags](/products/paper-shopping-bags)", "Handle strength when loaded"],
+        ],
+      },
+
+      { type: "h2", text: "The pouch problem, stated honestly" },
+      { type: "p", text: "Flexible packaging is the one place where low minimums mostly do not exist. Stand-up pouches, kraft pouches and similar formats carry minimums around 10,000 units across the industry, because the tooling is printed film cylinders rather than a steel die." },
+      { type: "p", text: "If you are launching a coffee or granola line at a few hundred units, the usual route is a stock pouch with a custom printed [label](/products/labels-stickers) on it. It looks better than people expect, the minimum is reachable, and you can switch to printed film once volume justifies it." },
+      { type: "p", text: "Anyone promising you 300 fully printed custom pouches is either doing something unusual or quoting you something other than what you asked for." },
+
+      { type: "h2", text: "Labelling is your responsibility, not ours" },
+      { type: "p", text: "We print what you supply. What has to appear on a food label — ingredients, allergens, net weight, nutrition, the responsible business name and address — is set by federal and state rules, and it is on you or your food-safety consultant to get right." },
+      { type: "p", text: "Worth knowing before you commit to a run: label requirements are the most common reason a food brand reprints. Get the artwork reviewed by someone who knows the rules before the plates are made, not after 300 boxes arrive." },
+
+      { type: "h2", text: "Texas sales tax, briefly" },
+      { type: "p", text: "Packaging is specifically excluded from the Texas resale exemption, with a narrow carve-out for manufacturers and processors packaging the product they themselves make. A Dallas food producer boxing its own product sits differently from a retailer buying branded shippers. Ask your CPA where your business falls — we are a manufacturer, not an accountant." },
+
+      { type: "h2", text: "Starting small" },
+      { type: "p", text: "Our minimum is 300 per design, which is low enough to put a real printed box on a market stall or a first retail shelf without committing to a pallet. Printing, lamination, foiling, die-cutting, gluing and assembly all happen in our own facility, which is what makes a run that size workable." },
+      { type: "p", text: "We hold food-grade stock and ink certification alongside ISO 9001 and FSC chain-of-custody, and will send the documentation with your quote." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the minimum for custom bakery boxes?",
+            a: "300 per design with us. Across the trade, 500 for corrugated and 1,000 for printed folding cartons are the common published floors.",
+          },
+          {
+            q: "Is kraft board food safe?",
+            a: "Only if it is specified as food-grade. Kraft is a look and a material family, not a food-contact rating. Ask for the stock specification rather than assuming.",
+          },
+          {
+            q: "Can you do grease-resistant boxes?",
+            a: "Yes, through a grease-resistant liner or coating. Tell us what the product is at quote stage, because the right answer for a croissant is not the right answer for a cupcake.",
+          },
+          {
+            q: "Why can't I order 300 custom printed pouches?",
+            a: "Pouch tooling is printed film cylinders, which only make economic sense over long runs — roughly 10,000 units industry-wide. A stock pouch with a custom printed label is the usual way to launch below that.",
+          },
+          {
+            q: "Do you print the nutrition panel?",
+            a: "We print the artwork you supply, panel included. What that panel has to say is governed by food labelling law, and getting it right is yours or your consultant's call, not ours.",
+          },
+          {
+            q: "How long until I have boxes?",
+            a: "12–15 days door-to-door from final artwork approval. Add about a week if you need us to design the packaging first, and add the sample round if you want to see one before committing.",
+          },
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: "folding-carton-vs-corrugated-vs-rigid",
+    title: "Folding Carton vs Corrugated vs Rigid Boxes: Which Does Your Brand Need?",
+    excerpt:
+      "Three box families, three very different cost brackets. A plain-language guide to which one your product actually needs.",
+    date: "2026-11-02",
+    category: "Guides",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "Most packaging decisions come down to picking one of three structures. Get it right and everything downstream — cost, protection, how the box photographs — falls into place. Get it wrong and you are paying rigid-box money for something that gets thrown away on opening." },
+      { type: "p", text: "Here is what each one is, what it costs relative to the others, and the question that usually decides it." },
+
+      { type: "h2", text: "The quick comparison" },
+      {
+        type: "table",
+        head: ["", "Folding carton", "Corrugated", "Rigid"],
+        rows: [
+          ["Material", "Single-layer paperboard, 250–450gsm", "Fluted board between two liners", "Thick greyboard wrapped in printed paper"],
+          ["Ships flat", "Yes", "Yes", "No — usually ships assembled"],
+          ["Relative cost", "Lowest", "Low to moderate", "Highest, by a wide margin"],
+          ["Protection", "Light", "Strong", "Strong, but heavy"],
+          ["Print quality", "Excellent", "Good; flute can show through", "Excellent"],
+          ["Typical use", "Retail shelf packaging", "Shipping and e-commerce", "Luxury, gifting, unboxing"],
+        ],
+      },
+
+      { type: "h2", text: "Folding cartons" },
+      { type: "p", text: "A [folding carton](/products/folding-carton) is a single sheet of paperboard, printed flat, die-cut, creased and glued. It arrives flat and you fold it into shape. This is the box most retail products sit in — cosmetics, supplements, confectionery, small electronics." },
+      { type: "p", text: "It takes print beautifully, because you are printing on a smooth flat sheet before anything is folded. It is the cheapest of the three. What it does not do is protect anything much: a folding carton is a presentation layer, not a shipping container." },
+      { type: "p", text: "Choose it when the product sits on a shelf or inside another box, and when how it looks matters more than what it survives." },
+
+      { type: "h2", text: "Corrugated" },
+      { type: "p", text: "[Corrugated](/products/corrugated) has a fluted middle layer sandwiched between flat liners. That fluting is what gives it stacking strength and impact resistance, and it is why almost everything that moves through a shipping network moves in it." },
+      { type: "p", text: "Print is good but not flawless — the flute can telegraph slightly through the liner, and very fine detail or large flat areas of solid colour are less forgiving than on a folding carton. For most e-commerce mailers this is a non-issue." },
+      { type: "p", text: "Choose it when the box is doing the shipping. If your customer receives the box from a courier, this is almost certainly your answer." },
+
+      { type: "h2", text: "Rigid boxes" },
+      { type: "p", text: "A [rigid box](/products/rigid) is built rather than folded — thick greyboard cut and formed into a permanent shape, then wrapped with a separately printed sheet. Think phone boxes, watch boxes, premium gift sets." },
+      { type: "p", text: "Much of that construction is done by hand, which is why a rigid box routinely costs several times a folding carton of the same dimensions. It also does not ship flat, so you pay to store and freight air." },
+      { type: "p", text: "Choose it when the box is part of the product — when the customer keeps it, when the opening moment is the point, or when the price of what is inside makes the packaging cost irrelevant." },
+
+      { type: "h2", text: "The question that usually decides it" },
+      { type: "p", text: "Ask what happens to the box thirty seconds after it is opened." },
+      {
+        type: "list",
+        items: [
+          "Straight into recycling, and it travelled by courier → corrugated.",
+          "Straight into recycling, but it sat on a shelf first → folding carton.",
+          "Kept, reused, or photographed → rigid.",
+        ],
+      },
+      { type: "p", text: "That one question resolves most cases. Where it does not, the usual answer is that you need two: a printed folding carton for the retail unit, inside a plain corrugated shipper for transit." },
+
+      { type: "h2", text: "What else goes in the box" },
+      { type: "p", text: "Whichever structure you pick, a few things tend to come with it. [Box inserts](/products/box-inserts) hold the product in place and control what the customer sees first. [Labels and stickers](/products/labels-stickers) handle variable information — batch codes, flavours, sizes — without reprinting the box. And [eco-friendly options](/products/eco-friendly-packaging) exist across all three families, though laminated finishes complicate recyclability wherever they are used." },
+      { type: "p", text: "Not sure which way to go? Send us the product dimensions and what it has to survive, and we will tell you which structure we would quote and why. Or start with a [sample](/samples) — $99, in your artwork, before you commit to anything." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the difference between cardboard and corrugated?",
+            a: "In the trade, cardboard usually means paperboard — a single solid layer, used for folding cartons. Corrugated is the fluted sandwich used for shipping boxes. People use cardboard loosely for both, which is why suppliers ask you to be specific.",
+          },
+          {
+            q: "Can I print photos on a corrugated box?",
+            a: "Yes, and quality has improved a lot. Be aware the flute can show through slightly on large flat areas of solid colour. If the print is the whole point and the box is not shipping, a folding carton will look better.",
+          },
+          {
+            q: "Why are rigid boxes so expensive?",
+            a: "Thicker material, more of it, and a lot of hand assembly. They also ship assembled rather than flat, which costs more to freight and store.",
+          },
+          {
+            q: "Which is the most sustainable?",
+            a: "Corrugated and uncoated paperboard are both widely accepted in curbside recycling. Rigid boxes are harder to recycle because they combine materials. In practice the finish matters as much as the structure — a laminated box of any type is harder to recycle than an unlaminated one.",
+          },
+          {
+            q: "What is the minimum for each?",
+            a: "300 per design for all three with us. Across the trade, published floors are commonly 500 for corrugated and rigid and 1,000 for printed folding cartons.",
+          },
+          {
+            q: "Can I mix structures in one order to reach the minimum?",
+            a: "No — the minimum is per design, because each design needs its own die and setup. Three structures means three runs of 300.",
+          },
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: "packaging-trends-to-watch",
+    title: "5 Custom Packaging Trends Worth Watching This Year",
+    excerpt:
+      "From tactile finishes to right-sized dielines, here's what's actually moving the needle for brands ordering custom packaging right now.",
+    date: "2026-06-12",
+    category: "Trends",
+    author: "Be Happy Packaging Team",
+    body: [
+      "Custom packaging has moved well past 'put a logo on a box.' Brands are increasingly treating packaging as a core part of the product experience, not an afterthought bolted on after manufacturing is locked in.",
+      "Tactile finishes — soft-touch lamination, embossing, and spot UV — are showing up across categories that used to stick to flat matte or gloss. The reason is simple: touch is one of the few senses a shipped product can still engage before it's opened.",
+      "Right-sized dielines are having a moment too, partly driven by sustainability goals and partly by shipping cost math. A box built to the product's exact dimensions uses less material and often qualifies for better dimensional-weight shipping rates than an oversized stock box.",
+      "We're also seeing more brands request smaller initial runs — testing a design at a few hundred units before committing to a larger production order. Low minimums used to be the exception; for a lot of our customers now, they're the default way to launch.",
+      "Finally, unprinted paper and material swatch sampling is becoming standard practice for large-format packaging, where a full printed prototype was never practical to begin with. It's a small process change, but it's saving brands real time and money before a production run.",
+    ],
+  },
+  {
+    slug: "sustainable-packaging-materials-explained",
+    title: "FSC, Recycled Content, and Water-Based Inks — What Actually Matters",
+    excerpt:
+      "Sustainability claims on packaging can be confusing. Here's a plain-language breakdown of the material choices that make a real difference.",
+    date: "2026-05-28",
+    category: "Sustainability",
+    author: "Be Happy Packaging Team",
+    body: [
+      "'Eco-friendly packaging' gets used as a catch-all term, which makes it hard to know what you're actually getting. A few specific material choices are worth understanding before your next order.",
+      "FSC certification means the paper fiber in your packaging came from a responsibly managed forest, tracked through a chain-of-custody system. It's one of the few claims backed by third-party auditing rather than self-reporting.",
+      "Recycled content is a separate question from FSC — a paperboard can be recycled-content without being FSC-certified, and vice versa. If both matter to your brand, ask for stock that carries both.",
+      "Soy- and water-based inks reduce the volatile organic compounds released during printing compared to solvent-based alternatives. They don't change what happens to the box after your customer is done with it, but they do reduce the environmental footprint of production itself.",
+      "Curbside recyclability depends on your local municipality as much as the material itself — corrugated and most uncoated paperboard are widely accepted, while laminated or mixed-material packaging often isn't. When in doubt, ask what happens to a specific material in a standard curbside program before making sustainability claims to your customers.",
+    ],
+  },
+  {
+    slug: "unboxing-design-tips",
+    title: "Designing an Unboxing Experience Customers Actually Photograph",
+    excerpt:
+      "A few structural and design choices that separate a forgettable box from one your customers want to share.",
+    date: "2026-04-15",
+    category: "Design",
+    author: "Be Happy Packaging Team",
+    body: [
+      "Most 'unboxing experience' advice focuses on graphics. The structural choices you make before a single color gets printed usually matter more.",
+      "Resistance is part of the experience — a lid that lifts with a little friction, a magnetic closure that clicks shut, a drawer box that slides open smoothly. These moments are what people remember, not just what they see.",
+      "Interior contrast does a lot of work for very little cost. A bright interior print against a neutral exterior, or a printed tissue layer, creates a reveal moment even on a simple folding carton.",
+      "Sequencing matters: what does the customer see first, second, and third as they open the box? Inserts, dividers, and card placement all control that order — treat it as a storyboard, not just protective packaging.",
+      "Finally, build in a reason to keep the box. A reusable structure, a printed thank-you note, or a QR code linking to something useful all give customers a reason to photograph it before it goes in the recycling bin.",
+    ],
+  },
+];
+
+export function getBlogPostBySlug(slug: string): BlogPost | undefined {
+  return blogPosts.find((post) => post.slug === slug);
+}
+
+export function getRelatedPosts(slug: string, count = 2): BlogPost[] {
+  return blogPosts.filter((post) => post.slug !== slug).slice(0, count);
+}
