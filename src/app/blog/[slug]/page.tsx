@@ -82,7 +82,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           />
         </Reveal>
 
-        <Reveal delay={0.1}>
+        {/* viewportAmount={0} is required here: the article body is many screens
+            tall, and the default amount of 0.2 asks for 20% of the element to be
+            on screen at once, which a long post can never satisfy — the reveal
+            would never fire and the body would stay at opacity 0. */}
+        <Reveal delay={0.1} viewportAmount={0}>
           <BlogBody body={post.body} />
         </Reveal>
 
