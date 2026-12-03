@@ -5,7 +5,7 @@ import Marquee from "@/components/animation/Marquee";
 import { brands, type Brand } from "@/data/brands";
 
 const BRAND_DIR = "images/brands";
-const EXTENSIONS = ["svg", "png", "webp", "jpg", "jpeg"] as const;
+const EXTENSIONS = ["svg", "png", "webp", "avif", "jpg", "jpeg"] as const;
 
 /**
  * Looks for `public/images/brands/<slug>.<ext>` at build time. Dropping a logo
@@ -30,8 +30,12 @@ function BrandMark({ brand }: { brand: Brand }) {
       src={logo}
       alt={brand.name}
       width={240}
-      height={80}
-      className="h-10 w-auto object-contain"
+      height={160}
+      // Taller than the old 40px: most of these client logos are stacked marks
+      // (icon over name over tagline), not horizontal wordmarks, and at 40px the
+      // tagline line is unreadable. The explicit height plus object-contain
+      // means the bitmap is never stretched, whatever the source aspect ratio.
+      className="h-14 w-auto max-w-[200px] object-contain"
       // Logos are small and above the fold; let them load eagerly so the strip
       // never animates through empty gaps.
       loading="eager"
@@ -42,7 +46,7 @@ function BrandMark({ brand }: { brand: Brand }) {
     </span>
   );
 
-  const className = "flex h-10 shrink-0 items-center justify-center px-2";
+  const className = "flex h-14 shrink-0 items-center justify-center px-2";
 
   if (!brand.url) {
     return <div className={className}>{content}</div>;
