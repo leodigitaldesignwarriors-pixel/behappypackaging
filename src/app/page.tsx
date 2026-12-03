@@ -6,6 +6,7 @@ import Parallax from "@/components/animation/Parallax";
 import StackingCards from "@/components/animation/StackingCards";
 import FinishingAddons from "@/components/sections/FinishingAddons";
 import CaseStudies from "@/components/sections/CaseStudies";
+import BrandStrip from "@/components/sections/BrandStrip";
 import Marquee from "@/components/animation/Marquee";
 import CurlyMarquee from "@/components/animation/CurlyMarquee";
 import ImageHotspot, { type Hotspot } from "@/components/animation/ImageHotspot";
@@ -317,16 +318,7 @@ export default function HomePage() {
             Trusted by brands across cosmetics, food & beverage, and retail
           </p>
         </Reveal>
-        <Marquee variant="plain" className="opacity-60">
-          {Array.from({ length: 8 }).map((_, i) => (
-            <div
-              key={i}
-              className="flex h-10 w-32 shrink-0 items-center justify-center rounded-md bg-stone-light text-xs font-semibold uppercase tracking-wide text-stone"
-            >
-              Brand {String(i + 1).padStart(2, "0")}
-            </div>
-          ))}
-        </Marquee>
+        <BrandStrip />
 
         <div className="mt-16 bg-yellow py-16">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
