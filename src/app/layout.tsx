@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { Outfit, Rubik } from "next/font/google";
 import "./globals.css";
+// Lenis needs its own stylesheet: it sets `html.lenis, html.lenis body { height: auto }`,
+// without which <html> stays the height of the viewport and Lenis's ResizeObserver never
+// sees the page grow — so wheel scrolling stops at a stale limit on long pages.
+import "lenis/dist/lenis.css";
 import CustomCursor from "@/components/cursor/CustomCursor";
 import AnnouncementBar from "@/components/layout/AnnouncementBar";
 import Header from "@/components/layout/Header";
@@ -49,8 +53,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${outfit.variable} ${rubik.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col bg-off-white text-ink cursor-none-capable">
+    <html lang="en" className={`${outfit.variable} ${rubik.variable} antialiased`}>
+      <body className="flex min-h-dvh flex-col bg-off-white text-ink cursor-none-capable">
         <SmoothScrollProvider>
           <CustomCursor />
           <a
