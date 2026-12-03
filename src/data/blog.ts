@@ -1314,16 +1314,151 @@ export const blogPosts: BlogPost[] = [
     slug: "packaging-trends-to-watch",
     title: "5 Custom Packaging Trends Worth Watching This Year",
     excerpt:
-      "From tactile finishes to right-sized dielines, here's what's actually moving the needle for brands ordering custom packaging right now.",
-    date: "2026-06-12",
+      "Not the trends that look good in a mood board — the five that changed what a box costs, what it has to be made of, and how few you can order.",
+    date: "2026-12-03",
     category: "Trends",
     author: "Be Happy Packaging Team",
     body: [
-      "Custom packaging has moved well past 'put a logo on a box.' Brands are increasingly treating packaging as a core part of the product experience, not an afterthought bolted on after manufacturing is locked in.",
-      "Tactile finishes — soft-touch lamination, embossing, and spot UV — are showing up across categories that used to stick to flat matte or gloss. The reason is simple: touch is one of the few senses a shipped product can still engage before it's opened.",
-      "Right-sized dielines are having a moment too, partly driven by sustainability goals and partly by shipping cost math. A box built to the product's exact dimensions uses less material and often qualifies for better dimensional-weight shipping rates than an oversized stock box.",
-      "We're also seeing more brands request smaller initial runs — testing a design at a few hundred units before committing to a larger production order. Low minimums used to be the exception; for a lot of our customers now, they're the default way to launch.",
-      "Finally, unprinted paper and material swatch sampling is becoming standard practice for large-format packaging, where a full printed prototype was never practical to begin with. It's a small process change, but it's saving brands real time and money before a production run.",
+      { type: "p", text: "Most packaging trend pieces describe what boxes look like. The five below changed what boxes cost, what they are allowed to be made of, and how few you can order — which is a different and more useful list." },
+      { type: "p", text: "Two of them have dates attached. A carrier rule change in July reset the shipping maths on every oversized box in the country, and packaging regulation went from proposed to invoiced in two states. The other three are slower shifts we have watched play out across our own order book." },
+
+      { type: "h2", text: "1. Tactile finishes are doing the work print used to" },
+      { type: "p", text: "Print quality stopped being a differentiator some years ago. Almost any supplier can hold accurate colour on a flat sheet now, which means a well-printed box no longer signals much — it is the floor, not the ceiling." },
+      { type: "p", text: "What has not commoditised is how a box feels. Soft-touch lamination, embossing, spot UV and foil all engage a sense that a product photograph cannot, which is why they keep spreading into categories that used to stop at matte or gloss." },
+      {
+        type: "table",
+        head: ["Finish", "What it does", "Needs tooling?", "Where it fails"],
+        rows: [
+          ["Soft-touch lamination", "Velvety matte film across the whole surface", "No", "Shows fingerprints and scuffs badly on dark solids"],
+          ["Embossing / debossing", "Raised or recessed impression in the board", "Yes — a die pair", "Fine detail and small type mush or tear"],
+          ["Spot UV", "High-gloss varnish on selected areas only", "No", "Nearly invisible over gloss lamination"],
+          ["Foil stamping", "Metallic foil pressed in with heat", "Yes — a die", "Reads cheap if overused across large areas"],
+        ],
+      },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/tactile-finishes-compared.png",
+        alt: "Four packaging finishes compared: soft-touch lamination, embossing, spot UV and foil stamping, with tooling needs and failure modes",
+        width: 1600,
+        height: 900,
+      },
+      { type: "p", text: "The rule that catches brands out. Spot UV needs contrast with what surrounds it. Over a gloss laminate it does almost nothing; over matte or soft-touch it is dramatic. If a quote has spot UV and gloss lamination on the same panel, something has been specified without being looked at." },
+      { type: "p", text: "The part nobody mentions at low volume. Two of these four carry their own tooling, and tooling costs the same whether you run 300 boxes or 10,000. A foil die on a 300-unit run lands on 300 boxes; the same die on 5,000 effectively disappears. So the finishes that hurt most on a short run are not the expensive-sounding ones — they are the ones with a die behind them." },
+      { type: "p", text: "Which is why, if you are launching small, soft-touch plus spot UV usually gives the biggest felt difference per dollar: no tooling on either, and the combination is the most visible contrast available. Save the foil and the emboss for the reorder, when the die has volume to sit on." },
+      { type: "p", text: "One honest trade-off: soft-touch is a plastic film, and it makes the fibre harder to recycle. That matters more this year than last, for reasons covered in trend three." },
+
+      { type: "h2", text: "2. Right-sizing stopped being a gesture and became a freight line item" },
+      { type: "p", text: "Right-sized dielines have been on trend lists for years, usually filed under sustainability. In 2026 the argument changed, because the carriers changed the maths." },
+      { type: "p", text: "Carriers bill the greater of a parcel's actual weight and its dimensional weight — a number derived from the space it occupies rather than what it weighs. The formula is length × width × height in inches, divided by a figure called the DIM divisor. A smaller divisor means a bigger billed weight." },
+      { type: "p", text: "On 12 July 2026, USPS cut its divisor from 166 to 139, matching the figure UPS and FedEx have used for domestic shipments since 2017, and switched to always rounding the result up. For anything bulky and light, that is a straight increase in the bill." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/dim-weight-math.png",
+        alt: "Dimensional weight worked example showing an oversized box billed at 15 lb versus a right-sized box billed at actual weight",
+        width: 1600,
+        height: 940,
+      },
+      { type: "p", text: "Worked through, with a 3lb product in both boxes:" },
+      {
+        type: "list",
+        items: [
+          "Oversized box, 14 × 12 × 12in — 2,016 cubic inches. Divided by 139, that is 15lb billed. Under the old 166 divisor it was 13lb.",
+          "Right-sized box, 10 × 8 × 6in — 480 cubic inches. Below the one-cubic-foot threshold where USPS starts applying dimensional weight at all, so you are billed on the actual 3lb.",
+        ],
+      },
+      { type: "p", text: "Same product, same contents, five times the billed weight. Multiply that by a year of orders and the dieline is no longer a design decision." },
+      { type: "p", text: "Two details worth knowing. USPS only applies dimensional weight above one cubic foot, so slipping under 1,728 cubic inches removes the question entirely for that carrier — but UPS and FedEx apply it to everything, so the threshold is not a free pass if you ship with them. And UPS and FedEx round every dimension up to the next whole inch before calculating, which means a box specified at 10.1in is charged as 11in. If you are near a threshold, the half-inch you save in the dieline is worth having." },
+      { type: "p", text: "What to actually do: measure the product, design the insert around it, then size the box to the insert — in that order. Sizing the box first and forcing an insert in afterwards is how you end up with an inch of air on three sides, and now that inch has a price. [How we build dielines](/our-process) covers the sequence." },
+
+      { type: "h2", text: "3. Sustainability moved from the marketing panel to the spec sheet" },
+      { type: "p", text: "For most of the last decade, sustainable packaging was a claim a brand made. This year it started being a line a brand pays." },
+      { type: "p", text: "Seven US states — Maine, Oregon, Colorado, California, Minnesota, Maryland and Washington — now have extended producer responsibility laws covering packaging. These shift the cost of handling packaging waste from municipalities onto the companies that put the packaging on the market. Oregon and Colorado have moved furthest: producer registration, reporting and fees are live there, and the first compliance fees have come due. California's implementing regulations took effect in May 2026, with the broader obligations scheduled for January 2027." },
+      { type: "p", text: "What makes this a packaging decision rather than a legal one is how the fees are set. They scale with the weight of material you put out and with how recyclable it is. A heavier box costs more. A laminated box costs more than an unlaminated one. The same box can carry different fees in different states, because each state scores materials its own way." },
+      { type: "p", text: "The honest caveat, and it matters for most brands reading this: every one of these programmes has thresholds, and small producers generally fall below them. If you are shipping a few hundred units a quarter, you are almost certainly not registering with anyone this year. The reason to care now is that the material decisions you make at launch are the ones you are still living with at the volume where it does apply — and changing board and finish later means new tooling." },
+      { type: "p", text: "The practical ranking has not changed, only the reason for following it:" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Drop plastic lamination where the design survives without it. A water-based varnish or an uncoated stock keeps the fibre recoverable. Biggest single lever, and it is free or close to it.",
+          "Right-size. Less material is less fee and less freight — trend two and trend three pulling the same direction.",
+          "Use certified fibre — FSC chain of custody, recycled content, or both. This is a documentation question as much as a material one, and documentation is what reporting runs on.",
+          "Then look at structure. By the time the first three are done, the folding-carton-versus-rigid question is a smaller factor than most brands assume.",
+        ],
+      },
+      { type: "p", text: "There is a real tension between this and trend one: soft-touch is a plastic film. If you want the feel and the recyclability, the usual route is an uncoated or textured stock with an emboss rather than a laminate — which puts you back into tooling, at whatever volume you are running. [What actually matters in sustainable packaging](/blog/sustainable-packaging-materials-explained) goes through the certifications in detail, and our [eco-friendly options](/products/eco-friendly-packaging) run across all three box families." },
+
+      { type: "h2", text: "4. Short runs became the default launch, not the exception" },
+      { type: "p", text: "Five years ago, ordering 300 of anything custom meant finding a broker who would quietly run your job alongside someone else's. The published floors were 500 for corrugated and rigid, 1,000 for printed folding cartons, and asking for less got you a polite no." },
+      { type: "p", text: "That has shifted, and not because factories became generous. It shifted because the cost of being wrong at 1,000 units is high enough that brands stopped accepting it, and enough suppliers reorganised around short runs to make it competitive. Ours is 300 per design across every structure we make." },
+      { type: "p", text: "What matters is understanding why short runs cost more per unit, because the reason tells you where the savings are. A dieline, a cutting die and printing plates get made for your specific box, and they cost the same at 300 as at 10,000. At low volumes that fixed cost lands on fewer boxes. The board and the press time scale; the tooling does not." },
+      { type: "p", text: "Two consequences people miss:" },
+      { type: "p", text: "The minimum is per design, not per order. Three sizes means three dielines, three setups, three runs of 300. You cannot combine structures to reach one minimum — a point that catches out brands planning a range." },
+      { type: "p", text: "The reorder is where the price drops, not the first run. Your tooling already exists on run two, so the second 300 is meaningfully cheaper than the first. If you are comparing a 300 quote against a 1,000 quote, compare 300 plus a reorder against 1,000 — it is often closer than the headline suggests, and it leaves you free to change the artwork. [The full breakdown is here](/blog/rigid-box-minimums-dallas), and the [pricing guide](/blog/custom-box-pricing-guide) takes a quote apart line by line." },
+      { type: "p", text: "The strategic version of this trend: packaging stopped being a thing you commit to once a year. Brands increasingly treat the first run as a test — real boxes, real customers, real feedback — and the second as the production order. That only works if the first run is small enough that being wrong is survivable." },
+
+      { type: "h2", text: "5. Deciding on physical samples instead of screens" },
+      { type: "p", text: "The most practical shift of the five, and the least glamorous. Brands are increasingly refusing to approve packaging from a digital proof alone." },
+      { type: "p", text: "The reason is that a screen gets three things wrong, consistently. It emits light where a box reflects it, so colour shifts. It has no texture, so every stock looks the same. And it has no scale, so a box that looks generous at 40% on a laptop is often smaller in the hand than anyone pictured." },
+      { type: "p", text: "What has made this practical is that sampling has stratified. It is no longer one expensive printed prototype or nothing — there is a ladder, and each rung answers a different question at a different cost." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/sampling-ladder.png",
+        alt: "Four sampling stages: material swatch, structural blank, printed sample and production run, with what each answers and roughly what it costs",
+        width: 1600,
+        height: 880,
+      },
+      {
+        type: "table",
+        head: ["Stage", "Answers", "Does not answer"],
+        rows: [
+          ["Material swatch", "How the stock and finish feel; the colour of the substrate", "Anything about your artwork or structure"],
+          ["Structural blank", "Size, fit, whether the product sits right, how it opens", "Print and colour — it is unprinted"],
+          ["Printed sample", "Colour, finish and structure together, as the customer gets it", "How it behaves across a full run"],
+          ["Production run", "Everything, at consistency", "Nothing you can still change cheaply"],
+        ],
+      },
+      { type: "p", text: "Swatches are the rung that changed. For large-format and unusual stocks, a full printed prototype was never practical, so brands guessed. An unprinted swatch costs almost nothing, arrives quickly, and settles the two questions a screen cannot answer — how it feels, and what colour the paper actually is under the ink. That is a small process change saving a lot of expensive surprises." },
+      { type: "p", text: "Our rule of thumb: swatch before you choose a stock, structural blank before you lock the dieline, printed sample before you approve the run. Skipping the middle one is the most common and the most expensive, because the dieline is what the tooling gets cut from. You can [request samples here](/samples)." },
+
+      { type: "h2", text: "What this adds up to" },
+      { type: "p", text: "Four of these five push the same way: decide later, decide smaller, and decide with the thing in your hand. Short runs let you commit less. Sampling lets you commit later. Right-sizing and material choice are the two decisions that are expensive to reverse, because both are cut into the tooling — which is a good argument for spending the extra week on the dieline and the stock before anything is made." },
+      { type: "p", text: "The finish is the exception. It is the one you can change freely between runs, so it is the wrong place to agonise and the right place to experiment." },
+      { type: "p", text: "If you are specifying packaging for next year and want a second opinion on where the money should go, send us the product and what you are planning. We will tell you which of these actually applies to your order and which is noise at your volume." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the biggest packaging trend right now?",
+            a: "In terms of money rather than appearance, right-sizing. Carriers bill the greater of actual and dimensional weight, and USPS cut its dimensional divisor from 166 to 139 in July 2026 to match UPS and FedEx. An oversized box can be billed at several times the weight of a right-sized one holding the same product.",
+          },
+          {
+            q: "What is dimensional weight and how is it calculated?",
+            a: "Length × width × height in inches, divided by the carrier's DIM divisor — currently 139 for USPS, UPS and FedEx on US domestic shipments. You are billed on whichever is higher, that figure or the actual weight. USPS only applies it above one cubic foot; UPS and FedEx apply it to everything and round each dimension up to the next whole inch first.",
+          },
+          {
+            q: "Which tactile finish gives the most impact for the money?",
+            a: "On a short run, soft-touch lamination with spot UV. Neither needs its own die, and the gloss-on-matte contrast is the most visible pairing available. Embossing and foil both carry tooling, which lands hard when it is spread over 300 boxes rather than 5,000.",
+          },
+          {
+            q: "Do packaging EPR laws affect a small brand?",
+            a: "Usually not yet. All seven state programmes have thresholds and small producers generally fall below them. It is worth knowing about because fees scale with material weight and recyclability, so the board and finish you choose at launch are the ones you carry into the volume where it does apply — and changing them later means new tooling.",
+          },
+          {
+            q: "Is a low minimum worth the higher unit price?",
+            a: "It depends on how sure you are of the design. Tooling costs the same at any quantity, so 300 units carry a higher per-unit price — but your tooling exists after run one, so the reorder is cheaper. Compare 300 plus a reorder against a single 1,000, not 300 against 1,000.",
+          },
+          {
+            q: "What is the difference between a swatch and a sample?",
+            a: "A swatch is unprinted material — it tells you how a stock and finish feel and what colour the paper is. A structural blank is your box, unprinted, at the right size. A printed sample is the finished thing. Each answers a different question, and the cheapest one answers the question people most often guess at.",
+          },
+          {
+            q: "Why does spot UV sometimes look like nothing?",
+            a: "Because it needs contrast with what surrounds it. Over gloss lamination the difference is barely visible. Over matte or soft-touch it is dramatic. If both appear on the same panel of a quote, the spec has not been looked at properly.",
+          },
+        ],
+      },
     ],
   },
   {
