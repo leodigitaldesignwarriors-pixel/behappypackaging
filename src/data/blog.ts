@@ -1655,16 +1655,172 @@ export const blogPosts: BlogPost[] = [
     slug: "unboxing-design-tips",
     title: "Designing an Unboxing Experience Customers Actually Photograph",
     excerpt:
-      "A few structural and design choices that separate a forgettable box from one your customers want to share.",
-    date: "2026-04-15",
+      "The structural decisions that happen before a single colour is printed, why the camera changes what works, and the cheapest change with the biggest effect.",
+    date: "2026-12-08",
     category: "Design",
     author: "Be Happy Packaging Team",
     body: [
-      "Most 'unboxing experience' advice focuses on graphics. The structural choices you make before a single color gets printed usually matter more.",
-      "Resistance is part of the experience — a lid that lifts with a little friction, a magnetic closure that clicks shut, a drawer box that slides open smoothly. These moments are what people remember, not just what they see.",
-      "Interior contrast does a lot of work for very little cost. A bright interior print against a neutral exterior, or a printed tissue layer, creates a reveal moment even on a simple folding carton.",
-      "Sequencing matters: what does the customer see first, second, and third as they open the box? Inserts, dividers, and card placement all control that order — treat it as a storyboard, not just protective packaging.",
-      "Finally, build in a reason to keep the box. A reusable structure, a printed thank-you note, or a QR code linking to something useful all give customers a reason to photograph it before it goes in the recycling bin.",
+      { type: "p", text: "Almost every guide to unboxing experience design is really a guide to graphics. Pick a bold colour, add a thank-you card, print the inside. All fine, all cosmetic, and none of it decides whether anyone films the box." },
+      { type: "p", text: "The decisions that do are structural, and they are made weeks earlier — at the dieline stage, before artwork exists. How the box opens. What is visible at each stage. Whether it can be opened with one hand, because the other hand is holding the phone." },
+      { type: "p", text: "That last one is the whole brief in a sentence, and it is the one most brands never consider." },
+
+      { type: "h2", text: "What the camera actually changes" },
+      { type: "p", text: "A box being photographed is doing a different job from a box sitting on a shelf, and the differences are specific." },
+      { type: "p", text: "It has to open one-handed. Someone filming has one hand on the phone. A lid that needs a thumb on each corner, a ribbon that needs untying, a tight friction fit that takes a wiggle — all of them break the shot. The person stops, puts the phone down, opens the box properly, and the moment is gone. Magnetic flip-tops and drawer boxes are popular for unboxing content for this reason, not because they look better in a studio." },
+      { type: "p", text: "It has to survive a phone camera's auto-exposure. Phones meter aggressively, and a high-gloss laminate under a ceiling light or a ring light produces a white blowout across the panel — the artwork underneath simply disappears. Matte and soft-touch finishes scatter the light instead and hold their colour. If your box is going to be filmed indoors, gloss is working against you." },
+      { type: "p", text: "It has to read at arm's length on a small screen. Fine detail, thin type and subtle tonal shifts vanish. Contrast survives." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/photographs-well.png",
+        alt: "How phone cameras treat packaging finishes — gloss blowing out under direct light while matte holds colour — and the one-handed opening test",
+        width: 1600,
+        height: 916,
+      },
+      { type: "p", text: "None of this means a gloss box is a bad box. It means a gloss box is a bad box for this particular job, and that is worth knowing before the finish is locked in." },
+
+      { type: "h2", text: "Resistance: the part people feel rather than see" },
+      { type: "p", text: "The moment people remember is not the graphic. It is the half-second of resistance before the box gives — the slight suction of a close-fitting lid, the click of a magnet, the glide of a drawer. It is physical, and it is entirely a function of structure." },
+      { type: "p", text: "What each closure feels like:" },
+      {
+        type: "table",
+        head: ["Closure", "The moment", "One-handed?", "Cost"],
+        rows: [
+          ["Lid and base", "Slow lift, soft air resistance", "Marginal — depends on fit tolerance", "Lowest rigid option"],
+          ["Magnetic flip-top", "Audible click, lid falls open", "Yes", "Highest — magnets plus labour"],
+          ["Drawer / slide", "Horizontal glide, product appears gradually", "Yes, with a pull tab", "Middle"],
+          ["Book-fold", "Opens like a cover, full reveal at once", "Yes", "Middle"],
+        ],
+      },
+      { type: "p", text: "The fit tolerance on a lid-and-base box is the detail nobody specifies and everybody notices. Too loose and the lid rattles and reads cheap. Too tight and it needs two hands and a wiggle. The difference is well under a millimetre, it is set by the factory, and it is worth asking about explicitly — we build to a deliberate tolerance rather than whatever the die happens to give. [The four closure styles](/blog/rigid-boxes-dallas) covers the structures in more depth." },
+      { type: "p", text: "If you are on a folding carton rather than a [rigid box](/products/rigid), you have less to work with, but not nothing. A tuck-top with a thumb notch opens cleanly one-handed. A sleeve that slides off a tray gives you a genuine reveal for a fraction of rigid pricing." },
+
+      { type: "h2", text: "Interior contrast: the cheapest real upgrade there is" },
+      { type: "p", text: "If you change one thing after reading this, change the inside of the box." },
+      { type: "p", text: "An unprinted interior is grey-brown board or plain white. The lid comes off and the inside of the box looks like the inside of a box. Print the interior a single flat colour — one that contrasts hard with the outside — and the same structure produces an actual reveal: a dark exterior opening onto a saturated interior reads as deliberate and expensive on camera." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/interior-contrast.png",
+        alt: "The same box with an unprinted interior and with a single flat contrast colour printed inside, showing the reveal difference and the cost difference",
+        width: 1600,
+        height: 900,
+      },
+      { type: "p", text: "The reason to do this before anything else is the cost shape. A single flat interior colour is one extra colour on a press that is already running — no tooling, no new die, no extra lead time in most cases. Compared with foil, embossing or a magnetic closure, each of which carries its own tooling charge, it is the cheapest route to a visible difference. On a rigid box the wrap is printed separately from the structure anyway, so an interior wrap is a straightforward add." },
+      { type: "p", text: "Three ways to get the same effect, roughly cheapest first:" },
+      {
+        type: "list",
+        items: [
+          "Printed tissue or a wrap layer — no change to the box at all, and it adds a second stage to the opening. The cheapest version of this whole idea.",
+          "A single flat interior colour — one extra colour, no tooling.",
+          "A contrasting interior board — on rigid, a coloured wrap inside against a different outside. Most striking, most expensive.",
+        ],
+      },
+      { type: "p", text: "A note on restraint: the interior wants one colour, not a pattern and a message and a repeated logo. The reveal works because the eye lands on something clean after something dark. Fill it with detail and the moment flattens." },
+
+      { type: "h2", text: "Sequencing: storyboard the first three seconds" },
+      { type: "p", text: "A good unboxing has an order. A bad one shows everything at once, and the video has nowhere to go after the first frame." },
+      { type: "p", text: "Write down what the customer sees first, second and third, then build the insert to enforce it. This is the actual job of [inserts and fitments](/products/box-inserts) — people think of them as protection, and they are, but structurally they are a device for controlling what is visible when." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/reveal-sequence.png",
+        alt: "A four-stage unboxing storyboard — shipper, box exterior, tissue layer, product in its insert — with what the camera sees at each stage",
+        width: 1600,
+        height: 940,
+      },
+      { type: "p", text: "The pattern that works most reliably:" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Plain outer shipper. Deliberately unexciting — it makes the next step land.",
+          "The box itself, closed. This is the frame that gets screenshotted, so it carries the brand.",
+          "One concealing layer — tissue, a card, a printed liner. It delays the product by a beat and it is where interior contrast does its work.",
+          "The product, held in position rather than loose. A product sitting square in a fitted insert photographs; a product lying at an angle in a loose box does not.",
+        ],
+      },
+      { type: "p", text: "Two sequencing mistakes worth naming. Putting the thank-you card on top, where it blocks the product in the one frame people actually keep — put it underneath or to the side, so it is a second discovery rather than an obstacle. And over-layering: more than about three stages and people get impatient rather than charmed. Three is plenty." },
+      { type: "p", text: "The ordering rule that makes inserts work: measure the product, design the insert around it, then size the box to the insert. Doing it the other way round — picking box dimensions first — is how products end up loose, crooked and unphotographable." },
+
+      { type: "h2", text: "A reason to keep the box" },
+      { type: "p", text: "A box that gets kept is a box that keeps working. The honest version of this is narrow, though: most boxes get recycled within a minute, and designing every box as a keepsake is a way to spend money on packaging nobody keeps." },
+      { type: "p", text: "What actually earns a second life:" },
+      {
+        type: "list",
+        items: [
+          "A rigid box sized to something people store — small flat items, jewellery, cables, cards. Rigid structure holds its shape, which is the whole reason it gets reused.",
+          "A magnetic closure, which makes the box re-closable rather than just re-openable.",
+          "An interior that looks finished when empty. Most boxes look like packaging once the product is out; one that does not, stays on a desk.",
+        ],
+      },
+      { type: "p", text: "What does not: a printed instruction to reuse the box, a QR code to a landing page nobody visits, or a slogan on the inside lid. Those are asks, not reasons." },
+      { type: "p", text: "And if the box is going to be kept and photographed, that makes the recyclability trade-off easier rather than harder — a box with a long second life is a different proposition from a laminated carton binned on arrival. [What actually matters in sustainable materials](/blog/sustainable-packaging-materials-explained) covers where lamination costs you." },
+
+      { type: "h2", text: "What to cut" },
+      { type: "p", text: "Budget spent where the camera never looks is the most common waste in this category." },
+      {
+        type: "list",
+        items: [
+          "Foil or spot UV on the base of the box. Nobody films the underside.",
+          "Full-coverage interior patterns. More expensive than a flat colour and less effective, because the reveal needs somewhere for the eye to rest.",
+          "Premium finishes on the outer shipper. It arrives scuffed from the courier regardless, and the plain shipper is doing useful work as the dull frame before the interesting one.",
+          "A fifth and sixth layer of tissue and card. Past three stages this reads as packaging waste, which is the opposite of the impression you are paying for.",
+          "High-gloss lamination on anything meant to be filmed indoors — covered above, and it is the one people are most surprised by.",
+        ],
+      },
+      { type: "p", text: "Move that budget to the closure and the interior. Those two carry almost the whole effect." },
+
+      { type: "h2", text: "The order to decide things in" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Decide how it opens. Structural, set at dieline stage, and the hardest to change later.",
+          "Check it opens one-handed. Physically try it on the structural sample, phone in the other hand.",
+          "Measure the product and design the insert. Sequencing is built here, not decorated on afterwards.",
+          "Pick the interior contrast colour. Cheapest high-impact decision available.",
+          "Choose the exterior finish with the camera in mind — matte or soft-touch if it will be filmed indoors.",
+          "Then do the graphics. They matter, but they are the last mile, not the foundation.",
+        ],
+      },
+      { type: "p", text: "The one worth paying for before you commit is step two, and it costs almost nothing: a [structural sample](/samples) — the box made up in plain unprinted board, no artwork. You find out how the lid feels, whether it opens one-handed, and whether your product sits square, while all of that is still cheap to change. Approving a dieline on screen and discovering the fit at the production run is the expensive version of the same lesson." },
+      { type: "p", text: "Send us the product and how you want the box to open, and we will quote the structure first and the artwork second — which is the order that actually determines whether anyone photographs it." },
+
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What makes packaging photographable?",
+            a: "Contrast, a clear reveal, and a product held square in its insert. Then the practical constraints of a phone: it has to open one-handed because the other hand is filming, and a high-gloss finish will blow out under indoor light and lose the artwork underneath.",
+          },
+          {
+            q: "Which closure is best for unboxing?",
+            a: "Magnetic flip-top gives the most definite moment — an audible click and a lid that falls open one-handed. A drawer box is a cheaper alternative with a gradual reveal. A lid-and-base box can work well but depends entirely on fit tolerance, which is worth specifying rather than leaving to the die.",
+          },
+          {
+            q: "Is interior printing worth the cost?",
+            a: "It is usually the best value change available. A single flat interior colour is one extra colour on a press already running, with no tooling, and it turns an ordinary opening into a reveal. Compared with foil, embossing or a magnetic close, each of which carries a tooling charge, the cost-to-effect ratio is much better.",
+          },
+          {
+            q: "How many layers should an unboxing have?",
+            a: "Three stages is the sweet spot — closed box, one concealing layer, product. Fewer and there is no reveal; more and it reads as impatience-testing and as packaging waste.",
+          },
+          {
+            q: "Do I need a rigid box for a good unboxing?",
+            a: "No. A sleeve sliding off a tray, or a tuck-top carton with a thumb notch and a printed interior, gives a real reveal at folding-carton prices. Rigid earns its cost when the box is meant to be kept.",
+          },
+          {
+            q: "Matte or gloss?",
+            a: "Matte or soft-touch for anything likely to be filmed indoors, because gloss blows out under direct and ring lighting. Gloss still has its place on a retail shelf under diffuse lighting, where the depth of colour works for you.",
+          },
+          {
+            q: "Where should the thank-you card go?",
+            a: "Not on top of the product. The frame where the box first opens is the one people keep, and a card lying across the product blocks it. Underneath or alongside, so it is a second discovery.",
+          },
+          {
+            q: "Can I test this before committing?",
+            a: "Yes, and you should. A structural sample is the box made up in plain unprinted board — it answers how the lid feels, whether it opens one-handed and whether the product sits square, while those are still cheap to change.",
+          },
+        ],
+      },
     ],
   },
 ];
