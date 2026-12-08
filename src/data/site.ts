@@ -36,6 +36,12 @@ export const siteConfig = {
     // TODO: client to confirm a WhatsApp number, if used
     whatsapp: "",
   },
+  chat: {
+    // Tawk.to embed id in the form "PROPERTY_ID/WIDGET_ID" — the last two path
+    // segments of the src URL on Tawk's Admin > Chat Widget screen.
+    // Left empty the widget is not rendered and no third-party script loads.
+    tawkId: "",
+  },
   social: {
     // TODO: client to confirm social handles
     instagram: "",
