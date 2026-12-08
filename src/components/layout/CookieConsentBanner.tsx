@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 const STORAGE_KEY = "bhp_cookie_consent";
+export const CONSENT_EVENT = "bhp:cookie-consent";
 type Consent = "accepted" | "declined";
 
 export function getCookieConsent(): Consent | null {
@@ -23,6 +24,9 @@ export default function CookieConsentBanner() {
   const setConsent = (consent: Consent) => {
     window.localStorage.setItem(STORAGE_KEY, consent);
     setVisible(false);
+    // Third-party scripts gated on consent (the chat widget) listen for this so
+    // they can start in the same session rather than on the next page load.
+    window.dispatchEvent(new CustomEvent(CONSENT_EVENT, { detail: consent }));
   };
 
   return (
