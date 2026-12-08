@@ -19,7 +19,6 @@ export default function BlogIndexPage() {
   return (
     <>
       <PageHero
-        tone="light"
         eyebrow="Blog"
         title="Packaging, explained."
         subtitle="Trends, sustainability breakdowns, and design tips — from the team designing and manufacturing your packaging."
