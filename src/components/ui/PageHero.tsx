@@ -71,7 +71,11 @@ export default function PageHero({
           />
         </div>
       </Parallax>
-      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/30" />
+      {/* The headline sits in the left column, so darken that side for contrast
+          and let the right of the banner come through almost unobscured. The
+          second layer is a short bottom fade that settles the section edge. */}
+      <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/55 to-ink/10" />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-transparent" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 pb-20 pt-36 sm:px-6 lg:px-8 lg:pb-28 lg:pt-44">
         <Reveal stagger={0.1} className="max-w-2xl">
