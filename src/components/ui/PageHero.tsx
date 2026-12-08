@@ -67,6 +67,7 @@ export default function PageHero({
             src={heroImage}
             priority
             sizes="100vw"
+            decorative
           />
         </div>
       </Parallax>

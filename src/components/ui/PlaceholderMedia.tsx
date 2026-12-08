@@ -14,6 +14,12 @@ interface PlaceholderMediaProps {
   /** Set true for above-the-fold images (hero banners) to skip lazy-loading. */
   priority?: boolean;
   sizes?: string;
+  /**
+   * Background use, e.g. a full-bleed hero behind headline text. Keeps the
+   * pattern but drops the centred icon and caption, which otherwise show
+   * through the copy until a real photo is dropped in.
+   */
+  decorative?: boolean;
 }
 
 // TODO: replace remaining placeholders with real photography — pass `src` once
@@ -28,6 +34,7 @@ export default function PlaceholderMedia({
   src,
   priority = false,
   sizes = "(max-width: 768px) 100vw, 50vw",
+  decorative = false,
 }: PlaceholderMediaProps) {
   const toneClasses: Record<string, string> = {
     light: "bg-off-white",
@@ -79,6 +86,7 @@ export default function PlaceholderMedia({
       role="img"
       aria-label={label || "Placeholder image"}
     >
+      {decorative ? null : (
       <div className="flex flex-col items-center gap-2 text-center">
         <ImageIcon
           size={22}
@@ -96,6 +104,7 @@ export default function PlaceholderMedia({
           </span>
         )}
       </div>
+      )}
     </div>
   );
 }
