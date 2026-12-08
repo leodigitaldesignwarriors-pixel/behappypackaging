@@ -4,7 +4,7 @@ import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
 import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { blogPosts } from "@/data/blog";
-import { cacheBustedSrc } from "@/lib/cacheBust";
+import { cacheBustedSrc, heroImageSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -22,6 +22,8 @@ export default function BlogIndexPage() {
         eyebrow="Blog"
         title="Packaging, explained."
         subtitle="Trends, sustainability breakdowns, and design tips — from the team designing and manufacturing your packaging."
+        mediaLabel="A folding carton dieline and the box it becomes"
+        heroImage={heroImageSrc("/images/hero/blog-hero.jpg")}
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
