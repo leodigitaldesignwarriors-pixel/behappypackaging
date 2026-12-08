@@ -4,6 +4,7 @@ import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
 import PillButton from "@/components/ui/PillButton";
 import { siteConfig } from "@/data/site";
+import { heroImageSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
   title: "Samples",
@@ -16,9 +17,28 @@ export default function SamplesPage() {
     <>
       <PageHero
         eyebrow="Samples"
-        title="Try before you commit."
-        subtitle="See and feel your packaging before you place a production order — two sample tiers, depending on format."
-      />
+        title="Hold it before you order 300 of it."
+        subtitle="A sample answers the things a PDF proof cannot — how the board feels, how the lid sits, whether the colour is the colour you approved."
+        mediaLabel="Printed box samples and paper swatches"
+        heroImage={heroImageSrc("/images/hero/samples-hero.jpg")}
+      >
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <span className="rounded-full border border-off-white/25 px-4 py-2 text-sm text-off-white/90">
+            ${siteConfig.samples.printedSmall.price} printed sample
+          </span>
+          <span className="rounded-full border border-off-white/25 px-4 py-2 text-sm text-off-white/90">
+            ${siteConfig.samples.paperLarge.price} paper swatches
+          </span>
+          <span className="rounded-full border border-off-white/25 px-4 py-2 text-sm text-off-white/90">
+            Most brands order one with their first quote
+          </span>
+        </div>
+        <div className="mt-8">
+          <PillButton href="/get-a-quote?type=sample" variant="yellow" size="lg" cursorText="Samples">
+            Request a Sample
+          </PillButton>
+        </div>
+      </PageHero>
 
       <section className="mx-auto max-w-5xl px-4 py-20 sm:px-6 lg:px-8">
         <Reveal stagger={0.1} className="grid grid-cols-1 gap-6 md:grid-cols-2">
