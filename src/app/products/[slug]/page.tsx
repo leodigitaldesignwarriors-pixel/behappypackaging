@@ -7,7 +7,6 @@ import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import PillButton from "@/components/ui/PillButton";
 import CardCarousel from "@/components/ui/CardCarousel";
 import FAQAccordion from "@/components/ui/FAQAccordion";
-import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import FinishingAddons from "@/components/sections/FinishingAddons";
 import QuoteForm from "@/components/forms/QuoteForm";
 import { getProductBySlug, products } from "@/data/products";
@@ -215,8 +214,6 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           </Reveal>
         </div>
       </section>
-
-      <WhatsAppButton message={`Hi! I'm interested in ${product.name} packaging.`} />
     </>
   );
 }
