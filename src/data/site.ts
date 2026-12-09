@@ -40,7 +40,7 @@ export const siteConfig = {
     // Tawk.to embed id in the form "PROPERTY_ID/WIDGET_ID" — the last two path
     // segments of the src URL on Tawk's Admin > Chat Widget screen.
     // Left empty the widget is not rendered and no third-party script loads.
-    tawkId: "",
+    tawkId: "6b194274f41b7043e656ea44/1k9dan5us",
   },
   social: {
     // TODO: client to confirm social handles
