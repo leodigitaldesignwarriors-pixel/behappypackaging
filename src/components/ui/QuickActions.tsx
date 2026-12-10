@@ -17,6 +17,7 @@ import { siteConfig } from "@/data/site";
 
 type TawkApi = {
   maximize?: () => void;
+  isChatMaximized?: () => boolean;
   onChatMaximized?: () => void;
   onChatMinimized?: () => void;
 };
@@ -47,7 +48,17 @@ export default function QuickActions() {
       setChatOpen(false);
     };
 
+    // Tawk restores a previously-open panel without firing onChatMaximized, so
+    // poll as a safety net: without it the pills sit behind the chat window on
+    // a return visit.
+    const sync = () => {
+      if (typeof api.isChatMaximized === "function") setChatOpen(api.isChatMaximized());
+    };
+    sync();
+    const timer = window.setInterval(sync, 500);
+
     return () => {
+      window.clearInterval(timer);
       api.onChatMaximized = previousMaximized;
       api.onChatMinimized = previousMinimized;
     };
