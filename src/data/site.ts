@@ -33,8 +33,7 @@ export const siteConfig = {
     email: "hello@behappypackaging.com",
     phone: "+1 (672) 273-0521",
     address: "1500 N Grant St Ste C, Denver, CO 80203, United States",
-    // TODO: client to confirm a WhatsApp number, if used
-    whatsapp: "",
+    whatsapp: "+1 (672) 273-0521",
   },
   chat: {
     // Tawk.to embed id in the form "PROPERTY_ID/WIDGET_ID" — the last two path
