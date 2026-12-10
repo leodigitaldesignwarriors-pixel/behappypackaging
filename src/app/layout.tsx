@@ -12,6 +12,7 @@ import Footer from "@/components/layout/Footer";
 import CookieConsentBanner from "@/components/layout/CookieConsentBanner";
 import TawkChat from "@/components/layout/TawkChat";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
+import QuickActions from "@/components/ui/QuickActions";
 import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
 import PageTransition from "@/components/providers/PageTransition";
 import { siteConfig } from "@/data/site";
@@ -74,6 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <CookieConsentBanner />
           <TawkChat />
           <WhatsAppButton />
+          <QuickActions />
         </SmoothScrollProvider>
       </body>
     </html>
