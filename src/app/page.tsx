@@ -16,12 +16,15 @@ import PillButton from "@/components/ui/PillButton";
 import CardCarousel from "@/components/ui/CardCarousel";
 import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import FAQAccordion from "@/components/ui/FAQAccordion";
+import JsonLd from "@/components/seo/JsonLd";
 import QuoteForm from "@/components/forms/QuoteForm";
 import { products } from "@/data/products";
 import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
+import { faqPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: "Custom Packaging & Design Services",
   description:
     "Folding cartons, corrugated, rigid boxes, displays, labels, bags, and eco-friendly packaging — designed and manufactured for brands of any size. 300-unit MOQ, 12–15 day door-to-door delivery.",
@@ -65,6 +68,7 @@ const sustainabilityFeatures = [
 export default function HomePage() {
   return (
     <>
+      <JsonLd schema={faqPageSchema(siteConfig.faqs)} />
       {/* Hero */}
       <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-ink text-off-white">
         <Parallax speed={0.5} className="absolute inset-0">
@@ -93,8 +97,9 @@ export default function HomePage() {
             </h1>
             <p className="mt-5 max-w-lg text-base text-off-white/80 sm:mt-6 sm:text-lg">
               Folding cartons, rigid boxes, corrugated, displays, bags, and eco-friendly
-              packaging — designed and manufactured from a 100-unit minimum, delivered in
-              12–15 days door-to-door.
+              packaging — designed and manufactured from a {siteConfig.moq}-unit minimum,
+              delivered in {siteConfig.turnaround.min}–{siteConfig.turnaround.max} days
+              door-to-door.
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <PillButton href="/get-a-quote" variant="yellow" size="lg" cursorText="Quote">

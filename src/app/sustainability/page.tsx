@@ -8,6 +8,7 @@ import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/sustainability" },
   title: "Sustainability",
   description:
     "FSC-certified and recycled materials, curbside recyclable stock, soy and water-based inks, and right-sized dielines — sustainability built into how we manufacture, not bolted on after.",

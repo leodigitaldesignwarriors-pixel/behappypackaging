@@ -7,6 +7,7 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact",
   description: `Get in touch with ${siteConfig.name} — questions about quotes, samples, or design services.`,
 };

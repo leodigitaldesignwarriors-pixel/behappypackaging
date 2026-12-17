@@ -7,6 +7,7 @@ import { blogPosts } from "@/data/blog";
 import { cacheBustedSrc, heroImageSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog" },
   title: "Blog",
   description: "Packaging trends, sustainability breakdowns, and design tips from the Be Happy Packaging team.",
 };

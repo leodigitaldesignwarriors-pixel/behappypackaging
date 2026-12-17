@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
       "Which closure style fits your product, what actually drives the unit price, and when the clock really starts on a quoted lead time.",
     date: "2026-12-01",
     category: "Rigid Boxes",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "Most brands in Dallas who ask us about rigid boxes are really asking three questions: which style fits the product, what it will cost at the quantity they can afford, and whether it will arrive before their launch date. This guide answers all three." },
       { type: "p", text: "Rigid boxes are the heaviest-feeling packaging you can buy — the setup box used for fragrance, jewellery, premium spirits, candle sets and gifting. They also cost two to four times what a folding carton costs, take longer to make, and carry minimums that stop a lot of small brands in their tracks. Knowing that in advance is the difference between a launch that ships on time and a quote that sits unanswered in your inbox for three weeks." },
@@ -269,7 +269,7 @@ export const blogPosts: BlogPost[] = [
       "Which closure suits which beauty SKU, how to spec an insert for glass, which finishes survive a ring light, and how to get a colour match you can trust.",
     date: "2026-12-01",
     category: "Rigid Boxes",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "A beauty box has three jobs, and most briefs we receive account for one of them." },
       { type: "p", text: "It has to hold up on a shelf or a counter, next to competitors who have spent more than you have. It has to get a glass bottle from a warehouse to a doorstep without a single chip. And it has to photograph — on your product page, in a creator's unboxing video, on the customer's own feed. Those three jobs pull in different directions. The finish that looks richest under store lighting can be the one that throws glare on camera. The insert that protects best is the one that looks cheapest when the lid comes off." },
@@ -442,7 +442,7 @@ export const blogPosts: BlogPost[] = [
       "What a 1,000-unit minimum is actually protecting, what changes when you drop to 300, and the five levers that make a short rigid run work.",
     date: "2026-12-01",
     category: "Rigid Boxes",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "You found a rigid box you liked, asked for a quote, and got a number attached to a condition: minimum order 1,000 units. Per design." },
       { type: "p", text: "If you are launching one SKU and have no idea how it will sell, that is a large bet on a box. If you are launching a range, it is an enormous one. And the frustrating part is that the minimum is rarely explained — it arrives as a rule, as though it were a law of physics rather than a commercial decision somebody made." },
@@ -619,7 +619,7 @@ export const blogPosts: BlogPost[] = [
       "The six variables behind every quote, the sheet-yield trick nobody explains, what tooling really buys you, and seven ways to bring the number down.",
     date: "2026-12-01",
     category: "Pricing",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "The honest short answer: nobody can quote a custom box from a photograph, and anyone who does is guessing." },
       { type: "p", text: "That sounds evasive. It isn't. Two boxes that look identical in a product shot can differ by three times in price, because the things that drive cost — board thickness, how many fit on a printing sheet, whether that gold is foil or printed, whether the colour is a mixed Pantone or a process build — are mostly invisible in a photo." },
@@ -775,7 +775,7 @@ export const blogPosts: BlogPost[] = [
       "Seven questions that separate a factory from a reseller, what a good answer sounds like, and a scorecard for comparing three suppliers fairly.",
     date: "2026-12-01",
     category: "Buying Guide",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "Every packaging supplier's website says the same four things: premium quality, fast turnaround, competitive pricing, dedicated service. None of it tells you anything." },
       { type: "p", text: "What separates suppliers is not what they claim but how they answer specific questions — and crucially, how specifically they answer them. A factory gives you numbers and process. A reseller gives you adjectives. You can usually tell which you are dealing with inside two emails, if you ask the right things." },
@@ -946,7 +946,7 @@ export const blogPosts: BlogPost[] = [
       "Food packaging has rules the rest of packaging does not. Contact specifications, grease and steam, pouch minimums, labelling and Texas sales tax.",
     date: "2026-12-02",
     category: "Food & Beverage",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "Dallas has a deep food and beverage scene — early-stage brands, established processors, and the brokers and distributors that help them scale. What it does not have much of is a supplier willing to print a few hundred food-safe boxes for a brand that is still finding its market." },
       { type: "p", text: "Food packaging also carries constraints the rest of packaging does not. Every other category asks what the box should look like. Food asks what it is allowed to touch, whether it will survive grease, and what the law requires printed on the panel — and all three have to be settled before the die is cut, not after." },
@@ -1127,7 +1127,7 @@ export const blogPosts: BlogPost[] = [
       "Three box families, three cost brackets. What each one is, where the minimums land, how they recycle, and the one question that resolves most cases.",
     date: "2026-12-02",
     category: "Guides",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "Most packaging decisions come down to picking one of three structures. Get it right and everything downstream — cost, protection, how the box photographs, whether it survives a courier — falls into place. Get it wrong and you are paying rigid-box money for something that goes in the recycling thirty seconds after it arrives." },
       { type: "p", text: "The three families are folding cartons, corrugated and rigid. They look more similar in a photograph than they are in the hand, and they sit in genuinely different cost brackets — a rigid box can cost four times a folding carton of identical dimensions." },
@@ -1317,7 +1317,7 @@ export const blogPosts: BlogPost[] = [
       "Not the trends that look good in a mood board — the five that changed what a box costs, what it has to be made of, and how few you can order.",
     date: "2026-12-03",
     category: "Trends",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "Most packaging trend pieces describe what boxes look like. The five below changed what boxes cost, what they are allowed to be made of, and how few you can order — which is a different and more useful list." },
       { type: "p", text: "Two of them have dates attached. A carrier rule change in July reset the shipping maths on every oversized box in the country, and packaging regulation went from proposed to invoiced in two states. The other three are slower shifts we have watched play out across our own order book." },
@@ -1468,7 +1468,7 @@ export const blogPosts: BlogPost[] = [
       "Four sustainable packaging materials claims, what each one is actually certifying, and the one decision that matters more than all of them put together.",
     date: "2026-12-03",
     category: "Sustainability",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "\"Eco-friendly packaging\" is not a specification. It is a feeling, and suppliers sell it as one. Underneath the word sit four claims that can actually be checked — where the fibre came from, how much of it was used before, what the ink is made of, and whether the finished box survives a recycling facility." },
       { type: "p", text: "They are not equally important, they do not overlap the way people assume, and one of them is routinely oversold. This guide goes through each: what it certifies, what it does not, and what it costs you in practice." },
@@ -1658,7 +1658,7 @@ export const blogPosts: BlogPost[] = [
       "The structural decisions that happen before a single colour is printed, why the camera changes what works, and the cheapest change with the biggest effect.",
     date: "2026-12-08",
     category: "Design",
-    author: "Be Happy Packaging Team",
+    author: "Hammad Shahid",
     body: [
       { type: "p", text: "Almost every guide to unboxing experience design is really a guide to graphics. Pick a bold colour, add a thank-you card, print the inside. All fine, all cosmetic, and none of it decides whether anyone films the box." },
       { type: "p", text: "The decisions that do are structural, and they are made weeks earlier — at the dieline stage, before artwork exists. How the box opens. What is visible at each stage. Whether it can be opened with one hand, because the other hand is holding the phone." },

@@ -39,8 +39,8 @@ export const caseStudies: CaseStudy[] = [
     productName: "Pouches",
     headline: "Low-minimum pouches for a seasonal small-batch launch",
     summary:
-      "Northfork wanted to test a limited seasonal roast without committing to their usual production volume. We ran a 250-unit batch of degassing-valve pouches with a kraft-look finish so they could test the market first.",
-    results: ["250-unit test run, no large minimum required", "Degassing valve for fresh-roast coffee", "Sold out in 5 days, reordered at 3x volume"],
+      "Northfork wanted to test a limited seasonal roast without committing to their usual production volume. We ran a single 300-unit batch of degassing-valve pouches with a kraft-look finish so they could test the market first.",
+    results: ["300-unit test run, no large minimum required", "Degassing valve for fresh-roast coffee", "Sold out in 5 days, reordered at 3x volume"],
     quote:
       "Low minimums meant we could finally test a limited seasonal design without ordering ten thousand units. It sold out in five days.",
     quoteAuthor: "Marcus Obi",
@@ -59,7 +59,7 @@ export const caseStudies: CaseStudy[] = [
     results: [
       "Food-safe folding carton, right-sized for an assorted cookie box",
       "Full-color branding printed on the interior, not just the exterior",
-      "100-unit minimum, so a small bakery could order without an enterprise-scale commitment",
+      "300-unit minimum, so a small bakery could order without an enterprise-scale commitment",
     ],
     // TODO: no customer quote provided for this case study yet — add one if the client shares feedback.
     galleryCount: 2,

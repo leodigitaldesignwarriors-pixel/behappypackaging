@@ -3,6 +3,7 @@ import LegalContent from "@/components/ui/LegalContent";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/shipping-policy" },
   title: "Shipping Policy",
   description: `Where and how ${siteConfig.name} ships custom packaging orders.`,
 };

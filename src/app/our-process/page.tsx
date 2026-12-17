@@ -10,6 +10,7 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/our-process" },
   title: "Our Process",
   description:
     "From brief to delivery in 12–15 days: brief & quote, design & dieline, prototype & proof, print & deliver.",

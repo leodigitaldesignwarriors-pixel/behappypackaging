@@ -9,7 +9,16 @@ export const siteConfig = {
   get yearsInBusiness() {
     return new Date().getFullYear() - this.foundedYear;
   },
-  basedIn: "USA",
+  // Where the factory actually is. Quoting, design and support run from here too.
+  basedIn: "Lahore, Pakistan",
+  facility: {
+    city: "Lahore",
+    region: "Punjab",
+    country: "Pakistan",
+    countryCode: "PK",
+  },
+  // Most US clients sit in Dallas/DFW — this is a client-base fact, not a location claim.
+  primaryMarket: "Dallas & DFW",
   moq: 300,
   turnaround: { min: 12, max: 15, unit: "days" },
   shipsTo: ["USA", "UK", "Canada"] as const,
@@ -32,7 +41,8 @@ export const siteConfig = {
   contact: {
     email: "hello@behappypackaging.com",
     phone: "+1 (672) 273-0521",
-    address: "1500 N Grant St Ste C, Denver, CO 80203, United States",
+    // City-level only until the client supplies the street address for the facility.
+    address: "Lahore, Punjab, Pakistan",
     whatsapp: "+1 (672) 273-0521",
   },
   chat: {
@@ -48,6 +58,28 @@ export const siteConfig = {
     linkedin: "",
     pinterest: "",
   },
+  // Certificate numbers and issuing bodies to be supplied by the client — a
+  // certification is only rendered with its number once `number` is filled in.
+  certifications: [
+    {
+      name: "ISO 9001:2015",
+      scope: "Quality management system",
+      issuer: "",
+      number: "",
+    },
+    {
+      name: "FSC Chain of Custody",
+      scope: "Certified and recycled paper stock",
+      issuer: "",
+      number: "",
+    },
+    {
+      name: "Food-grade stock & inks",
+      scope: "Direct and indirect food contact packaging",
+      issuer: "",
+      number: "",
+    },
+  ],
   industries: [
     { slug: "cosmetic-beauty", name: "Cosmetic & Beauty" },
     { slug: "food-beverage", name: "Food & Beverage" },

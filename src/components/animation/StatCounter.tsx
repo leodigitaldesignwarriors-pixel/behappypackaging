@@ -12,7 +12,11 @@ interface StatCounterProps {
   className?: string;
 }
 
-/** Animates a number from 0 to `value` when scrolled into view. */
+/**
+ * Renders the real number in the server markup, then animates 0 → `value` once the
+ * element is hydrated and scrolled into view. Rendering `0` server-side (as this used
+ * to) meant crawlers and AI readers saw "0+ years in business" on every page.
+ */
 export default function StatCounter({
   value,
   prefix = "",
@@ -32,6 +36,8 @@ export default function StatCounter({
       count.set(value);
       return;
     }
+    // Only now — after hydration — is it safe to drop back to 0 and count up.
+    count.set(0);
     const controls = animate(count, value, { duration, ease: [0.16, 1, 0.3, 1] });
     return () => controls.stop();
   }, [isInView, reducedMotion, value, duration, count]);
@@ -47,7 +53,7 @@ export default function StatCounter({
 
   return (
     <span ref={ref} className={className}>
-      {prefix}0{suffix}
+      {`${prefix}${value.toLocaleString("en-US")}${suffix}`}
     </span>
   );
 }

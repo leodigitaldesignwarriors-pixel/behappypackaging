@@ -3,6 +3,7 @@ import LegalContent from "@/components/ui/LegalContent";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy Policy",
   description: `How ${siteConfig.name} collects, uses, and protects your information.`,
 };

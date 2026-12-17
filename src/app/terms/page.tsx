@@ -3,6 +3,7 @@ import LegalContent from "@/components/ui/LegalContent";
 import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms" },
   title: "Terms of Service",
   description: `Terms governing your use of ${siteConfig.domain} and orders placed with ${siteConfig.name}.`,
 };

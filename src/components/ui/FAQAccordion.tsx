@@ -24,24 +24,26 @@ export default function FAQAccordion({ items, className }: FAQAccordionProps) {
         const isOpen = openIndex === index;
         return (
           <div key={item.question} className="py-2">
-            <button
-              type="button"
-              onClick={() => setOpenIndex(isOpen ? null : index)}
-              aria-expanded={isOpen}
-              className="flex w-full cursor-pointer items-center justify-between gap-4 py-4 text-left"
-            >
-              <span className="font-heading text-base font-semibold text-ink sm:text-lg">
-                {item.question}
-              </span>
-              <Plus
-                weight="bold"
-                size={18}
-                className={clsx(
-                  "shrink-0 text-ink transition-transform duration-300",
-                  isOpen && "rotate-45"
-                )}
-              />
-            </button>
+            {/* The question is a real h3 so it is extractable as a heading, with the
+                button inside it — the WAI-ARIA accordion pattern. */}
+            <h3 className="font-heading text-base font-semibold text-ink sm:text-lg">
+              <button
+                type="button"
+                onClick={() => setOpenIndex(isOpen ? null : index)}
+                aria-expanded={isOpen}
+                className="flex w-full cursor-pointer items-center justify-between gap-4 py-4 text-left"
+              >
+                <span>{item.question}</span>
+                <Plus
+                  weight="bold"
+                  size={18}
+                  className={clsx(
+                    "shrink-0 text-ink transition-transform duration-300",
+                    isOpen && "rotate-45"
+                  )}
+                />
+              </button>
+            </h3>
             <div
               className="grid transition-[grid-template-rows] duration-300 ease-out"
               style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}

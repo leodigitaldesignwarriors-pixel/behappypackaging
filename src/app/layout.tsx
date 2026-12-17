@@ -15,7 +15,9 @@ import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import QuickActions from "@/components/ui/QuickActions";
 import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
 import PageTransition from "@/components/providers/PageTransition";
+import JsonLd from "@/components/seo/JsonLd";
 import { siteConfig } from "@/data/site";
+import { organizationSchema, webSiteSchema } from "@/lib/schema";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -58,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${outfit.variable} ${rubik.variable} antialiased`}>
       <body className="flex min-h-dvh flex-col bg-off-white text-ink cursor-none-capable">
+        <JsonLd schema={[organizationSchema(), webSiteSchema()]} />
         <SmoothScrollProvider>
           <CustomCursor />
           <a

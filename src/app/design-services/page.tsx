@@ -9,6 +9,7 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/design-services" },
   title: "Design Services",
   description:
     "Structural and dieline design, brand application, 3D visualization, and prototyping — packaging design as a standalone service, whether or not you manufacture with us.",

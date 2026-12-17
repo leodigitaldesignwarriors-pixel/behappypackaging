@@ -11,7 +11,9 @@ import FinishingAddons from "@/components/sections/FinishingAddons";
 import QuoteForm from "@/components/forms/QuoteForm";
 import { getProductBySlug, products } from "@/data/products";
 import { siteConfig } from "@/data/site";
+import JsonLd from "@/components/seo/JsonLd";
 import { cacheBustedSrc } from "@/lib/cacheBust";
+import { breadcrumbSchema, faqPageSchema, productSchema } from "@/lib/schema";
 
 interface ProductPageProps {
   params: Promise<{ slug: string }>;
@@ -28,6 +30,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   return {
     title: `${product.name} — ${product.tagline}`,
     description: product.description.slice(0, 155),
+    alternates: { canonical: `/products/${product.slug}` },
   };
 }
 
@@ -45,6 +48,18 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
 
   return (
     <>
+      <JsonLd
+        schema={[
+          productSchema(product),
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Products", path: "/products" },
+            { name: product.name, path: `/products/${product.slug}` },
+          ]),
+          faqPageSchema(product.faqs),
+        ]}
+      />
+
       {/* Breadcrumb */}
       <div className="border-b border-black/5 bg-off-white">
         <div className="mx-auto flex max-w-7xl items-center gap-1.5 px-4 py-4 text-xs font-medium text-stone sm:px-6 lg:px-8">

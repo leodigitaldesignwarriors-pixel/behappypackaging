@@ -6,7 +6,10 @@ import Reveal from "@/components/animation/Reveal";
 import BlogBody from "@/components/ui/BlogBody";
 import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { blogPosts, getBlogPostBySlug, getRelatedPosts } from "@/data/blog";
+import { siteConfig } from "@/data/site";
+import JsonLd from "@/components/seo/JsonLd";
 import { cacheBustedSrc } from "@/lib/cacheBust";
+import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/schema";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -20,7 +23,21 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
   if (!post) return {};
-  return { title: post.title, description: post.excerpt };
+  return {
+    title: post.title,
+    description: post.excerpt,
+    alternates: { canonical: `/blog/${post.slug}` },
+    authors: [{ name: post.author }],
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.excerpt,
+      url: `/blog/${post.slug}`,
+      publishedTime: post.date,
+      authors: [post.author],
+      images: [{ url: `/images/blog/${post.slug}.jpg` }],
+    },
+  };
 }
 
 function formatDate(dateString: string) {
@@ -38,18 +55,28 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     (item): item is Extract<typeof item, { type: "faq" }> =>
       typeof item !== "string" && item.type === "faq",
   );
-  const faqSchema = faqBlock && {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqBlock.items.map(({ q, a }) => ({
-      "@type": "Question",
-      name: q,
-      acceptedAnswer: { "@type": "Answer", text: a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") },
-    })),
-  };
+  const schemas: object[] = [
+    articleSchema(post),
+    breadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blog" },
+      { name: post.title, path: `/blog/${post.slug}` },
+    ]),
+  ];
+  if (faqBlock) {
+    schemas.push(
+      faqPageSchema(
+        faqBlock.items.map(({ q, a }) => ({
+          question: q,
+          answer: a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"),
+        })),
+      ),
+    );
+  }
 
   return (
     <>
+      <JsonLd schema={schemas} />
       <article className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal>
           <Link
@@ -69,7 +96,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <h1 className="mt-3 font-heading text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">
             {post.title}
           </h1>
-          <p className="mt-3 text-sm text-stone">By {post.author}</p>
+          <p className="mt-3 text-sm text-stone">
+            By <span className="font-semibold text-ink">{post.author}</span>, {siteConfig.name} ·{" "}
+            <time dateTime={post.date}>{formatDate(post.date)}</time>
+          </p>
         </Reveal>
 
         <Reveal delay={0.05} className="my-10">
@@ -90,12 +120,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <BlogBody body={post.body} />
         </Reveal>
 
-        {faqSchema && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-          />
-        )}
       </article>
 
       {related.length > 0 && (

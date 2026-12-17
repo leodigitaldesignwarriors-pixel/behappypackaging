@@ -7,6 +7,7 @@ import { siteConfig } from "@/data/site";
 import { heroImageSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/samples" },
   title: "Samples",
   description:
     "Two ways to try before you commit: $99 printed samples for small-format boxes, or $99 unprinted paper samples for large-format boxes.",
