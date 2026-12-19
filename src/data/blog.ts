@@ -2312,6 +2312,617 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Ready to stand out? [Request a free quote](/get-a-quote) and get custom product boxes made for your Dallas food brand." },
     ],
   },
+  {
+    "slug": "custom-candle-boxes-dallas",
+    "title": "Custom Candle Boxes in Dallas: Rigid and Printed Packaging for Candle & Home Fragrance Brands",
+    "excerpt": "Custom candle boxes for Dallas and DFW candle and home fragrance brands. Rigid boxes, printed cartons, inserts and gift sets with low minimums.",
+    "date": "2026-12-19",
+    "category": "Home Fragrance",
+    "author": "Be Happy Packaging Team",
+    "body": [
+      {
+        "type": "p",
+        "text": "Candle making has become one of the most popular small businesses across Dallas and the DFW Metroplex. You will find hand-poured candles, reed diffusers and wax melts at weekend markets, in boutiques from Bishop Arts to Southlake, and in Etsy and Shopify stores run from home studios in Plano, Frisco and Fort Worth."
+      },
+      {
+        "type": "p",
+        "text": "Most candles are bought as gifts. That changes everything about packaging. When someone hands over a candle, the box is the first thing the recipient sees, long before they smell the fragrance."
+      },
+      {
+        "type": "p",
+        "text": "That is why custom candle boxes in Dallas are half the product. The right box:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Protects glass jars and delicate vessels from chips and cracks.",
+          "Presents your candle as a finished, gift-ready product.",
+          "Justifies a premium price on a boutique shelf.",
+          "Builds your brand every time it is unwrapped, photographed and shared."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This guide covers the packaging styles that work best for candle and home fragrance brands, plus the finishes, labels and seasonal opportunities that help a small DFW brand look established."
+      },
+      {
+        "type": "h2",
+        "text": "Rigid candle boxes"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/rigid-candle-box.png",
+        "alt": "Rigid candle box with lift-off lid next to a glass candle",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "If your candles sit at a premium price, rigid candle boxes are the clearest way to show it. A rigid box is built from thick greyboard wrapped in printed paper, so it feels solid and heavy in the hand."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Lift-off lids: a classic two-piece box. Lifting the lid creates a slow, satisfying reveal.",
+          "Magnetic closures: a hinged lid with a hidden magnet snaps shut. It feels expensive and is easy to reopen.",
+          "The keepsake effect: customers often keep a rigid box for jewelry, matches or trinkets long after the candle is gone, so your logo stays in their home.",
+          "Strength: rigid walls protect heavy glass vessels far better than thin cartons."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Rigid boxes cost more per unit, but for luxury candles, wedding favors and corporate gifts they often support a higher price point. Our [guide to rigid boxes in Dallas](/blog/rigid-boxes-dallas) covers styles, costs and lead times in more detail."
+      },
+      {
+        "type": "h2",
+        "text": "Printed folding cartons for candles"
+      },
+      {
+        "type": "p",
+        "text": "Not every candle needs a rigid box. Printed candle boxes made from folding cartons are the everyday workhorse for retail."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Tuck-end boxes: simple, sturdy and quick to pack. The most common choice for single candles.",
+          "Cost-effective: cartons ship flat, store easily and cost less per box, which helps when you sell many scents.",
+          "Full-color printing: print scent names, colors and illustrations so each fragrance has its own look within one brand family.",
+          "Window options: a small die-cut window can show the wax color or vessel."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A smart setup for many brands is folding cartons for everyday scents and rigid boxes for gift collections."
+      },
+      {
+        "type": "h2",
+        "text": "Inserts that protect glass jars and vessels"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/candle-carton-insert.png",
+        "alt": "Printed candle box with paperboard insert holding a glass jar",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "Glass and ceramic vessels are beautiful and fragile. A box without the right insert lets the candle slide, knock and crack."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Paperboard inserts: a die-cut collar or cradle holds the jar in the center of the box. It is recyclable and looks neat when opened.",
+          "Snug fits: boxes made to your exact vessel size stop movement, so you need less filler.",
+          "Lid protection: if your jar has a wooden or metal lid, plan the insert so the lid stays in place.",
+          "Shipping protection: for online orders, pack the candle box inside a sturdy corrugated mailer with its own insert or divider."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Send us your vessel, or its exact height and diameter, and we will size the box and insert around it."
+      },
+      {
+        "type": "h2",
+        "text": "Reed diffuser and wax melt packaging"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/diffuser-wax-melt-boxes.png",
+        "alt": "Diffuser packaging box and wax melt window box for home fragrance brands",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "Home fragrance goes beyond candles, and each product shape needs its own box."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Tall diffuser boxes: diffuser packaging boxes need room for the bottle and the reeds. Many brands pack reeds in a separate compartment or sleeve so they stay clean and straight.",
+          "Bottle inserts: a fitted insert keeps the diffuser bottle upright and stops oil leaking if a cap loosens.",
+          "Wax melt window boxes: a clear window shows the colored melts, which helps shoppers choose a scent at a glance.",
+          "Sampler sets: a divided box with several small melts or mini candles lets new customers try your range before buying full sizes.",
+          "Room spray cartons: slim tuck-end cartons protect spray bottles and give space for scent notes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Candle gift boxes in DFW"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/candle-gift-set-box.png",
+        "alt": "Candle gift box with three candles in a fitted insert",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "Gift sets let you sell more than one product per order, and they make choosing a present easy. Candle gift boxes in DFW work well in these formats:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "2-candle and 3-candle sets: a rigid box with a fitted insert for each candle. Pair scents by theme, such as a \"Texas Ranch\" or \"Holiday Evenings\" collection.",
+          "Candle + matches: add a printed matchbox or wick trimmer in its own insert slot.",
+          "Candle + diffuser sets: combine a candle and a reed diffuser for a higher-value gift.",
+          "Seasonal collections: use a seasonal sleeve over your standard box so one box design works all year."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "A clear price tier, such as a small, medium and large set, makes it easy for gift shoppers and companies to pick."
+      },
+      {
+        "type": "h2",
+        "text": "Packaging for the Texas heat"
+      },
+      {
+        "type": "p",
+        "text": "Wax softens in heat, and Dallas summers are long. A candle left in a hot car or in direct sun can sweat, sink or lose its smooth top. Packaging and handling both help."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep stock out of hot cars. Load boxes last and bring them inside first.",
+          "Shade your market table. At outdoor markets, keep boxed stock in a cooler bin or under the table, and display only a few samples.",
+          "Use closed boxes for shipping. A closed rigid box or carton inside a mailer shields the candle from direct sun on a doorstep.",
+          "Add a handling note. A sticker or printed line such as \"Store in a cool place\" helps customers and couriers.",
+          "Ship early in the week. It reduces the chance of a package sitting in a hot warehouse over a weekend."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Packaging cannot stop wax from melting in extreme heat, but it reduces exposure and protects the finish."
+      },
+      {
+        "type": "h2",
+        "text": "Labels and box information to plan for"
+      },
+      {
+        "type": "p",
+        "text": "Plan your box layout with space for the information customers and retailers expect:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Scent name and fragrance notes",
+          "Net weight of the candle",
+          "Approximate burn time",
+          "Wax type and wick type, such as soy, coconut or beeswax blends",
+          "Safety and warning text, such as never leaving a burning candle unattended and keeping it away from children, pets and anything flammable",
+          "Business name and contact details",
+          "Barcode, if you sell to retailers"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Important: candle labeling and safety guidance can change and depends on your product and where you sell. Check current guidance from industry bodies such as ASTM safety labeling standards for candles, and any retailer requirements, before you finalize your design. A clear bottom or side panel keeps this information readable without crowding your brand."
+      },
+      {
+        "type": "h2",
+        "text": "Seasonal and gifting opportunities in Dallas"
+      },
+      {
+        "type": "p",
+        "text": "Candles are one of the most gifted products of the year. Plan packaging around these moments:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Holiday season: the busiest time for candle sales. Gift sets, seasonal sleeves and holiday scents in premium boxes sell fast.",
+          "Mother's Day: soft colors, floral scents and elegant rigid boxes are a natural fit.",
+          "Weddings: mini candles in small favor boxes, printed with the couple's names or wedding date, are popular for receptions and bridal showers.",
+          "Realtor closing gifts: DFW realtors give closing gifts to new homeowners. A branded candle box with the realtor's logo on a sleeve is a strong repeat-order product.",
+          "Corporate gifts: companies across Dallas send year-end gifts to clients and teams. Co-branded candle gift sets are easy to order in bulk."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Order seasonal packaging at least 4 to 6 weeks ahead to allow time for design, proofing, production and shipping."
+      },
+      {
+        "type": "h2",
+        "text": "Finishes that make candles look luxury"
+      },
+      {
+        "type": "p",
+        "text": "Luxury candle packaging in Texas often comes down to one or two well-chosen finishes:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Foil stamping: gold, silver, copper or rose-gold foil on your logo adds shine that catches boutique lighting.",
+          "Embossing and debossing: a raised or pressed logo adds texture that invites people to pick up the box.",
+          "Soft-touch lamination: a velvety matte surface that feels premium and resists fingerprints.",
+          "Spot UV: a glossy highlight on a logo or pattern, set against a matte background.",
+          "Ribbon pulls and tissue paper: small details that make the unboxing feel like a gift."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keep it simple. Soft-touch lamination with a foil logo usually looks more refined than many effects combined."
+      },
+      {
+        "type": "h2",
+        "text": "How to order custom candle boxes from Be Happy Packaging"
+      },
+      {
+        "type": "p",
+        "text": "We make rigid boxes, printed cartons, inserts and gift sets for candle and home fragrance brands, and ship them across Dallas and DFW."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Send your product details. Share your vessel size, diffuser bottle size or melt dimensions, and how many items go in each box.",
+          "Choose your box style. Rigid lift-off lid, magnetic closure, tuck-end carton, window box or gift set.",
+          "Get design help. Send your artwork, or work with our [design team](/design-services) on your logo, scent names and label panels.",
+          "Pick your finishes. Foil stamping, embossing, soft-touch lamination, spot UV and custom inserts.",
+          "Approve your proof. Check every detail before production starts.",
+          "Receive your boxes. Your packaging ships directly to your studio or shop in Dallas."
+        ],
+        "ordered": true
+      },
+      {
+        "type": "p",
+        "text": "A low minimum order makes custom packaging realistic for small-batch candle makers. Start with your best-selling scents and add more as you grow."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get custom candle boxes in Dallas?",
+            "a": "Be Happy Packaging designs and prints custom candle boxes, rigid gift boxes and diffuser packaging and ships them across Dallas and DFW. [Request a free quote](/get-a-quote) to get started."
+          },
+          {
+            "q": "Are rigid candle boxes worth the cost?",
+            "a": "For premium candles, gift sets and corporate orders, usually yes. Rigid boxes feel luxurious, protect glass well and are often kept by customers. For everyday retail, printed folding cartons are more cost-effective."
+          },
+          {
+            "q": "How do I stop candle jars breaking in shipping?",
+            "a": "Use a box sized to your vessel with a paperboard insert that holds it in place, then pack it inside a corrugated mailer."
+          },
+          {
+            "q": "Can I order small quantities of candle boxes?",
+            "a": "Yes. A low minimum order lets new candle brands order custom boxes without committing to huge runs."
+          },
+          {
+            "q": "What should I print on my candle box?",
+            "a": "Your brand, scent name, net weight, burn time, wax type, safety warnings and contact details, plus a barcode for retail. Check current candle labeling guidance before printing."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Give your candles the box they deserve"
+      },
+      {
+        "type": "p",
+        "text": "Your candle is a gift before it is ever lit. Rigid boxes, printed cartons, protective inserts and thoughtful finishes help Dallas candle and home fragrance brands look premium, arrive safely and get remembered."
+      },
+      {
+        "type": "p",
+        "text": "Ready to create packaging customers keep? [Request a free quote](/get-a-quote) and get custom candle boxes made for your DFW brand."
+      }
+    ]
+  },
+  {
+    "slug": "custom-mailer-boxes-dallas",
+    "title": "Custom Mailer Boxes in Dallas: Packaging for E-commerce, Shopify and Subscription Brands",
+    "excerpt": "Custom mailer boxes for Dallas and DFW Shopify, Etsy and subscription brands. Inside printing, inserts, right-sized boxes and low minimums.",
+    "date": "2026-12-19",
+    "category": "E-commerce",
+    "author": "Be Happy Packaging Team",
+    "body": [
+      {
+        "type": "p",
+        "text": "When you sell online, your customer never walks into your store. They never see your shelf, meet your team or feel your product before they buy. The first time your brand shows up in real life is on their doorstep."
+      },
+      {
+        "type": "p",
+        "text": "That makes the unboxing moment the most important in-person contact an online brand gets. A plain brown box says \"another package\". A branded box with a bright printed inside, a snug insert and a thank-you note says \"this brand cares\"."
+      },
+      {
+        "type": "p",
+        "text": "For Dallas-based Shopify stores, Etsy shops, subscription companies and TikTok Shop brands, custom mailer boxes in Dallas do more than protect a product:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "They get shared. A great unboxing is made for Instagram stories and TikTok videos.",
+          "They build repeat orders. Customers remember a brand that made them feel something.",
+          "They protect margins. Right-sized, sturdy boxes mean fewer damaged orders and less wasted filler."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Here is how to design mailer packaging that ships well and gets talked about."
+      },
+      {
+        "type": "h2",
+        "text": "What a mailer box is and why it works"
+      },
+      {
+        "type": "p",
+        "text": "A mailer box is a corrugated box with a hinged lid and folding side flaps that lock into place. It is the standard for e-commerce because it does two jobs in one."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Corrugated strength: the fluted middle layer cushions products and resists crushing in transit.",
+          "Self-locking flaps: the lid tucks into the front so the box closes neatly. Many brands add a strip of tape for security.",
+          "No outer shipping box needed: a mailer is both your shipping box and your branded box, so you save on materials and packing time.",
+          "Fast to pack: mailers ship flat, fold in seconds and stack easily on a packing table."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For most online brands, custom shipping boxes in DFW start with a well-made mailer. Our [folding carton vs. corrugated vs. rigid comparison](/blog/folding-carton-vs-corrugated-vs-rigid) explains where each material fits."
+      },
+      {
+        "type": "h2",
+        "text": "Outside vs. inside printing"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/mailer-inside-printing.png",
+        "alt": "Custom mailer box with kraft outside and printed inside lid",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "One of the smartest choices you can make is to print the inside of your mailer, not just the outside."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Plain or kraft outside: a simple outside, with just your logo in one color, looks clean, hides scuffs from shipping and keeps costs down. It also keeps the contents discreet on a doorstep.",
+          "Full-color inside: the real reveal happens when the lid opens. A bold pattern, a message or bright brand colors inside the lid create the \"wow\" moment customers film.",
+          "Both sides printed: for premium brands and PR boxes, printing both sides gives the strongest brand impact."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Branded mailer boxes with a quiet outside and a loud inside are one of the most cost-effective ways to upgrade your unboxing."
+      },
+      {
+        "type": "h2",
+        "text": "Subscription box packaging in Texas"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/subscription-box-sleeve.png",
+        "alt": "Subscription box with a monthly printed sleeve",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "Subscription brands ship the same customer every month, so the box needs to feel exciting again and again without a new design every time."
+      },
+      {
+        "type": "list",
+        "items": [
+          "One box, every month: design a single core mailer with your brand. It keeps unit costs low because you order larger runs of one design.",
+          "Monthly sleeves or stickers: a printed sleeve, belly band or sticker seal changes the theme each month without reprinting the box.",
+          "Inserts for each drop: swap paperboard inserts to fit different products in different months.",
+          "Printed inside messages: use the lid for your brand promise, a social handle or a \"share your unboxing\" prompt."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Good subscription box packaging in Texas balances consistency, so subscribers recognize you, with small surprises that keep them subscribed."
+      },
+      {
+        "type": "h2",
+        "text": "Influencer and PR kits"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/influencer-pr-kit-box.png",
+        "alt": "PR box for influencer seeding with tissue paper, products and a thank-you card",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "When you send products to creators, the box is the content. Creators open PR packages on camera, so PR box packaging needs to look great from the first second."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Premium mailers: full-color printing inside and out, with soft-touch or gloss finishes, makes a standard mailer feel special.",
+          "Rigid boxes for launches: for a big product launch or a top-tier creator list, a rigid box with a magnetic lid creates a luxury reveal.",
+          "Personal touches: a printed card with the creator's name, a handwritten note or a custom sticker shows real effort.",
+          "Clear product story: include a card that explains the product, your brand and how to tag you."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "PR kits are also great for local events, from Dallas pop-ups to launch parties, where the box itself becomes a giveaway people take home."
+      },
+      {
+        "type": "h2",
+        "text": "Right-sizing your boxes"
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/diagrams/right-sized-mailer.png",
+        "alt": "Right-sized mailer compared with an oversized box full of filler",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "type": "p",
+        "text": "Shipping air is expensive. A box that is too big for your product needs more filler, looks less professional and can cost more to ship."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Less empty space: a box built to your product's exact size keeps everything snug and neat.",
+          "Less filler: fewer packing peanuts, less paper and faster packing.",
+          "Lower dimensional-weight costs: carriers often price larger, lighter boxes by their size, not just their weight. A smaller box can reduce what you pay per order. Check your carrier's current rules for how they calculate it.",
+          "A better first impression: a product that sits perfectly in its box looks intentional."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you sell several products, consider two or three standard mailer sizes that cover most orders instead of one large box for everything."
+      },
+      {
+        "type": "h2",
+        "text": "Inserts and protection"
+      },
+      {
+        "type": "p",
+        "text": "Inserts keep products in place and turn a box into a presentation."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Paperboard inserts: die-cut cradles hold bottles, jars and devices in position. They are recyclable and look neat when the lid opens.",
+          "Dividers: separate multiple items, such as a 3-product bundle, so nothing knocks together.",
+          "Tissue paper: wrap products for a gift-like reveal and extra scratch protection. Custom-printed tissue adds another brand touch.",
+          "Protecting glass and cosmetics: fragile items need a snug insert plus enough space between the product and the box wall to absorb knocks."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Tell us exactly what goes in each order and we can design the box and insert together, so your products arrive looking the way they left."
+      },
+      {
+        "type": "h2",
+        "text": "Small details that get shared"
+      },
+      {
+        "type": "p",
+        "text": "The details customers film are often the cheapest parts of the package:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Thank-you cards: a short, friendly note makes a small brand feel human.",
+          "Printed messages inside the lid: something like \"You made our day\" or \"Packed with love in Dallas\" gives customers something to share.",
+          "QR codes: link to a how-to video, care instructions, your review page or a reorder page.",
+          "Discount codes for the next order: a code printed on a card encourages a second purchase.",
+          "Social prompts: add your handle and a simple ask, such as \"Tag us in your unboxing\"."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "These details turn one order into a repeat customer and, often, free marketing. For more ideas, see our [unboxing design tips](/blog/unboxing-design-tips)."
+      },
+      {
+        "type": "h2",
+        "text": "Sustainable mailer options"
+      },
+      {
+        "type": "p",
+        "text": "Many online shoppers notice how much packaging they throw away. Sustainable choices can support your brand and cut waste:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Kraft corrugated: natural brown board with a clean, eco-friendly look.",
+          "Recyclable materials: paper-based mailers, inserts and tissue are widely accepted in curbside recycling. Check local guidelines.",
+          "Soy-based and water-based inks: lower-impact ink options that still print bright colors.",
+          "Paper tape instead of plastic: paper tape keeps the whole box recyclable in one piece.",
+          "Right-sizing: the smallest box that protects your product uses the least material."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If you print a sustainability claim on your box, keep it specific and accurate, such as \"recyclable box\" or \"printed with soy-based inks\"."
+      },
+      {
+        "type": "h2",
+        "text": "How Be Happy Packaging helps Dallas online brands"
+      },
+      {
+        "type": "p",
+        "text": "We make e-commerce packaging in Dallas for Shopify stores, Etsy sellers, subscription companies and social commerce brands."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Custom sizes: every mailer is built to your product, so orders arrive snug and secure.",
+          "Low minimums: start with a small run while you test designs and grow your order volume.",
+          "Design help: our [design team](/design-services) helps lay out your inside print, outside logo and insert so it all works together.",
+          "Inside and outside printing: full-color, one-color or kraft, with finishes for premium PR boxes.",
+          "Inserts and add-ons: paperboard inserts, dividers, sleeves and printed cards.",
+          "Fast turnaround and DFW delivery: quick proofs and production, shipped straight to your home office, studio or warehouse."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get custom mailer boxes in Dallas?",
+            "a": "Be Happy Packaging designs and prints custom mailer boxes and ships them to online brands across Dallas and DFW. [Request a free quote](/get-a-quote) to get started."
+          },
+          {
+            "q": "Do mailer boxes need an outer shipping box?",
+            "a": "Usually not. Corrugated mailers are strong enough to ship on their own with a shipping label, which saves materials and packing time."
+          },
+          {
+            "q": "Is printing inside the box worth it?",
+            "a": "For most online brands, yes. Inside printing creates the reveal customers film and share, while a simple outside keeps costs down and hides shipping scuffs."
+          },
+          {
+            "q": "Can I order small quantities of custom mailer boxes?",
+            "a": "Yes. A low minimum order lets new Shopify and Etsy brands start small and scale as orders grow."
+          },
+          {
+            "q": "How do I lower my shipping costs with packaging?",
+            "a": "Use right-sized boxes that fit your product closely. Smaller boxes need less filler and can reduce size-based shipping charges. Check your carrier's current pricing rules."
+          }
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Make every delivery feel like a gift"
+      },
+      {
+        "type": "p",
+        "text": "Your mailer box is your storefront, your shop assistant and your first handshake with every customer. Right-sized, well-printed and thoughtfully packed mailers help Dallas online brands protect products, get shared and win repeat orders."
+      },
+      {
+        "type": "p",
+        "text": "Ready to upgrade your unboxing? [Request a free quote](/get-a-quote) and get custom mailer boxes made for your DFW brand."
+      }
+    ]
+  },
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
