@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
-import { EnvelopeSimple, Phone, MapPin } from "@phosphor-icons/react/dist/ssr";
+import { EnvelopeSimple, Phone, MapPin, InstagramLogo, LinkedinLogo } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
 import ContactForm from "@/components/forms/ContactForm";
@@ -64,6 +64,26 @@ export default function ContactPage() {
                   </div>
                 </li>
               </ul>
+              <div className="mt-6 flex items-center gap-3">
+                <a
+                  href={siteConfig.social.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Be Happy Packaging on Instagram"
+                  className="rounded-full border border-ink/15 p-2 text-ink transition-colors hover:border-yellow-dim hover:text-yellow-dim"
+                >
+                  <InstagramLogo size={20} aria-hidden="true" />
+                </a>
+                <a
+                  href={siteConfig.social.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Be Happy Packaging on LinkedIn"
+                  className="rounded-full border border-ink/15 p-2 text-ink transition-colors hover:border-yellow-dim hover:text-yellow-dim"
+                >
+                  <LinkedinLogo size={20} aria-hidden="true" />
+                </a>
+              </div>
             </div>
 
             <div className="overflow-hidden rounded-2xl">
