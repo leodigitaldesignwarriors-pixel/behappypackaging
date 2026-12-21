@@ -3579,7 +3579,8 @@ export const blogInternalLinks: Record<string, { href: string; label: string }[]
     { href: "/products/box-inserts", label: "candle box inserts" },
   ],
   "custom-mailer-boxes-dallas": [
-    { href: "/products/corrugated", label: "custom corrugated mailer boxes" },
+    { href: "/products/mailer-boxes", label: "custom mailer boxes with your logo" },
+    { href: "/products/corrugated", label: "custom corrugated shipping boxes" },
     { href: "/products/mailer-bags", label: "mailer bags for soft goods" },
   ],
   "custom-jewelry-boxes-dallas": [

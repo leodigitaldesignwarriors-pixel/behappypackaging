@@ -128,7 +128,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   label={`${product.heading} — ${product.tagline.toLowerCase()} (photo ${i + 1} of ${product.galleryCount})`}
                   aspect="aspect-[4/3]"
                   rounded="rounded-2xl"
-                  src={cacheBustedSrc(`/images/products/${product.slug}/gallery-${i + 1}.png`)}
+                  src={cacheBustedSrc(`/images/products/${product.imageSlug ?? product.slug}/gallery-${i + 1}.png`)}
                   priority={i === 0}
                 />
               ))}
@@ -234,6 +234,36 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               mailer packaging for Dallas e-commerce brands
             </Link>
             .
+          </p>
+        </section>
+      )}
+
+
+      {(product.slug === "mailer-boxes" || product.slug === "corrugated") && (
+        <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+          <h2 className="font-heading text-xl font-bold text-ink">Related packaging</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-stone sm:text-base">
+            {product.slug === "mailer-boxes" ? (
+              <>
+                Shipping soft goods instead? Compare{" "}
+                <Link href="/products/mailer-bags" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom mailer bags</Link>
+                , protect fragile items with{" "}
+                <Link href="/products/box-inserts" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom box inserts</Link>
+                , or step up to{" "}
+                <Link href="/products/corrugated" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom corrugated shipping boxes</Link>{" "}
+                for bulk and warehouse orders. Selling in Dallas? See our guide to{" "}
+                <Link href="/blog/custom-mailer-boxes-dallas" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom mailer boxes in Dallas</Link>
+                .
+              </>
+            ) : (
+              <>
+                Shipping direct to customers? Our{" "}
+                <Link href="/products/mailer-boxes" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom mailer boxes with your logo</Link>{" "}
+                are printed inside and out for branded unboxing, while{" "}
+                <Link href="/products/mailer-bags" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom mailer bags</Link>{" "}
+                suit soft goods like apparel.
+              </>
+            )}
           </p>
         </section>
       )}

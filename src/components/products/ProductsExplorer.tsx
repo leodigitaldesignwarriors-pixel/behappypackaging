@@ -151,7 +151,7 @@ function ProductCard({ product }: { product: (typeof products)[number] }) {
             label={`${product.heading} — ${product.tagline.toLowerCase()}`}
             aspect="aspect-[4/3]"
             rounded="rounded-xl"
-            src={`/images/products/${product.slug}/thumbnail.png`}
+            src={`/images/products/${product.imageSlug ?? product.slug}/thumbnail.png`}
           />
         </div>
       </div>

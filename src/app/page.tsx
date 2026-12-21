@@ -166,7 +166,7 @@ export default function HomePage() {
                       label={`${product.heading} — ${product.tagline.toLowerCase()}`}
                       aspect="aspect-[4/3]"
                       rounded="rounded-xl"
-                      src={cacheBustedSrc(`/images/products/${product.slug}/thumbnail.png`)}
+                      src={cacheBustedSrc(`/images/products/${product.imageSlug ?? product.slug}/thumbnail.png`)}
                     />
                   </div>
                 </div>
