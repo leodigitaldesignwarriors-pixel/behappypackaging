@@ -9,9 +9,9 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Our Packaging Team",
+  title: "Contact Us for Quotes & Samples",
   description:
-    "Contact Be Happy Packaging in Denver, CO about custom packaging quotes, $99 samples or design services. We reply within one business day.",
+    "Talk to Be Happy Packaging about a quote, samples or design project. Email hello@behappypackaging.com or call +1 (672) 273-0521 — we reply within one business day.",
   path: "/contact",
 });
 

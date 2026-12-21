@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { InstagramLogo, FacebookLogo, LinkedinLogo } from "@phosphor-icons/react/dist/ssr";
 import { categoryGroups } from "@/data/products";
 import { siteConfig } from "@/data/site";
 import CurlyMarquee from "@/components/animation/CurlyMarquee";
@@ -22,7 +21,7 @@ export default function Footer() {
               {categoryGroups.map((group) => (
                 <li key={group.group}>
                   <Link
-                    href={`/products?category=${encodeURIComponent(group.group)}`}
+                    href={`/products#category-${group.group.toLowerCase().replace(/\s+/g, "-")}`}
                     className="transition-colors hover:text-yellow"
                   >
                     {group.label}
@@ -38,7 +37,7 @@ export default function Footer() {
               {siteConfig.industries.map((industry) => (
                 <li key={industry.slug}>
                   <Link
-                    href={`/products?industry=${industry.slug}`}
+                    href={`/products#industry-${industry.slug}`}
                     className="transition-colors hover:text-yellow"
                   >
                     {industry.name}
@@ -88,17 +87,6 @@ export default function Footer() {
               </li>
               <li className="max-w-[220px] text-white/70">{siteConfig.contact.address}</li>
             </ul>
-            <div className="mt-4 flex gap-3">
-              <a href="#" aria-label="Instagram" className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 transition-colors hover:border-yellow hover:text-yellow">
-                <InstagramLogo size={16} />
-              </a>
-              <a href="#" aria-label="Facebook" className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 transition-colors hover:border-yellow hover:text-yellow">
-                <FacebookLogo size={16} />
-              </a>
-              <a href="#" aria-label="LinkedIn" className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 transition-colors hover:border-yellow hover:text-yellow">
-                <LinkedinLogo size={16} />
-              </a>
-            </div>
           </div>
         </div>
 

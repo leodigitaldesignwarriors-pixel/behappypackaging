@@ -149,7 +149,7 @@ export default function Header() {
                     {siteConfig.industries.map((industry) => (
                       <li key={industry.slug}>
                         <Link
-                          href={`/products?industry=${industry.slug}`}
+                          href={`/products#industry-${industry.slug}`}
                           data-cursor="View"
                           className="block text-sm text-ink transition-colors hover:text-yellow-dim"
                         >

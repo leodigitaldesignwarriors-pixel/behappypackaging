@@ -5,7 +5,7 @@ import { ArrowLeft } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import BlogBody from "@/components/ui/BlogBody";
 import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
-import { blogPosts, getBlogPostBySlug, getRelatedPosts } from "@/data/blog";
+import { blogPosts, blogInternalLinks, getBlogPostBySlug, getRelatedPosts } from "@/data/blog";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 import JsonLd from "@/components/seo/JsonLd";
 import { pageMetadata, breadcrumbSchema, baseUrl } from "@/lib/seo";
@@ -40,6 +40,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   if (!post) notFound();
 
   const related = getRelatedPosts(post.slug);
+  const internalLinks = blogInternalLinks[post.slug] ?? [];
 
   const faqBlock = post.body.find(
     (item): item is Extract<typeof item, { type: "faq" }> =>
@@ -117,6 +118,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <Reveal delay={0.1} viewportAmount={0}>
           <BlogBody body={post.body} />
         </Reveal>
+
+        {internalLinks.length > 0 && (
+          <nav aria-label="Related packaging and guides" className="mt-14 rounded-3xl border border-black/5 bg-off-white p-8">
+            <h2 className="font-heading text-lg font-bold text-ink">Related packaging &amp; guides</h2>
+            <ul className="mt-4 space-y-2 text-sm sm:text-base">
+              {internalLinks.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
 
         {faqSchema && (
           <script

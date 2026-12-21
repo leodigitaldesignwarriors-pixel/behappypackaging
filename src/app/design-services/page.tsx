@@ -11,9 +11,9 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Packaging Design Services",
+  title: "Custom Packaging Design Services",
   description:
-    "Structural and dieline design, brand application, 3D renders and prototyping — packaging design as a standalone service, whether or not you manufacture with us.",
+    "Structural and dieline design, brand application, 3D renders and prototyping as a standalone service — whether or not you manufacture with us. Start a design project today.",
   path: "/design-services",
 });
 

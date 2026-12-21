@@ -11,7 +11,7 @@ import { cacheBustedSrc, heroImageSrc } from "@/lib/cacheBust";
 export const metadata: Metadata = pageMetadata({
   title: "Custom Packaging Blog & Guides",
   description:
-    "Packaging guides, pricing breakdowns, sustainability explainers and design tips from the Be Happy Packaging team. Learn before you order.",
+    "Guides on custom box costs, minimums, materials and Dallas packaging for beauty, food, candle, jewelry and apparel brands — from the Be Happy Packaging team.",
   path: "/blog",
 });
 

@@ -3544,5 +3544,63 @@ export function getBlogPostBySlug(slug: string): BlogPost | undefined {
 }
 
 export function getRelatedPosts(slug: string, count = 2): BlogPost[] {
-  return blogPosts.filter((post) => post.slug !== slug).slice(0, count);
+  const current = getBlogPostBySlug(slug);
+  const others = blogPosts.filter((post) => post.slug !== slug);
+  if (!current) return others.slice(0, count);
+  // Same-category posts first so newer industry posts earn inlinks instead
+  // of every post pointing at the same two oldest articles.
+  const sameCategory = others.filter((post) => post.category === current.category);
+  const rest = others.filter((post) => post.category !== current.category);
+  return [...sameCategory, ...rest].slice(0, count);
 }
+
+/**
+ * Contextual internal links per post (SEO audit 2026-12-21, §8): the newer
+ * Dallas posts had zero links to product pages, and none of the rigid posts
+ * linked to /products/rigid. Rendered as a "Related packaging & guides"
+ * block at the end of each post with these exact anchor texts.
+ */
+export const blogInternalLinks: Record<string, { href: string; label: string }[]> = {
+  "custom-bakery-boxes-dallas": [
+    { href: "/products/folding-carton", label: "custom bakery folding cartons" },
+    { href: "/products/box-inserts", label: "bakery box inserts and trays" },
+    { href: "/blog/food-and-bakery-packaging-dallas", label: "our Dallas food and bakery packaging guide" },
+  ],
+  "coffee-tea-chocolate-packaging-dallas": [
+    { href: "/products/pouches", label: "custom coffee pouches" },
+    { href: "/products/rigid", label: "rigid gift boxes for chocolate and tea" },
+  ],
+  "custom-product-boxes-dallas-food-brands": [
+    { href: "/products/folding-carton", label: "custom product boxes for food brands" },
+    { href: "/products/labels-stickers", label: "printed food labels" },
+  ],
+  "custom-candle-boxes-dallas": [
+    { href: "/products/rigid", label: "custom rigid candle boxes" },
+    { href: "/products/box-inserts", label: "candle box inserts" },
+  ],
+  "custom-mailer-boxes-dallas": [
+    { href: "/products/corrugated", label: "custom corrugated mailer boxes" },
+    { href: "/products/mailer-bags", label: "mailer bags for soft goods" },
+  ],
+  "custom-jewelry-boxes-dallas": [
+    { href: "/products/rigid", label: "luxury rigid jewelry boxes" },
+    { href: "/products/box-inserts", label: "jewelry box inserts" },
+  ],
+  "custom-apparel-boxes-dallas": [
+    { href: "/products/mailer-bags", label: "custom apparel mailer bags" },
+    { href: "/products/paper-shopping-bags", label: "branded paper shopping bags" },
+  ],
+  "rigid-boxes-dallas": [
+    { href: "/products/rigid", label: "order custom rigid boxes (300-unit minimums)" },
+  ],
+  "rigid-boxes-dallas-beauty-brands": [
+    { href: "/products/rigid", label: "custom rigid boxes for beauty brands" },
+  ],
+  "rigid-box-minimums-dallas": [
+    { href: "/products/rigid", label: "our custom rigid boxes" },
+  ],
+  "food-and-bakery-packaging-dallas": [
+    { href: "/blog/custom-bakery-boxes-dallas", label: "custom bakery boxes in Dallas" },
+    { href: "/blog/custom-product-boxes-dallas-food-brands", label: "product boxes for Dallas food brands" },
+  ],
+};

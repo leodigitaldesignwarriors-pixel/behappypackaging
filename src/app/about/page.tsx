@@ -12,9 +12,9 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About Our Custom Packaging Company",
+  title: "Custom Box Manufacturer Since 2016",
   description:
-    "Be Happy Packaging has designed and manufactured custom packaging from Denver, CO since 2016 — low 300-unit minimums, 12–15 day delivery.",
+    "Be Happy Packaging has designed and manufactured custom packaging since 2016, with 300-unit minimums, in-house design and 12–15 day door-to-door delivery. Meet the team.",
   path: "/about",
 });
 

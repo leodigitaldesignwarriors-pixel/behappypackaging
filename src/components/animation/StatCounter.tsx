@@ -12,7 +12,8 @@ interface StatCounterProps {
   className?: string;
 }
 
-/** Animates a number from 0 to `value` when scrolled into view. */
+/** Server-renders the final value (so crawlers/no-JS see the real stat),
+ * then counts up from 0 when first scrolled into view. */
 export default function StatCounter({
   value,
   prefix = "",
@@ -32,6 +33,7 @@ export default function StatCounter({
       count.set(value);
       return;
     }
+    count.set(0);
     const controls = animate(count, value, { duration, ease: [0.16, 1, 0.3, 1] });
     return () => controls.stop();
   }, [isInView, reducedMotion, value, duration, count]);
@@ -47,7 +49,9 @@ export default function StatCounter({
 
   return (
     <span ref={ref} className={className}>
-      {prefix}0{suffix}
+      {prefix}
+      {value.toLocaleString()}
+      {suffix}
     </span>
   );
 }
