@@ -9,6 +9,12 @@ export interface ProductFaq {
 export interface Product {
   slug: string;
   name: string;
+  /** Buyer-intent H1 for the product page, e.g. "Custom Rigid Boxes". */
+  heading: string;
+  /** SEO title (brand suffix is appended by the root layout template). */
+  seoTitle: string;
+  /** Hand-written meta description (~150 chars, complete sentences). */
+  metaDescription: string;
   tagline: string;
   category: CategoryGroup;
   industries: string[];
@@ -24,11 +30,15 @@ export const products: Product[] = [
   {
     slug: "folding-carton",
     name: "Folding Carton",
+    heading: "Custom Folding Cartons",
+    seoTitle: "Custom Folding Cartons | 300-Unit Minimums",
+    metaDescription:
+      "Custom folding cartons printed edge-to-edge on FSC-certified paperboard, with foil, spot UV and lamination. Low 300-unit minimums — get a free quote.",
     tagline: "Versatile all-round packaging",
     category: "Core",
     industries: ["cosmetic-beauty", "food-beverage", "retail-ecommerce", "gift"],
     description:
-      "Folding cartons are the workhorse of custom packaging — lightweight, fully printable, and easy to fold flat for cheap storage and shipping before assembly. We build yours from FSC-certified paperboard, printed edge-to-edge in full color with your branding, then add finishes like matte or gloss lamination, spot UV, foil stamping, or embossing to make it stand out on a shelf. Because tooling is fast and dielines are reusable, folding cartons pair naturally with our 100-unit minimum, making them the easiest way to launch a new SKU or test a limited edition without a large upfront run. From cosmetics and supplements to snack boxes and subscription mailers, this is the category most brands start with. Every carton is engineered to protect its contents in transit while still opening with a satisfying, on-brand unboxing moment your customers will want to share.",
+      "Folding cartons are the workhorse of custom packaging — lightweight, fully printable, and easy to fold flat for cheap storage and shipping before assembly. We build yours from FSC-certified paperboard, printed edge-to-edge in full color with your branding, then add finishes like matte or gloss lamination, spot UV, foil stamping, or embossing to make it stand out on a shelf. Because tooling is fast and dielines are reusable, folding cartons pair naturally with our 300-unit minimum, making them the easiest way to launch a new SKU or test a limited edition without a large upfront run. From cosmetics and supplements to snack boxes and subscription mailers, this is the category most brands start with. Every carton is engineered to protect its contents in transit while still opening with a satisfying, on-brand unboxing moment your customers will want to share.",
     useCases: ["Cosmetics & skincare", "Subscription boxes", "Food & snack packaging", "Retail SKU launches"],
     materials: ["FSC-certified paperboard (SBS/C1S)", "Kraft board", "Matte or gloss lamination", "Spot UV & foil stamping"],
     faqs: [
@@ -41,6 +51,10 @@ export const products: Product[] = [
   {
     slug: "corrugated",
     name: "Corrugated",
+    heading: "Custom Corrugated Boxes",
+    seoTitle: "Custom Corrugated Boxes | 300-Unit Minimums",
+    metaDescription:
+      "Custom corrugated shipping and mailer boxes engineered for strength and sized to your product. Recyclable, branded, 300-unit minimums. Get a free quote.",
     tagline: "Sturdy and durable packaging",
     category: "Core",
     industries: ["retail-ecommerce", "food-beverage", "eco-sustainable"],
@@ -58,6 +72,10 @@ export const products: Product[] = [
   {
     slug: "rigid",
     name: "Rigid",
+    heading: "Custom Rigid Boxes",
+    seoTitle: "Custom Rigid Boxes | 300-Unit Minimums",
+    metaDescription:
+      "Premium custom rigid boxes with magnetic, drawer and two-piece closures for cosmetics, jewelry and gifting. Low 300-unit minimums — request a free quote.",
     tagline: "Premium and luxurious packaging",
     category: "Core",
     industries: ["cosmetic-beauty", "gift", "retail-ecommerce"],
@@ -75,6 +93,10 @@ export const products: Product[] = [
   {
     slug: "display",
     name: "Display",
+    heading: "Custom Retail Display Boxes & Stands",
+    seoTitle: "Custom Retail Display Boxes",
+    metaDescription:
+      "Custom floor and counter retail display boxes (FSDU and PDQ) printed full-bleed and built for restocking. 300-unit minimums — get a free quote today.",
     tagline: "Impactful floor and counter displays",
     category: "Core",
     industries: ["retail-ecommerce", "food-beverage"],
@@ -92,6 +114,10 @@ export const products: Product[] = [
   {
     slug: "labels-stickers",
     name: "Labels & Stickers",
+    heading: "Custom Labels & Stickers",
+    seoTitle: "Custom Labels & Stickers",
+    metaDescription:
+      "Custom die-cut labels and stickers on paper, BOPP film and waterproof vinyl, with foil and spot gloss finishes. Low 300-unit minimums — get a quote.",
     tagline: "All-purpose custom stickers",
     category: "Others",
     industries: ["cosmetic-beauty", "food-beverage", "cbd-cannabis", "retail-ecommerce"],
@@ -109,6 +135,10 @@ export const products: Product[] = [
   {
     slug: "box-inserts",
     name: "Box Inserts",
+    heading: "Custom Box Inserts",
+    seoTitle: "Custom Box Inserts & Trays",
+    metaDescription:
+      "Custom die-cut cardboard, chipboard and foam box inserts engineered to fit your box exactly and protect fragile products. 300-unit minimums — get a quote.",
     tagline: "Add protection to your packaging",
     category: "Others",
     industries: ["cosmetic-beauty", "gift", "retail-ecommerce"],
@@ -126,6 +156,10 @@ export const products: Product[] = [
   {
     slug: "paper-shopping-bags",
     name: "Paper Shopping Bags",
+    heading: "Custom Paper Shopping Bags",
+    seoTitle: "Custom Paper Shopping Bags",
+    metaDescription:
+      "Custom printed paper shopping bags in kraft or white stock with twisted, flat or ribbon handles. Recyclable, premium finishes, 300-unit minimums.",
     tagline: "Stylish eco-friendly paper bags",
     category: "Custom Bags",
     industries: ["retail-ecommerce", "gift", "eco-sustainable"],
@@ -143,11 +177,15 @@ export const products: Product[] = [
   {
     slug: "mailer-bags",
     name: "Mailer Bags",
+    heading: "Custom Mailer Bags",
+    seoTitle: "Custom Mailer Bags for E-commerce",
+    metaDescription:
+      "Custom poly and paper mailer bags for apparel and e-commerce shipping — lightweight, tear-resistant and fully branded. Low 300-unit minimums.",
     tagline: "Flexible shipping mailer bags",
     category: "Custom Bags",
     industries: ["retail-ecommerce", "eco-sustainable"],
     description:
-      "For e-commerce brands shipping soft goods — apparel, accessories, linens — a rigid box is often overkill. Custom poly and paper mailer bags are lightweight, tear- and water-resistant, and dramatically cheaper to ship than boxed equivalents, while still giving you a full-bleed printed surface to put your branding front and center the moment a package lands on a doorstep. We offer both recyclable poly mailers and curbside-recyclable paper mailers, with self-seal adhesive strips and optional tear-notch or double-seal returns strips built in. Because mailer bags fold flat, storage and outbound shipping costs stay low even at volume, and our 100-unit minimum makes it easy to test a new print design or seasonal campaign before committing to a large print run. This is the category most direct-to-consumer apparel and accessories brands settle into once they're shipping regularly.",
+      "For e-commerce brands shipping soft goods — apparel, accessories, linens — a rigid box is often overkill. Custom poly and paper mailer bags are lightweight, tear- and water-resistant, and dramatically cheaper to ship than boxed equivalents, while still giving you a full-bleed printed surface to put your branding front and center the moment a package lands on a doorstep. We offer both recyclable poly mailers and curbside-recyclable paper mailers, with self-seal adhesive strips and optional tear-notch or double-seal returns strips built in. Because mailer bags fold flat, storage and outbound shipping costs stay low even at volume, and our 300-unit minimum makes it easy to test a new print design or seasonal campaign before committing to a large print run. This is the category most direct-to-consumer apparel and accessories brands settle into once they're shipping regularly.",
     useCases: ["Apparel & soft goods shipping", "D2C e-commerce fulfillment", "Subscription shipments", "Return-ready shipments"],
     materials: ["Recyclable poly film", "Curbside-recyclable paper", "Self-seal adhesive strips"],
     faqs: [
@@ -160,6 +198,10 @@ export const products: Product[] = [
   {
     slug: "pouches",
     name: "Pouches",
+    heading: "Custom Stand-Up Pouches",
+    seoTitle: "Custom Stand-Up Pouches",
+    metaDescription:
+      "Custom stand-up and flat-bottom pouches for coffee, snacks and supplements, with zippers, valves and barrier films. Low 300-unit minimums — get a quote.",
     tagline: "Flexible food pouches",
     category: "Custom Bags",
     industries: ["food-beverage", "cbd-cannabis", "eco-sustainable"],
@@ -177,6 +219,10 @@ export const products: Product[] = [
   {
     slug: "eco-friendly-packaging",
     name: "Eco-Friendly Packaging",
+    heading: "Eco-Friendly Custom Packaging",
+    seoTitle: "Eco-Friendly Custom Packaging",
+    metaDescription:
+      "Eco-friendly custom packaging with FSC-certified and recycled stock, soy and water-based inks and right-sized dielines. 300-unit minimums — get a quote.",
     tagline: "Sustainable alternatives to packaging",
     category: "Sustainability",
     industries: ["eco-sustainable", "food-beverage", "cosmetic-beauty", "retail-ecommerce"],

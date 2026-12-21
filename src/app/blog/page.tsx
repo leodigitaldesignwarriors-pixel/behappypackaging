@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import Link from "next/link";
 import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
@@ -6,10 +8,12 @@ import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { blogPosts } from "@/data/blog";
 import { cacheBustedSrc, heroImageSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "Blog",
-  description: "Packaging trends, sustainability breakdowns, and design tips from the Be Happy Packaging team.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Custom Packaging Blog & Guides",
+  description:
+    "Packaging guides, pricing breakdowns, sustainability explainers and design tips from the Be Happy Packaging team. Learn before you order.",
+  path: "/blog",
+});
 
 function formatDate(dateString: string) {
   return new Date(dateString).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
@@ -18,6 +22,12 @@ function formatDate(dateString: string) {
 export default function BlogIndexPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blog" },
+        ])}
+      />
       <PageHero
         eyebrow="Blog"
         title="Packaging, explained."

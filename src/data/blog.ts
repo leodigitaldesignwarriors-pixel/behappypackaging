@@ -15,6 +15,8 @@ export type BlogBodyItem = string | BlogBlock;
 export interface BlogPost {
   slug: string;
   title: string;
+  /** Shortened SEO title for search results (brand suffix appended); H1 keeps `title`. */
+  seoTitle: string;
   excerpt: string;
   date: string;
   category: string;
@@ -26,6 +28,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "rigid-boxes-dallas",
     title: "Custom Rigid Boxes in Dallas: Styles, Costs and Lead Times",
+    seoTitle: "Custom Rigid Boxes in Dallas, TX",
     excerpt:
       "Which closure style fits your product, what actually drives the unit price, and when the clock really starts on a quoted lead time.",
     date: "2026-12-01",
@@ -265,6 +268,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "rigid-boxes-dallas-beauty-brands",
     title: "Rigid Boxes for Dallas Beauty and Fragrance Brands: Closures, Inserts and Finishes",
+    seoTitle: "Rigid Boxes for Dallas Beauty Brands",
     excerpt:
       "Which closure suits which beauty SKU, how to spec an insert for glass, which finishes survive a ring light, and how to get a colour match you can trust.",
     date: "2026-12-01",
@@ -438,6 +442,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "rigid-box-minimums-dallas",
     title: "Quoted 1,000 Rigid Boxes? How Dallas Brands Order 300 Instead",
+    seoTitle: "Rigid Boxes: Order 300, Not 1,000",
     excerpt:
       "What a 1,000-unit minimum is actually protecting, what changes when you drop to 300, and the five levers that make a short rigid run work.",
     date: "2026-12-01",
@@ -615,6 +620,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "custom-box-pricing-guide",
     title: "How Much Do Custom Boxes Cost? A Pricing Guide for 300–1,000 Unit Orders",
+    seoTitle: "Custom Box Pricing: 300–1,000 Units",
     excerpt:
       "The six variables behind every quote, the sheet-yield trick nobody explains, what tooling really buys you, and seven ways to bring the number down.",
     date: "2026-12-01",
@@ -771,6 +777,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "choosing-a-packaging-company-dallas",
     title: "Choosing a Packaging Company in Dallas: 7 Questions to Ask Before You Order",
+    seoTitle: "Choosing a Dallas Packaging Company",
     excerpt:
       "Seven questions that separate a factory from a reseller, what a good answer sounds like, and a scorecard for comparing three suppliers fairly.",
     date: "2026-12-01",
@@ -942,6 +949,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "food-and-bakery-packaging-dallas",
     title: "Custom Food & Bakery Packaging for Dallas Food Brands: Boxes, Pouches and Labels",
+    seoTitle: "Custom Bakery Packaging in Dallas",
     excerpt:
       "Food packaging has rules the rest of packaging does not. Contact specifications, grease and steam, pouch minimums, labelling and Texas sales tax.",
     date: "2026-12-02",
@@ -1123,6 +1131,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "folding-carton-vs-corrugated-vs-rigid",
     title: "Folding Carton vs Corrugated vs Rigid Boxes: Which Does Your Brand Need?",
+    seoTitle: "Folding Carton vs Corrugated vs Rigid",
     excerpt:
       "Three box families, three cost brackets. What each one is, where the minimums land, how they recycle, and the one question that resolves most cases.",
     date: "2026-12-02",
@@ -1313,6 +1322,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "packaging-trends-to-watch",
     title: "5 Custom Packaging Trends Worth Watching This Year",
+    seoTitle: "5 Custom Packaging Trends to Watch",
     excerpt:
       "Not the trends that look good in a mood board — the five that changed what a box costs, what it has to be made of, and how few you can order.",
     date: "2026-12-03",
@@ -1464,6 +1474,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sustainable-packaging-materials-explained",
     title: "FSC, Recycled Content, and Water-Based Inks — What Actually Matters",
+    seoTitle: "Sustainable Packaging Materials Guide",
     excerpt:
       "Four sustainable packaging materials claims, what each one is actually certifying, and the one decision that matters more than all of them put together.",
     date: "2026-12-03",
@@ -1654,6 +1665,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "unboxing-design-tips",
     title: "Designing an Unboxing Experience Customers Actually Photograph",
+    seoTitle: "Unboxing Design Tips That Get Shared",
     excerpt:
       "The structural decisions that happen before a single colour is printed, why the camera changes what works, and the cheapest change with the biggest effect.",
     date: "2026-12-08",
@@ -1826,6 +1838,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "custom-bakery-boxes-dallas",
     title: "Custom Bakery Boxes in Dallas: Packaging for Cookie, Donut, Cake & Macaron Brands",
+    seoTitle: "Custom Bakery Boxes in Dallas",
     excerpt:
       "Custom bakery boxes for Dallas and DFW cookie, donut, cake and macaron brands. Custom sizes, printing and finishes that survive Texas heat.",
     date: "2026-12-17",
@@ -1989,6 +2002,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "coffee-tea-chocolate-packaging-dallas",
     title: "Premium Packaging for Dallas Coffee Roasters, Tea Brands & Chocolate Makers",
+    seoTitle: "Packaging for Dallas Coffee Brands",
     excerpt:
       "Premium custom packaging for Dallas coffee roasters, tea brands and chocolate makers. Rigid gift boxes, folding cartons and luxury finishes.",
     date: "2026-12-17",
@@ -2146,6 +2160,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "custom-product-boxes-dallas-food-brands",
     title: "Custom Product Boxes for Dallas Food Brands: Hot Sauce, Honey, Spices & Snacks",
+    seoTitle: "Dallas Custom Product Boxes for Food",
     excerpt:
       "Custom product boxes for Dallas food brands: hot sauce, honey, spices, snacks and organic foods. Kraft, mailer and retail-ready boxes.",
     date: "2026-12-17",
@@ -2315,6 +2330,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "custom-candle-boxes-dallas",
     "title": "Custom Candle Boxes in Dallas: Rigid and Printed Packaging for Candle & Home Fragrance Brands",
+    "seoTitle": "Custom Candle Boxes in Dallas",
     "excerpt": "Custom candle boxes for Dallas and DFW candle and home fragrance brands. Rigid boxes, printed cartons, inserts and gift sets with low minimums.",
     "date": "2026-12-19",
     "category": "Home Fragrance",
@@ -2635,6 +2651,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "custom-mailer-boxes-dallas",
     "title": "Custom Mailer Boxes in Dallas: Packaging for E-commerce, Shopify and Subscription Brands",
+    "seoTitle": "Custom Mailer Boxes in Dallas",
     "excerpt": "Custom mailer boxes for Dallas and DFW Shopify, Etsy and subscription brands. Inside printing, inserts, right-sized boxes and low minimums.",
     "date": "2026-12-19",
     "category": "E-commerce",
@@ -2926,6 +2943,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "custom-jewelry-boxes-dallas",
     "title": "Custom Jewelry Boxes in Dallas: Luxury Packaging for Jewelry, Watch & Accessory Brands",
+    "seoTitle": "Custom Jewelry Boxes in Dallas",
     "excerpt": "Custom jewelry boxes for Dallas and DFW jewelry, watch and accessory brands. Rigid boxes, inserts, drawer boxes and luxury finishes.",
     "date": "2026-12-21",
     "category": "Jewelry",
@@ -3228,6 +3246,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "custom-apparel-boxes-dallas",
     "title": "Custom Apparel Boxes in Dallas: Packaging for Clothing, Shoe & Boutique Brands",
+    "seoTitle": "Custom Apparel Boxes in Dallas",
     "excerpt": "Custom apparel boxes for Dallas and DFW clothing, shoe and boutique brands. Mailers, garment boxes, shoe boxes, tissue and low minimums.",
     "date": "2026-12-21",
     "category": "Apparel",

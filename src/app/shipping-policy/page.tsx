@@ -1,15 +1,26 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import LegalContent from "@/components/ui/LegalContent";
 import { siteConfig } from "@/data/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Shipping Policy",
-  description: `Where and how ${siteConfig.name} ships custom packaging orders.`,
-};
+  description:
+    "Where and how Be Happy Packaging ships custom packaging orders across the USA, UK and Canada, with 12–15 day door-to-door delivery.",
+  path: "/shipping-policy",
+});
 
 // TODO: placeholder policy copy — have this reviewed before launch.
 export default function ShippingPolicyPage() {
   return (
+    <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Shipping Policy", path: "/shipping-policy" },
+        ])}
+      />
     <LegalContent title="Shipping Policy" updated="August 15, 2026">
       <p>
         This policy covers how {siteConfig.name} ships production orders, samples, and any physical proofs sent
@@ -48,5 +59,6 @@ export default function ShippingPolicyPage() {
       <h2>Contact us</h2>
       <p>Shipping questions can be sent to {siteConfig.contact.email}.</p>
     </LegalContent>
+    </>
   );
 }

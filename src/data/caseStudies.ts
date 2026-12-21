@@ -59,7 +59,7 @@ export const caseStudies: CaseStudy[] = [
     results: [
       "Food-safe folding carton, right-sized for an assorted cookie box",
       "Full-color branding printed on the interior, not just the exterior",
-      "100-unit minimum, so a small bakery could order without an enterprise-scale commitment",
+      "300-unit minimum, so a small bakery could order without an enterprise-scale commitment",
     ],
     // TODO: no customer quote provided for this case study yet — add one if the client shares feedback.
     galleryCount: 2,

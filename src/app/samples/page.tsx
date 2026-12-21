@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import { Package, Swatches } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
@@ -6,15 +8,22 @@ import PillButton from "@/components/ui/PillButton";
 import { siteConfig } from "@/data/site";
 import { heroImageSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "Samples",
+export const metadata: Metadata = pageMetadata({
+  title: "Custom Packaging Samples",
   description:
-    "Two ways to try before you commit: $99 printed samples for small-format boxes, or $99 unprinted paper samples for large-format boxes.",
-};
+    "Try before you commit: $99 printed samples for small-format boxes, or $99 unprinted paper and material samples for large-format boxes. Request yours today.",
+  path: "/samples",
+});
 
 export default function SamplesPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Samples", path: "/samples" },
+        ])}
+      />
       <PageHero
         eyebrow="Samples"
         title="Hold it before you order 300 of it."

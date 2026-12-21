@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { CaretDown, Quotes } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
@@ -21,11 +22,12 @@ import { products } from "@/data/products";
 import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "Custom Packaging & Design Services",
+export const metadata: Metadata = pageMetadata({
+  title: "Custom Packaging Boxes | Be Happy Packaging",
   description:
-    "Folding cartons, corrugated, rigid boxes, displays, labels, bags, and eco-friendly packaging — designed and manufactured for brands of any size. 300-unit MOQ, 12–15 day door-to-door delivery.",
-};
+    "Custom folding cartons, rigid and corrugated boxes, displays, labels and eco-friendly packaging. Low 300-unit minimums, 12–15 day delivery. Get a free quote.",
+  path: "/",
+});
 
 const hotspots: Hotspot[] = [
   { id: "carton", x: 24, y: 34, name: "Folding Carton", priceLabel: "Versatile all-round packaging", href: "/products/folding-carton" },
@@ -93,7 +95,7 @@ export default function HomePage() {
             </h1>
             <p className="mt-5 max-w-lg text-base text-off-white/80 sm:mt-6 sm:text-lg">
               Folding cartons, rigid boxes, corrugated, displays, bags, and eco-friendly
-              packaging — designed and manufactured from a 100-unit minimum, delivered in
+              packaging — designed and manufactured from a 300-unit minimum, delivered in
               12–15 days door-to-door.
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2">

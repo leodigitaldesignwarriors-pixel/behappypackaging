@@ -16,6 +16,8 @@ import QuickActions from "@/components/ui/QuickActions";
 import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
 import PageTransition from "@/components/providers/PageTransition";
 import { siteConfig } from "@/data/site";
+import JsonLd from "@/components/seo/JsonLd";
+import { organizationSchema, websiteSchema } from "@/lib/seo";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -58,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${outfit.variable} ${rubik.variable} antialiased`}>
       <body className="flex min-h-dvh flex-col bg-off-white text-ink cursor-none-capable">
+        <JsonLd data={[organizationSchema, websiteSchema]} />
         <SmoothScrollProvider>
           <CustomCursor />
           <a

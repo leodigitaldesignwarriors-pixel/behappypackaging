@@ -1,15 +1,26 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import LegalContent from "@/components/ui/LegalContent";
 import { siteConfig } from "@/data/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
-  description: `How ${siteConfig.name} collects, uses, and protects your information.`,
-};
+  description:
+    "How Be Happy Packaging collects, uses and protects your information when you visit our site or request a quote.",
+  path: "/privacy",
+});
 
 // TODO: placeholder legal copy — have this reviewed by legal counsel before launch.
 export default function PrivacyPolicyPage() {
   return (
+    <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Privacy Policy", path: "/privacy" },
+        ])}
+      />
     <LegalContent title="Privacy Policy" updated="August 15, 2026">
       <p>
         This Privacy Policy describes how {siteConfig.name} ("we," "us," or "our") collects, uses, and shares
@@ -55,5 +66,6 @@ export default function PrivacyPolicyPage() {
       <h2>Contact us</h2>
       <p>Questions about this policy can be sent to {siteConfig.contact.email}.</p>
     </LegalContent>
+    </>
   );
 }

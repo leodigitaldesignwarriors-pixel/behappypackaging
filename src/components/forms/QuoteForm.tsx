@@ -16,7 +16,7 @@ interface QuoteFormProps {
   className?: string;
 }
 
-const quantityOptions = ["100–500", "500–1,000", "1,000–5,000", "5,000–25,000", "25,000+"];
+const quantityOptions = ["300–500", "500–1,000", "1,000–5,000", "5,000–25,000", "25,000+"];
 
 const typeLabels: Record<QuoteType, string> = {
   manufacturing: "Manufacturing",

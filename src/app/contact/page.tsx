@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import { EnvelopeSimple, Phone, MapPin } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
@@ -6,14 +8,22 @@ import ContactForm from "@/components/forms/ContactForm";
 import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description: `Get in touch with ${siteConfig.name} — questions about quotes, samples, or design services.`,
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Contact Our Packaging Team",
+  description:
+    "Contact Be Happy Packaging in Denver, CO about custom packaging quotes, $99 samples or design services. We reply within one business day.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Contact", path: "/contact" },
+        ])}
+      />
       <PageHero
         eyebrow="Contact"
         title="Let's talk packaging."
