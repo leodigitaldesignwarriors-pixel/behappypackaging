@@ -12,6 +12,8 @@ import QuoteForm from "@/components/forms/QuoteForm";
 import { getProductBySlug, products } from "@/data/products";
 import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageMetadata, breadcrumbSchema, serviceSchema, faqSchema } from "@/lib/seo";
 
 interface ProductPageProps {
   params: Promise<{ slug: string }>;
@@ -25,10 +27,11 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   const { slug } = await params;
   const product = getProductBySlug(slug);
   if (!product) return {};
-  return {
-    title: `${product.name} — ${product.tagline}`,
-    description: product.description.slice(0, 155),
-  };
+  return pageMetadata({
+    title: product.seoTitle,
+    description: product.metaDescription,
+    path: `/products/${product.slug}`,
+  });
 }
 
 export default async function ProductDetailPage({ params }: ProductPageProps) {
@@ -45,6 +48,21 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Products", path: "/products" },
+            { name: product.heading, path: `/products/${product.slug}` },
+          ]),
+          serviceSchema({
+            name: product.heading,
+            description: product.metaDescription,
+            path: `/products/${product.slug}`,
+          }),
+          faqSchema(product.faqs),
+        ]}
+      />
       {/* Breadcrumb */}
       <div className="border-b border-black/5 bg-off-white">
         <div className="mx-auto flex max-w-7xl items-center gap-1.5 px-4 py-4 text-xs font-medium text-stone sm:px-6 lg:px-8">
@@ -54,7 +72,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           <CaretRight size={10} />
           <span className="rounded-full bg-yellow/30 px-2 py-0.5 text-yellow-dim">{product.category}</span>
           <CaretRight size={10} />
-          <span className="text-ink">{product.name}</span>
+          <span className="text-ink">{product.heading}</span>
         </div>
       </div>
 
@@ -66,7 +84,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               {product.category}
             </p>
             <h1 className="font-heading text-4xl font-extrabold leading-[1.02] tracking-tight text-ink sm:text-5xl">
-              {product.name}
+              {product.heading}
             </h1>
             <p className="mt-3 text-lg text-stone">{product.tagline}</p>
             <p className="mt-5 max-w-lg text-sm leading-relaxed text-stone sm:text-base">
@@ -187,7 +205,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           </Reveal>
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1.1fr]">
             <Reveal>
-              <h3 className="mb-4 font-heading text-lg font-bold text-ink">{product.name} FAQs</h3>
+              <h3 className="mb-4 font-heading text-lg font-bold text-ink">{product.heading} FAQs</h3>
               <FAQAccordion items={product.faqs} />
             </Reveal>
             <Reveal delay={0.05}>

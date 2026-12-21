@@ -7,6 +7,8 @@ import BlogBody from "@/components/ui/BlogBody";
 import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { blogPosts, getBlogPostBySlug, getRelatedPosts } from "@/data/blog";
 import { cacheBustedSrc } from "@/lib/cacheBust";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageMetadata, breadcrumbSchema, baseUrl } from "@/lib/seo";
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>;
@@ -20,7 +22,12 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
   if (!post) return {};
-  return { title: post.title, description: post.excerpt };
+  return pageMetadata({
+    title: post.seoTitle,
+    description: post.excerpt,
+    path: `/blog/${post.slug}`,
+    type: "article",
+  });
 }
 
 function formatDate(dateString: string) {
@@ -48,8 +55,29 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     })),
   };
 
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: post.date,
+    author: { "@type": "Organization", name: post.author },
+    publisher: { "@id": `${baseUrl}/#organization` },
+    mainEntityOfPage: `${baseUrl}/blog/${post.slug}`,
+  };
+
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Blog", path: "/blog" },
+            { name: post.title, path: `/blog/${post.slug}` },
+          ]),
+          articleSchema,
+        ]}
+      />
       <article className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal>
           <Link

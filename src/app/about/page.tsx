@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import { Lightning, Heart, Leaf, Handshake } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import Parallax from "@/components/animation/Parallax";
@@ -9,10 +11,12 @@ import PillButton from "@/components/ui/PillButton";
 import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "About",
-  description: `${siteConfig.name} has been designing and manufacturing custom packaging from the USA since ${siteConfig.foundedYear}.`,
-};
+export const metadata: Metadata = pageMetadata({
+  title: "About Our Custom Packaging Company",
+  description:
+    "Be Happy Packaging has designed and manufactured custom packaging from Denver, CO since 2016 — low 300-unit minimums, 12–15 day delivery.",
+  path: "/about",
+});
 
 const values = [
   {
@@ -33,13 +37,19 @@ const values = [
   {
     icon: Handshake,
     title: "Low minimums, real partnership",
-    description: "A 100-unit MOQ so new and growing brands aren't locked out of custom packaging.",
+    description: "A 300-unit MOQ so new and growing brands aren't locked out of custom packaging.",
   },
 ];
 
 export default function AboutPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "About", path: "/about" },
+        ])}
+      />
       <PageHero
         tone="light"
         eyebrow="About"
@@ -69,7 +79,7 @@ export default function AboutPage() {
                 We founded {siteConfig.name} in {siteConfig.foundedYear} after watching too many small and
                 growing brands get priced out of custom packaging by minimum order quantities built for
                 enterprise buyers. Our answer was simple: keep the MOQ low, keep the design team in-house, and
-                keep production fast enough that a 100-unit order doesn't sit behind a 10,000-unit run.
+                keep production fast enough that a 300-unit order doesn't sit behind a 10,000-unit run.
               </p>
               <p>
                 Since then we've built out a full manufacturing and design operation covering folding cartons,

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import { Tree, Recycle, Drop, Ruler } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import Parallax from "@/components/animation/Parallax";
@@ -7,11 +9,12 @@ import PillButton from "@/components/ui/PillButton";
 import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "Sustainability",
+export const metadata: Metadata = pageMetadata({
+  title: "Eco-Friendly & Sustainable Packaging",
   description:
-    "FSC-certified and recycled materials, curbside recyclable stock, soy and water-based inks, and right-sized dielines — sustainability built into how we manufacture, not bolted on after.",
-};
+    "FSC-certified and recycled materials, curbside recyclable stock, soy and water-based inks and right-sized dielines — sustainable custom packaging by default.",
+  path: "/sustainability",
+});
 
 const features = [
   {
@@ -43,6 +46,12 @@ const features = [
 export default function SustainabilityPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Sustainability", path: "/sustainability" },
+        ])}
+      />
       <PageHero
         eyebrow="Sustainability"
         title="Packaging that's kinder to the planet, by default."

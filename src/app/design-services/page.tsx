@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import { Ruler, FileSvg, Cube, ArrowsClockwise } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
@@ -8,11 +10,12 @@ import StackingCards from "@/components/animation/StackingCards";
 import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "Design Services",
+export const metadata: Metadata = pageMetadata({
+  title: "Packaging Design Services",
   description:
-    "Structural and dieline design, brand application, 3D visualization, and prototyping — packaging design as a standalone service, whether or not you manufacture with us.",
-};
+    "Structural and dieline design, brand application, 3D renders and prototyping — packaging design as a standalone service, whether or not you manufacture with us.",
+  path: "/design-services",
+});
 
 const included = [
   {
@@ -49,6 +52,12 @@ const portfolio = [
 export default function DesignServicesPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Design Services", path: "/design-services" },
+        ])}
+      />
       <PageHero
         tone="light"
         eyebrow="Design Services"

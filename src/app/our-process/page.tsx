@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import { CheckCircle } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
 import StackingCards from "@/components/animation/StackingCards";
@@ -9,11 +11,12 @@ import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
-export const metadata: Metadata = {
-  title: "Our Process",
+export const metadata: Metadata = pageMetadata({
+  title: "Custom Packaging Process & Turnaround",
   description:
-    "From brief to delivery in 12–15 days: brief & quote, design & dieline, prototype & proof, print & deliver.",
-};
+    "From brief to delivery in 12–15 days: brief and quote, design and dieline, prototype and proof, then print and deliver. See how custom packaging orders work.",
+  path: "/our-process",
+});
 
 const stepDetails: Record<number, string[]> = {
   1: ["Share product dimensions, quantity, and timeline", "Itemized quote back within one business day", "Applies to manufacturing, design, or sample requests"],
@@ -25,6 +28,12 @@ const stepDetails: Record<number, string[]> = {
 export default function OurProcessPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Our Process", path: "/our-process" },
+        ])}
+      />
       <PageHero
         eyebrow="Our Process"
         title="From brief to delivery, in four steps."

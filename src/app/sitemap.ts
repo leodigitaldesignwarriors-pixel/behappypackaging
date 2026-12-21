@@ -22,14 +22,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/shipping-policy",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
-    lastModified: new Date(),
+    // No lastModified: we don't track per-page content dates, and stamping
+    // every URL with the deploy time teaches crawlers to ignore the field.
     changeFrequency: "monthly" as const,
     priority: path === "" ? 1 : 0.7,
   }));
 
   const productRoutes = products.map((product) => ({
     url: `${baseUrl}/products/${product.slug}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));

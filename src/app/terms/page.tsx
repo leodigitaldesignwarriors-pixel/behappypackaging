@@ -1,15 +1,26 @@
 import type { Metadata } from "next";
+import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import LegalContent from "@/components/ui/LegalContent";
 import { siteConfig } from "@/data/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Terms of Service",
-  description: `Terms governing your use of ${siteConfig.domain} and orders placed with ${siteConfig.name}.`,
-};
+  description:
+    "Terms governing your use of behappypackaging.com and custom packaging orders placed with Be Happy Packaging.",
+  path: "/terms",
+});
 
 // TODO: placeholder legal copy — have this reviewed by legal counsel before launch.
 export default function TermsPage() {
   return (
+    <>
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Terms of Service", path: "/terms" },
+        ])}
+      />
     <LegalContent title="Terms of Service" updated="August 15, 2026">
       <p>
         These Terms of Service govern your use of {siteConfig.domain} and any quote, sample, or order you place
@@ -58,5 +69,6 @@ export default function TermsPage() {
       <h2>Contact us</h2>
       <p>Questions about these terms can be sent to {siteConfig.contact.email}.</p>
     </LegalContent>
+    </>
   );
 }
