@@ -7,7 +7,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = pageMetadata({
   title: "Shipping Policy",
   description:
-    "Where and how Be Happy Packaging ships custom packaging orders across the USA, UK and Canada, with 12–15 day door-to-door delivery.",
+    "We ship custom packaging to the USA, UK and Canada via DHL, FedEx and USPS, 12–15 days door-to-door after final artwork approval. Read our shipping policy.",
   path: "/shipping-policy",
 });
 

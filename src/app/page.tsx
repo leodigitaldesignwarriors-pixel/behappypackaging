@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, faqSchema } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
 import Link from "next/link";
 import { CaretDown, Quotes } from "@phosphor-icons/react/dist/ssr";
 import Reveal from "@/components/animation/Reveal";
@@ -23,9 +24,9 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Custom Packaging Boxes | Be Happy Packaging",
+  title: "Custom Packaging Boxes, 300-Unit Minimums | Be Happy Packaging",
   description:
-    "Custom folding cartons, rigid and corrugated boxes, displays, labels and eco-friendly packaging. Low 300-unit minimums, 12–15 day delivery. Get a free quote.",
+    "Custom folding cartons, rigid boxes, corrugated, displays, labels and bags — designed and manufactured with 300-unit minimums and 12–15 day door-to-door delivery. Get a free quote.",
   path: "/",
 });
 
@@ -67,12 +68,13 @@ const sustainabilityFeatures = [
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={[faqSchema(siteConfig.faqs)]} />
       {/* Hero */}
       <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-ink text-off-white">
         <Parallax speed={0.5} className="absolute inset-0">
           <div className="h-[130%] w-full">
             <PlaceholderMedia
-              label="Hero product photography"
+              label="Custom packaging boxes and bags manufactured by Be Happy Packaging"
               aspect="aspect-auto"
               tone="dark"
               rounded="rounded-none"
@@ -161,7 +163,7 @@ export default function HomePage() {
                 <div className="relative overflow-hidden rounded-xl">
                   <div className="transition-transform duration-500 group-hover:scale-105">
                     <PlaceholderMedia
-                      label={product.name}
+                      label={`${product.heading} — ${product.tagline.toLowerCase()}`}
                       aspect="aspect-[4/3]"
                       rounded="rounded-xl"
                       src={cacheBustedSrc(`/images/products/${product.slug}/thumbnail.png`)}
@@ -170,7 +172,7 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center justify-between gap-3 p-4">
                   <div>
-                    <h3 className="font-heading text-base font-bold text-ink">{product.name}</h3>
+                    <h3 className="font-heading text-base font-bold text-ink">{product.heading}</h3>
                     <p className="text-sm text-stone">{product.tagline}</p>
                   </div>
                   <Magnetic>
@@ -198,7 +200,7 @@ export default function HomePage() {
         <Reveal>
           <div className="relative">
             <PlaceholderMedia
-              label="Lifestyle photography — packaging in use"
+              label="Branded custom packaging in use — boxes and bags ready to ship"
               aspect="aspect-[16/9]"
               tone="dark"
               variant="dot"
@@ -281,7 +283,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden py-20">
         <Parallax speed={0.4} className="absolute -right-24 top-0 h-full w-1/2 opacity-40">
           <PlaceholderMedia
-            label="Sustainability illustration"
+            label="Eco-friendly custom packaging made from recycled and FSC-certified stock"
             aspect="aspect-square"
             variant="dot"
             className="h-full"

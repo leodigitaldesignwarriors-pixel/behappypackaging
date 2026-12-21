@@ -10,9 +10,9 @@ import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Eco-Friendly & Sustainable Packaging",
+  title: "Sustainable Custom Packaging",
   description:
-    "FSC-certified and recycled materials, curbside recyclable stock, soy and water-based inks and right-sized dielines — sustainable custom packaging by default.",
+    "FSC-certified and recycled stock, curbside-recyclable materials, soy and water-based inks and right-sized dielines — sustainability built into every custom packaging order.",
   path: "/sustainability",
 });
 

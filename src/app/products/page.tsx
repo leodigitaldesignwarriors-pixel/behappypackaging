@@ -11,7 +11,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = pageMetadata({
   title: "Custom Packaging Products & Boxes",
   description:
-    "Browse custom folding cartons, rigid and corrugated boxes, displays, labels, bags and pouches. Low 300-unit minimums — get a free quote.",
+    "Browse custom folding cartons, rigid and corrugated boxes, displays, labels, bags and pouches. 300-unit minimums, free design support, 12–15 day delivery to USA, UK & Canada.",
   path: "/products",
 });
 
@@ -71,7 +71,7 @@ export default function ProductsPage() {
           <Reveal delay={0.1} className="grid grid-cols-2 gap-3">
             <div className="col-span-2 row-span-1">
               <PlaceholderMedia
-                label={products[2].name}
+                label={`${products[2].heading} — ${products[2].tagline.toLowerCase()}`}
                 aspect="aspect-[16/9]"
                 rounded="rounded-2xl"
                 tone="dark"
@@ -79,13 +79,13 @@ export default function ProductsPage() {
               />
             </div>
             <PlaceholderMedia
-              label={products[0].name}
+              label={`${products[0].heading} — ${products[0].tagline.toLowerCase()}`}
               aspect="aspect-square"
               rounded="rounded-2xl"
               src={`/images/products/${products[0].slug}/thumbnail.png`}
             />
             <PlaceholderMedia
-              label={products[6].name}
+              label={`${products[6].heading} — ${products[6].tagline.toLowerCase()}`}
               aspect="aspect-square"
               rounded="rounded-2xl"
               src={`/images/products/${products[6].slug}/thumbnail.png`}

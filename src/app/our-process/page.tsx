@@ -12,9 +12,9 @@ import { siteConfig } from "@/data/site";
 import { cacheBustedSrc } from "@/lib/cacheBust";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Custom Packaging Process & Turnaround",
+  title: "Our Packaging Process: Brief to Delivery",
   description:
-    "From brief to delivery in 12–15 days: brief and quote, design and dieline, prototype and proof, then print and deliver. See how custom packaging orders work.",
+    "From brief to doorstep in 12–15 days after artwork approval: quote, dieline design, prototype and proof, then print and delivery via DHL, FedEx or USPS. See how it works.",
   path: "/our-process",
 });
 

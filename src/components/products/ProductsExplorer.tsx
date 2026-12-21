@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { CaretDown } from "@phosphor-icons/react";
@@ -17,6 +17,31 @@ function ProductsExplorerContent() {
   const [tab, setTab] = useState<Tab>(searchParams.get("industry") ? "industry" : "type");
   const [activeIndustry, setActiveIndustry] = useState(searchParams.get("industry") || "");
   const [activeCategory, setActiveCategory] = useState(searchParams.get("category") || "");
+
+  // Footer/header filter links use hash anchors (#industry-…, #category-…)
+  // instead of query parameters, so they don't create crawlable duplicate
+  // URLs. Legacy ?industry=/?category= links still work via searchParams.
+  useEffect(() => {
+    const applyHash = () => {
+      const hash = window.location.hash.replace(/^#/, "");
+      if (hash.startsWith("industry-")) {
+        setTab("industry");
+        setActiveIndustry(hash.slice("industry-".length));
+      } else if (hash.startsWith("category-")) {
+        const slug = hash.slice("category-".length);
+        const group = categoryGroups.find(
+          (g) => g.group.toLowerCase().replace(/\s+/g, "-") === slug,
+        );
+        if (group) {
+          setTab("type");
+          setActiveCategory(group.group);
+        }
+      }
+    };
+    applyHash();
+    window.addEventListener("hashchange", applyHash);
+    return () => window.removeEventListener("hashchange", applyHash);
+  }, []);
 
   const filteredByCategory = useMemo(
     () => (activeCategory ? products.filter((p) => p.category === activeCategory) : products),
@@ -123,7 +148,7 @@ function ProductCard({ product }: { product: (typeof products)[number] }) {
         </span>
         <div className="transition-transform duration-500 group-hover:scale-105">
           <PlaceholderMedia
-            label={product.name}
+            label={`${product.heading} — ${product.tagline.toLowerCase()}`}
             aspect="aspect-[4/3]"
             rounded="rounded-xl"
             src={`/images/products/${product.slug}/thumbnail.png`}
@@ -132,7 +157,7 @@ function ProductCard({ product }: { product: (typeof products)[number] }) {
       </div>
       <div className="flex items-center justify-between gap-3 p-4">
         <div>
-          <h3 className="font-heading text-base font-bold text-ink">{product.name}</h3>
+          <h3 className="font-heading text-base font-bold text-ink">{product.heading}</h3>
           <p className="text-sm text-stone">{product.tagline}</p>
         </div>
         <Magnetic>
