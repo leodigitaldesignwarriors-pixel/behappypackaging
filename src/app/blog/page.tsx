@@ -44,7 +44,7 @@ export default function BlogIndexPage() {
                 label={post.title}
                 aspect="aspect-[4/3]"
                 rounded="rounded-2xl"
-                src={cacheBustedSrc(`/images/blog/${post.slug}.jpg`)}
+                src={cacheBustedSrc(post.cover ?? `/images/blog/${post.slug}.jpg`)}
               />
               <div className="pt-4">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-yellow-dim">

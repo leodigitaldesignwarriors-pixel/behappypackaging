@@ -106,7 +106,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             label={post.title}
             aspect="aspect-[16/9]"
             rounded="rounded-2xl"
-            src={cacheBustedSrc(`/images/blog/${post.slug}.jpg`)}
+            src={cacheBustedSrc(post.cover ?? `/images/blog/${post.slug}.jpg`)}
             priority
           />
         </Reveal>
@@ -160,7 +160,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     label={relatedPost.title}
                     aspect="aspect-[4/3]"
                     rounded="rounded-2xl"
-                    src={cacheBustedSrc(`/images/blog/${relatedPost.slug}.jpg`)}
+                    src={cacheBustedSrc(relatedPost.cover ?? `/images/blog/${relatedPost.slug}.jpg`)}
                   />
                   <h3 className="mt-4 font-heading text-lg font-bold text-ink transition-colors group-hover:text-yellow-dim">
                     {relatedPost.title}

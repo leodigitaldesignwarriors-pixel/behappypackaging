@@ -21,6 +21,8 @@ export interface BlogPost {
   date: string;
   category: string;
   author: string;
+  /** Optional cover image; defaults to /images/blog/<slug>.jpg when omitted. */
+  cover?: string;
   body: BlogBodyItem[];
 }
 
@@ -3539,6 +3541,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "custom-packaging-small-business-300-units",
+    cover: "/images/products/corrugated/gallery-2.png",
     title: "Custom Packaging for Small Businesses: Start at 300 Units Without Overordering",
     seoTitle: "Custom Packaging for Small Businesses",
     excerpt:
@@ -3550,6 +3553,14 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "If you run a small product brand, custom packaging usually feels like a trap with two exits: order thousands of boxes you may never use, or keep shipping in plain stock packaging that says nothing about your brand. A 300-unit minimum changes that maths. It is small enough to test a design, a size, and a product line — and large enough that the boxes are genuinely yours, printed with your artwork and built around your product." },
       { type: "p", text: "We are an online-only custom packaging manufacturer: design support and samples by post, 12–15 day door-to-door delivery, shipping across the USA, UK, and Canada. This guide explains how to use a 300-unit first run well, what to order first, and how to avoid the overordering mistakes that tie up cash in cardboard." },
       { type: "h2", text: "Why 300 units is the small-business sweet spot" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/fixed-vs-variable-300-1000.png",
+        alt: "Diagram showing fixed setup costs spread across 300 versus 1,000 custom boxes",
+        width: 1600,
+        height: 880,
+        caption: "Fixed setup costs are spread across every box in the run — 300 units is where they stop dominating the unit price.",
+      },
       { type: "p", text: "Custom packaging has fixed costs — dielines, printing plates or setup, cutting dies — that exist whether you order 100 boxes or 10,000. Below a certain quantity those fixed costs dominate and the unit price stops making sense for either side. At 300 units, setup is spread thinly enough for a sensible unit price, while your total commitment stays closer to a marketing test than a warehouse lease." },
       { type: "list", items: [
         "Cash flow: one 300-unit run of one design is a contained spend you can judge against real sales before reordering.",
@@ -3558,6 +3569,14 @@ export const blogPosts: BlogPost[] = [
         "Learning: a first run teaches you how customers react, how the box survives shipping, and what to fix on the reorder — when tooling is already paid for.",
       ] },
       { type: "h2", text: "Pick one hero format first" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/which-box-decision.png",
+        alt: "Decision diagram for choosing between corrugated, folding carton and rigid packaging",
+        width: 1600,
+        height: 820,
+        caption: "Start with what happens to the box after opening — that answer picks your hero format.",
+      },
       { type: "p", text: "The most common small-business mistake is customising everything at once: box, bag, tissue, labels, inserts, thank-you cards. Start with the one format your customer touches most. For e-commerce brands that is usually a [custom mailer box](/products/mailer-boxes) printed inside and out. For retail or shelf products it is a [folding carton](/products/folding-carton). For premium gifting, fragrance, or jewellery, it is a [rigid box](/products/rigid). Everything else can stay stock until the hero format proves itself." },
       {
         type: "table",
@@ -3571,6 +3590,14 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       { type: "h2", text: "Sample before you commit: from $150" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/sampling-ladder.png",
+        alt: "The sampling ladder from material swatch to structural blank, printed sample and production run",
+        width: 1600,
+        height: 880,
+        caption: "Each sampling rung answers a question the previous one cannot.",
+      },
       { type: "p", text: "Never approve packaging from a screen alone. Colours shift, board weights feel different in hand, and a box that looks right in a render can swallow your product or squeeze it. Our [samples start from $150 depending on product size, printed or unprinted](/samples) — a printed sample shows your actual artwork on the actual structure, so the 300-unit run holds no surprises. For a first order, treat the sample as insurance, not an optional extra." },
       { type: "h2", text: "How to size the first run without overordering" },
       { type: "list", ordered: true, items: [
@@ -3595,6 +3622,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "valentines-gift-box-packaging",
+    cover: "/images/products/rigid/gallery-3.png",
     title: "Valentine's Gift Box Packaging: Order-by Dates, Rigid & Magnetic Styles",
     seoTitle: "Valentine's Gift Box Packaging Guide",
     excerpt:
@@ -3618,6 +3646,14 @@ export const blogPosts: BlogPost[] = [
       },
       { type: "p", text: "These windows are planning guidance, not a delivery promise — confirm your exact timeline when you [request a quote](/get-a-quote), especially if your product also needs inserts or special finishes. The brands that miss Valentine's are rarely the ones who ordered late on purpose; they are the ones who approved artwork late. Put your own approval deadline in the calendar, not just the order date." },
       { type: "h2", text: "Rigid and magnetic styles for Valentine's gifting" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/closure-styles.png",
+        alt: "The four rigid box closure styles: lid and base, magnetic flip-top, drawer slide and book-fold",
+        width: 1600,
+        height: 1080,
+        caption: "Closure style drives both the reveal and the unit cost — pick it before finishes.",
+      },
       { type: "p", text: "Valentine's products — jewellery, fragrance, candles, chocolates, skincare sets — are bought to be given, so the box is part of the gift. [Custom rigid boxes](/products/rigid) are the default choice because the thick board core holds its shape, feels substantial in hand, and is kept long after the product is used. Within rigid, two styles dominate this season:" },
       { type: "list", items: [
         "Two-piece lid-and-base: the classic gift box. No hardware, fastest to produce, lowest cost of the rigid styles, and easy to pair with an insert tray. Best for candle sets, chocolate assortments, and apparel gifts.",
@@ -3626,6 +3662,14 @@ export const blogPosts: BlogPost[] = [
       ] },
       { type: "p", text: "If budget is tight, a two-piece rigid box with a well-fitted insert and a foil logo will outsell a magnetic box with a loose, rattling interior every time. Spend on fit first, hardware second. Our guide to [rigid boxes for beauty and fragrance brands](/blog/rigid-boxes-dallas-beauty-brands) covers style choices by category, and the [jewellery packaging guide](/blog/custom-jewelry-boxes-dallas) covers small-format presentation in detail." },
       { type: "h2", text: "Inserts, sleeves, and finishing touches" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/rigid-box-inserts.png",
+        alt: "Three rigid box insert types: foam, moulded pulp and card platform",
+        width: 1600,
+        height: 820,
+        caption: "A fitted insert presents the gift at the right height and protects it in transit.",
+      },
       { type: "p", text: "[Custom box inserts](/products/box-inserts) do three jobs at once: they protect fragile products in transit, present each piece at the right height when the lid opens, and stop the gift feeling empty. For Valentine's, a simple printed card insert or a ribbon pull adds ceremony for very little cost. Seasonal artwork is another lever: because the minimum is 300 units per design, a Valentine's-specific sleeve or belly band over your standard rigid box gives you a seasonal look without committing to a full seasonal box run you cannot reuse in March." },
       { type: "list", items: [
         "Keep the base box evergreen and put Valentine's artwork on a sleeve, label, or card you can retire after the season.",
@@ -3634,6 +3678,14 @@ export const blogPosts: BlogPost[] = [
         "Sample the full assembly, product included, before the run. A sample from $150 is cheaper than 300 boxes that almost fit.",
       ] },
       { type: "h2", text: "Quantity planning at 300 units" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/reveal-sequence.png",
+        alt: "Storyboard of the first three seconds of opening a gift box, layer by layer",
+        width: 1600,
+        height: 940,
+        caption: "Plan the reveal in layers: outer shipper, closed box, one concealing layer, product held square.",
+      },
       { type: "p", text: "Valentine's is a spike, not a baseline. If you expect to sell 200 gift sets, a 300-unit box run leaves 100 boxes — which is fine if the design is evergreen or sleeved seasonally, and painful if it is printed with hearts and a year. Design for reuse: brand-first artwork, seasonal sleeve, and the leftover boxes become your Mother's Day and birthday stock. If you are new to custom packaging entirely, start with our [small-business guide to 300-unit runs](/blog/custom-packaging-small-business-300-units)." },
       { type: "h2", text: "Frequently asked questions" },
       { type: "faq", items: [
@@ -3648,6 +3700,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "mailer-box-vs-shipping-box",
+    cover: "/images/products/corrugated/gallery-1.png",
     title: "Mailer Box vs Shipping Box: Which Does Your Store Actually Need?",
     seoTitle: "Mailer Box vs Shipping Box Compared",
     excerpt:
@@ -3659,6 +3712,14 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Every e-commerce order needs a box that survives the courier. Not every order needs a box that performs. The mailer box versus shipping box decision is really a decision about where your branding budget earns its keep: on the outside of a parcel that gets thrown away, or on the box your customer actually opens, photographs, and remembers." },
       { type: "p", text: "We make both — [custom mailer boxes](/products/mailer-boxes) and [corrugated shipping boxes](/products/corrugated) — at a 300-unit minimum, with design support, samples from $150 depending on product size, printed or unprinted, and 12–15 day door-to-door delivery in the USA, UK, and Canada. Here is how to choose without overpaying for either." },
       { type: "h2", text: "The structural difference" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/flute-grades.png",
+        alt: "Corrugated flute grades E, B, C and double-wall shown to scale",
+        width: 1600,
+        height: 760,
+        caption: "Flute grade sets the balance of print quality, cushioning and bulk in corrugated packaging.",
+      },
       { type: "p", text: "A mailer box is a roll-end tuck-top (RETT) corrugated box: the walls fold in and the lid tucks closed without tape, giving clean edges and a hinged opening that presents the product like a tray. A shipping box is a regular slotted carton: four top flaps that meet in the middle and are taped shut. Both are fluted corrugated board, so both protect; the difference is how they open, how they print, and what they signal." },
       {
         type: "table",
@@ -3673,6 +3734,14 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       { type: "h2", text: "When a mailer box earns its cost" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/mailer-inside-printing.png",
+        alt: "Diagram of a mailer box with a plain kraft outside and full-colour printed inside",
+        width: 1600,
+        height: 900,
+        caption: "Inside printing turns a plain doorstep box into a branded reveal when opened.",
+      },
       { type: "list", items: [
         "Your customer opens it themselves: direct-to-consumer and subscription orders where unboxing drives repeat purchase and social sharing.",
         "The product is fragile or presentation-sensitive: cosmetics, candles, glassware, and gift sets benefit from a right-sized mailer with a [custom insert](/products/box-inserts) instead of loose void fill.",
@@ -3689,6 +3758,14 @@ export const blogPosts: BlogPost[] = [
       ] },
       { type: "p", text: "And for soft goods — apparel, textiles, plush — neither box may be right: [mailer bags](/products/mailer-bags) are lighter, cheaper to ship, and right-sized by nature. The goal is the lightest structure that protects the product and matches the price promise, not the most impressive box you can afford." },
       { type: "h2", text: "Right-sizing beats upgrading" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/right-sized-mailer.png",
+        alt: "Diagram comparing an oversized mailer with void fill against a right-sized snug mailer",
+        width: 1600,
+        height: 900,
+        caption: "Right-sizing cuts filler, damage and dimensional-weight shipping cost at once.",
+      },
       { type: "p", text: "Whichever format you choose, size is where money leaks. An oversized box costs more board, more void fill, and more dimensional-weight shipping on every single order. Measure your product in its retail packaging, add the clearance your protection needs, and order that size. At a 300-unit minimum you can afford one right-sized mailer for your hero product instead of one compromise carton for everything. If you are unsure, a [sample from $150](/samples) lets you test fit and transit strength with your real product before committing." },
       { type: "h2", text: "Frequently asked questions" },
       { type: "faq", items: [
@@ -3703,6 +3780,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "custom-rigid-box-cost-per-unit",
+    cover: "/images/products/rigid/gallery-1.png",
     title: "What Does a Custom Rigid Box Cost Per Unit? (300 / 500 / 1,000)",
     seoTitle: "Custom Rigid Box Cost Per Unit",
     excerpt:
@@ -3714,6 +3792,14 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Search for rigid box pricing and you will find confident per-unit numbers that collapse the moment you ask for a quote. That is because a rigid box is not a commodity with a shelf price: it is a hand-assembled structure whose cost moves with size, board, wrap, finishes, inserts, and quantity. Any supplier quoting you a unit price from a photograph is guessing, and the guess will be corrected later — usually upward." },
       { type: "p", text: "So this guide does something more useful than inventing a price list. It explains exactly what drives a [custom rigid box](/products/rigid) quote at 300, 500, and 1,000 units, why the unit price falls the way it does, and what to send us so your quote is a real number. Our minimum is 300 units per design, samples start from $150 depending on product size, printed or unprinted, and delivery is typically 12–15 days door-to-door in the USA, UK, and Canada." },
       { type: "h2", text: "The six cost drivers in every rigid box quote" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/quote-anatomy.png",
+        alt: "Diagram separating one-time tooling costs from per-unit costs on a custom box quote",
+        width: 1600,
+        height: 860,
+        caption: "One-time tooling and per-unit costs behave differently as quantity rises.",
+      },
       {
         type: "table",
         head: ["Driver", "How it moves the unit price"],
@@ -3728,6 +3814,14 @@ export const blogPosts: BlogPost[] = [
       },
       { type: "p", text: "Quantity sits on top of all six. Tooling — cutting dies for the board and wrap, printing setup — is a fixed cost paid once per design. Spread across 300 units it is a visible slice of each box; spread across 1,000 it nearly disappears. That is the main reason unit prices fall between 300 and 1,000, and why a reorder of the same design costs less per unit than the first run: the tooling already exists." },
       { type: "h2", text: "300 vs 500 vs 1,000 units: how the maths behaves" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/unit-price-curve.png",
+        alt: "Illustrative curve showing rigid box unit prices flattening as quantity rises from 300 to 1,000",
+        width: 1600,
+        height: 840,
+        caption: "Illustrative shape only, not a quote: rigid unit prices flatten early because hand assembly remains.",
+      },
       { type: "list", items: [
         "At 300 units you are paying for flexibility: the lowest total spend, the highest unit price, and the freedom to change design after real customer feedback.",
         "At 500 units the fixed setup is spread further, so the unit price drops noticeably while total commitment stays manageable for a proven product.",
@@ -3735,6 +3829,14 @@ export const blogPosts: BlogPost[] = [
       ] },
       { type: "p", text: "The practical approach: quote all three quantities for the same specification. The comparison shows you exactly what the extra commitment buys, and many brands discover that 500 units of a proven design beats 300 units of an unproven one. Our [Dallas rigid box minimums guide](/blog/rigid-box-minimums-dallas) and the broader [custom box pricing guide](/blog/custom-box-pricing-guide) cover quantity logic across formats." },
       { type: "h2", text: "Where brands overspend — and where they should not cut" },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/tactile-finishes-compared.png",
+        alt: "Comparison of soft-touch, embossing, spot UV and foil stamping finishes",
+        width: 1600,
+        height: 900,
+        caption: "Each finish is a separate pass with its own setup — choose one hero finish, not all four.",
+      },
       { type: "list", items: [
         "Overspend: magnetic hardware on a product whose price cannot support it; specialty wrap plus foil plus embossing plus soft-touch all at once; oversized boxes that also inflate freight because rigid boxes ship assembled, full of air.",
         "Do not cut: insert fit (a rattling premium product feels cheap instantly), board thickness below the point where walls flex, and the sample round — a printed sample from $150 protects a four-figure run.",
