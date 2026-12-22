@@ -9,7 +9,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = pageMetadata({
   title: "Get a Custom Packaging Quote",
   description:
-    "Request a custom packaging manufacturing quote, design services quote or $99 sample. Low 300-unit minimums, pricing back within one business day.",
+    "Request a custom packaging manufacturing quote, design services quote or sample from $150. Low 300-unit minimums, pricing back within one business day.",
   path: "/get-a-quote",
 });
 
@@ -40,7 +40,7 @@ export default function GetAQuotePage() {
               </Link>{" "}
               or start with a{" "}
               <Link href="/samples" className="font-semibold text-off-white underline decoration-yellow decoration-2 underline-offset-2">
-                $99 sample
+                sample from $150
               </Link>
               .
             </p>

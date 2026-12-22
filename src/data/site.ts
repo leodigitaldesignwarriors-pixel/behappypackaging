@@ -17,13 +17,13 @@ export const siteConfig = {
   shippingPartners: ["DHL", "FedEx", "USPS"] as const,
   samples: {
     printedSmall: {
-      price: 99,
+      price: 150,
       label: "Small printed box samples",
       description:
         "A real printed sample of your actual design on small-format boxes.",
     },
     paperLarge: {
-      price: 99,
+      price: 150,
       label: "Paper samples (unprinted)",
       description:
         "A material and paper swatch sample for large-format boxes, since full printed prototypes aren't practical at that size.",
@@ -58,7 +58,7 @@ export const siteConfig = {
   announcements: [
     "Free shipping on orders within the USA, UK & Canada",
     "12–15 day door-to-door delivery",
-    "Try before you commit — samples from just $99",
+    "Try before you commit — samples from $150",
   ],
   trustMarquee: [
     "Custom Dielines",
@@ -164,7 +164,7 @@ export const siteConfig = {
     {
       question: "Can I get a sample before ordering?",
       answer:
-        "Yes. Small-format boxes get a real printed sample of your design for $99. For large-format boxes, we send a $99 unprinted paper and material swatch sample instead, since full printed prototypes aren't practical at that size.",
+        "Yes. Small-format boxes get a real printed sample of your design from $150, depending on product size. For large-format boxes, we send an unprinted paper and material swatch sample from $150, depending on product size instead, since full printed prototypes aren't practical at that size.",
     },
     {
       question: "Do you offer packaging design services?",

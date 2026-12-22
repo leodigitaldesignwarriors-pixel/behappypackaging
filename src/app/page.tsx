@@ -265,11 +265,11 @@ export default function HomePage() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8">
           <p className="text-center text-sm font-medium text-ink sm:text-left sm:text-base">
             <strong className="font-heading font-bold">
-              ${siteConfig.samples.printedSmall.price} printed samples
+              from ${siteConfig.samples.printedSmall.price} printed samples
             </strong>{" "}
             (small boxes) &middot;{" "}
             <strong className="font-heading font-bold">
-              ${siteConfig.samples.paperLarge.price} paper samples
+              from ${siteConfig.samples.paperLarge.price} paper samples
             </strong>
             , unprinted (large boxes)
           </p>
