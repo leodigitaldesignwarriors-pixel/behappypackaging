@@ -101,7 +101,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 {siteConfig.turnaround.min}–{siteConfig.turnaround.max} day turnaround
               </span>
               <span className="flex items-center gap-1.5 rounded-full border border-black/10 bg-white px-3.5 py-1.5 text-xs font-semibold text-ink">
-                <Tag size={14} className="text-yellow-dim" />${sampleInfo.price} sample
+                <Tag size={14} className="text-yellow-dim" />from ${sampleInfo.price} sample
               </span>
             </div>
 
@@ -245,7 +245,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-yellow-dim">Try before you commit</p>
               <h2 className="mt-1 font-heading text-2xl font-bold text-ink">
-                ${sampleInfo.price} {sampleInfo.label.toLowerCase()}
+                from ${sampleInfo.price} {sampleInfo.label.toLowerCase()}
               </h2>
               <p className="mt-1 max-w-md text-sm text-stone">{sampleInfo.description}</p>
             </div>

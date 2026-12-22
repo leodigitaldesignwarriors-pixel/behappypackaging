@@ -243,7 +243,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Can I get a sample before ordering?",
-            a: "Yes, and you should. A structural sample shows you the build and the fit. A printed sample shows you colour, finish and how your artwork actually lands on the panels. Printed samples are $99 for small-format boxes. For anything colour-critical, the printed sample is not optional — a screen proof cannot tell you what the ink will do.",
+            a: "Yes, and you should. A structural sample shows you the build and the fit. A printed sample shows you colour, finish and how your artwork actually lands on the panels. Samples start from $150 depending on product size, printed or unprinted. For anything colour-critical, the printed sample is not optional — a screen proof cannot tell you what the ink will do.",
           },
           {
             q: "Do you design the box, or only print what I send?",
@@ -607,7 +607,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Do you charge for samples?",
-            a: "Printed samples are $99 for small-format boxes, and worth every cent on a first run. A printed sample is the only reliable way to approve colour and finish — a screen proof cannot tell you what the ink will do.",
+            a: "Samples start from $150 depending on product size, printed or unprinted, and worth every cent on a first run. A printed sample is the only reliable way to approve colour and finish — a screen proof cannot tell you what the ink will do.",
           },
           {
             q: "Can I mix quantities across designs?",
@@ -756,7 +756,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Do I pay for samples?",
-            a: "Printed samples are $99 for small-format boxes, and unprinted paper samples are $99 for large-format work. It is worth it: a printed sample is the only reliable way to approve colour and finish before you commit to the full run.",
+            a: "Samples start from $150 depending on product size, printed or unprinted. It is worth it: a printed sample is the only reliable way to approve colour and finish before you commit to the full run.",
           },
           {
             q: "Will my second order be cheaper?",
@@ -819,7 +819,7 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "A printed sample is the real thing: your artwork, your stock, your finishes. It is the only approval that means anything for colour, foil placement or how a lamination actually feels. It costs money and takes about a week plus shipping." },
       { type: "p", text: "Ask which of these are included, which are charged, and what each costs. A supplier who only offers digital proofs on a colour-critical job is cutting a corner that will end up being yours to pay for." },
       { type: "p", text: "Watch for: \"we'll send you a proof\" with no further detail, and any reluctance to produce a printed sample before a first run." },
-      { type: "p", text: "Our answer: digital proofs are included. Printed samples are $99 for small boxes; for large-format boxes, unprinted paper samples are also $99. On a first run, and on anything where colour matters, [order the printed sample](/samples) — it is the cheapest insurance in the process." },
+      { type: "p", text: "Our answer: digital proofs are included. Samples start from $150 depending on product size, printed or unprinted. On a first run, and on anything where colour matters, [order the printed sample](/samples) — it is the cheapest insurance in the process." },
 
       { type: "h2", text: "4. Which steps happen under your own roof?" },
       { type: "p", text: "This is the highest-information question on the list, because the answer tells you what kind of company you are dealing with without you having to ask directly." },

@@ -45,7 +45,7 @@ export default function ShippingPolicyPage() {
 
       <h2>Samples</h2>
       <p>
-        Sample orders (${siteConfig.samples.printedSmall.price} printed, ${siteConfig.samples.paperLarge.price}{" "}
+        Sample orders (from ${siteConfig.samples.printedSmall.price} printed, from ${siteConfig.samples.paperLarge.price}{" "}
         paper) ship separately from production orders and typically move faster, since they don't require a full
         production run.
       </p>
