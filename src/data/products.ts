@@ -24,6 +24,8 @@ export interface Product {
   faqs: ProductFaq[];
   sampleTier: SampleTier;
   galleryCount: number;
+  /** Reuse another product's image folder when dedicated photos don't exist yet. */
+  imageSlug?: string;
 }
 
 export const products: Product[] = [
@@ -68,6 +70,32 @@ export const products: Product[] = [
     ],
     sampleTier: "paper-large",
     galleryCount: 4,
+  },
+  {
+    slug: "mailer-boxes",
+    name: "Mailer Boxes",
+    heading: "Custom Mailer Boxes with Your Logo",
+    seoTitle: "Custom Mailer Boxes Wholesale | 300-Unit Minimums",
+    metaDescription:
+      "Custom mailer boxes with your logo, printed inside and out for e-commerce and subscription brands. Wholesale pricing, 300-unit minimums — get a free quote.",
+    tagline: "Branded e-commerce shipping boxes",
+    category: "Core",
+    industries: ["retail-ecommerce", "cosmetic-beauty", "gift", "eco-sustainable"],
+    description:
+      "A custom mailer box is the box your customer actually opens — the roll-end tuck-top (RETT) corrugated box that ships your product and carries your branding at the same time. Unlike a plain shipping carton, a mailer box is printed inside and out with your logo and artwork, sized to your product so there's no wasted space or excess void fill, and finished to make the unboxing feel like part of the purchase. That's why mailer boxes are the default for e-commerce, subscription, beauty, and apparel brands that ship direct to customers. Ours are built from fluted corrugated board for strength in transit, with custom inserts available to hold products in place and present them properly when the lid opens. Not sure whether you need a mailer box, a plain corrugated shipper, or a flexible mailer bag? Rigid or fragile products belong in a mailer box; soft goods like apparel can ship in mailer bags; bulk and warehouse case packs are corrugated territory. With a 300-unit minimum, design support, and 12–15 day door-to-door delivery across the USA, UK, and Canada, you can launch branded unboxing without committing to a warehouse-sized print run.",
+    useCases: ["E-commerce & Shopify orders", "Subscription boxes", "Beauty & cosmetics shipments", "Apparel & gift shipments"],
+    materials: ["Fluted corrugated board", "Inside & outside full-color printing", "Recycled kraft liner options", "Custom inserts & dividers"],
+    faqs: [
+      { question: "What is a mailer box, and how is it different from a shipping box?", answer: "A mailer box is a self-locking corrugated box (usually roll-end tuck-top) designed to ship your product and present it branded — printed inside and out and sized to fit. A plain shipping box is unbranded protection for bulk or warehouse movement." },
+      { question: "What is the minimum order for custom mailer boxes?", answer: "Our minimum is 300 units per design, so smaller e-commerce and subscription brands can launch branded packaging without a large upfront run." },
+      { question: "Can you print inside the box as well as outside?", answer: "Yes — inside printing is one of the most popular mailer box options, turning the moment the lid opens into a branded unboxing experience." },
+      { question: "Can mailer boxes be made to my exact size?", answer: "Yes, every mailer box dieline is sized to your product dimensions to reduce void fill, dimensional-weight shipping costs, and movement in transit. Custom inserts can be added to hold products in place." },
+      { question: "How much do custom mailer boxes cost?", answer: "Pricing depends on size, board grade, print coverage (outside only vs inside and out), quantity, and inserts. Send your dimensions and quantity for a wholesale quote — unit cost drops as volume rises above the 300-unit minimum." },
+      { question: "How long does production and delivery take, and can I get a sample first?", answer: "Door-to-door delivery is typically 12–15 days after artwork approval. Samples are available from $150 depending on product size, printed or unprinted, so you can check size, print, and board strength before committing to a full run." },
+    ],
+    sampleTier: "paper-large",
+    galleryCount: 4,
+    imageSlug: "corrugated",
   },
   {
     slug: "rigid",

@@ -71,11 +71,11 @@ export default function ProductsPage() {
           <Reveal delay={0.1} className="grid grid-cols-2 gap-3">
             <div className="col-span-2 row-span-1">
               <PlaceholderMedia
-                label={`${products[2].heading} — ${products[2].tagline.toLowerCase()}`}
+                label={`${products[3].heading} — ${products[3].tagline.toLowerCase()}`}
                 aspect="aspect-[16/9]"
                 rounded="rounded-2xl"
                 tone="dark"
-                src={`/images/products/${products[2].slug}/thumbnail.png`}
+                src={`/images/products/${products[3].slug}/thumbnail.png`}
               />
             </div>
             <PlaceholderMedia
@@ -85,10 +85,10 @@ export default function ProductsPage() {
               src={`/images/products/${products[0].slug}/thumbnail.png`}
             />
             <PlaceholderMedia
-              label={`${products[6].heading} — ${products[6].tagline.toLowerCase()}`}
+              label={`${products[7].heading} — ${products[7].tagline.toLowerCase()}`}
               aspect="aspect-square"
               rounded="rounded-2xl"
-              src={`/images/products/${products[6].slug}/thumbnail.png`}
+              src={`/images/products/${products[7].slug}/thumbnail.png`}
             />
           </Reveal>
         </div>
