@@ -3541,7 +3541,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "custom-packaging-small-business-300-units",
-    cover: "/images/products/corrugated/gallery-2.png",
+    cover: "/images/blog/custom-packaging-small-business-300-units.svg",
     title: "Custom Packaging for Small Businesses: Start at 300 Units Without Overordering",
     seoTitle: "Custom Packaging for Small Businesses",
     excerpt:
@@ -3622,7 +3622,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "valentines-gift-box-packaging",
-    cover: "/images/products/rigid/gallery-3.png",
+    cover: "/images/blog/valentines-gift-box-packaging.svg",
     title: "Valentine's Gift Box Packaging: Order-by Dates, Rigid & Magnetic Styles",
     seoTitle: "Valentine's Gift Box Packaging Guide",
     excerpt:
@@ -3700,7 +3700,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "mailer-box-vs-shipping-box",
-    cover: "/images/products/corrugated/gallery-1.png",
+    cover: "/images/blog/mailer-box-vs-shipping-box.svg",
     title: "Mailer Box vs Shipping Box: Which Does Your Store Actually Need?",
     seoTitle: "Mailer Box vs Shipping Box Compared",
     excerpt:
@@ -3780,7 +3780,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "custom-rigid-box-cost-per-unit",
-    cover: "/images/products/rigid/gallery-1.png",
+    cover: "/images/blog/custom-rigid-box-cost-per-unit.svg",
     title: "What Does a Custom Rigid Box Cost Per Unit? (300 / 500 / 1,000)",
     seoTitle: "Custom Rigid Box Cost Per Unit",
     excerpt:
