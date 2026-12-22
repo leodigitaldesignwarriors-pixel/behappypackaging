@@ -91,7 +91,7 @@ export const products: Product[] = [
       { question: "Can you print inside the box as well as outside?", answer: "Yes — inside printing is one of the most popular mailer box options, turning the moment the lid opens into a branded unboxing experience." },
       { question: "Can mailer boxes be made to my exact size?", answer: "Yes, every mailer box dieline is sized to your product dimensions to reduce void fill, dimensional-weight shipping costs, and movement in transit. Custom inserts can be added to hold products in place." },
       { question: "How much do custom mailer boxes cost?", answer: "Pricing depends on size, board grade, print coverage (outside only vs inside and out), quantity, and inserts. Send your dimensions and quantity for a wholesale quote — unit cost drops as volume rises above the 300-unit minimum." },
-      { question: "How long does production and delivery take, and can I get a sample first?", answer: "Door-to-door delivery is typically 12–15 days after artwork approval. Samples are available from $99 so you can check size, print, and board strength before committing to a full run." },
+      { question: "How long does production and delivery take, and can I get a sample first?", answer: "Door-to-door delivery is typically 12–15 days after artwork approval. Samples are available from $150 depending on product size, printed or unprinted, so you can check size, print, and board strength before committing to a full run." },
     ],
     sampleTier: "paper-large",
     galleryCount: 4,
