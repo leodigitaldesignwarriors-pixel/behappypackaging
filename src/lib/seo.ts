@@ -77,6 +77,23 @@ export const organizationSchema = {
     addressCountry: "US",
   },
   areaServed: ["US", "GB", "CA"],
+  sameAs: [siteConfig.social.instagram, siteConfig.social.linkedin],
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
+      opens: "00:00",
+      closes: "24:00",
+    },
+  ],
 };
 
 export const websiteSchema = {

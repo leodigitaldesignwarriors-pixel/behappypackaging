@@ -42,10 +42,9 @@ export const siteConfig = {
     tawkId: "6b194274f41b7043e656ea44/1k9dan5us",
   },
   social: {
-    // TODO: client to confirm social handles
-    instagram: "",
+    instagram: "https://www.instagram.com/behappypackaging/",
     facebook: "",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/company/behappypackaging",
     pinterest: "",
   },
   industries: [

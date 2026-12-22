@@ -3,6 +3,7 @@ import { categoryGroups } from "@/data/products";
 import { siteConfig } from "@/data/site";
 import CurlyMarquee from "@/components/animation/CurlyMarquee";
 import NewsletterSignup from "@/components/forms/NewsletterSignup";
+import { InstagramLogo, LinkedinLogo } from "@phosphor-icons/react/dist/ssr";
 
 export default function Footer() {
   return (
@@ -87,6 +88,26 @@ export default function Footer() {
               </li>
               <li className="max-w-[220px] text-white/70">{siteConfig.contact.address}</li>
             </ul>
+            <div className="mt-5 flex items-center gap-3">
+              <a
+                href={siteConfig.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Be Happy Packaging on Instagram"
+                className="rounded-full border border-white/15 p-2 text-white/70 transition-colors hover:border-yellow hover:text-yellow"
+              >
+                <InstagramLogo size={18} aria-hidden="true" />
+              </a>
+              <a
+                href={siteConfig.social.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Be Happy Packaging on LinkedIn"
+                className="rounded-full border border-white/15 p-2 text-white/70 transition-colors hover:border-yellow hover:text-yellow"
+              >
+                <LinkedinLogo size={18} aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </div>
 
