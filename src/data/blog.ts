@@ -3543,7 +3543,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Custom Packaging for Small Businesses",
     excerpt:
       "How a 300-unit minimum, a sample from $150, and right-sized formats let small brands launch branded packaging without a warehouse full of boxes.",
-    date: "2026-12-28",
+    date: "2026-12-22",
     category: "Guides",
     author: "Be Happy Packaging Team",
     body: [
@@ -3599,7 +3599,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Valentine's Gift Box Packaging Guide",
     excerpt:
       "Work backward from 14 February: rigid and magnetic gift box styles, insert ideas, and honest order-by windows for first orders and reorders.",
-    date: "2026-12-31",
+    date: "2026-12-22",
     category: "Events",
     author: "Be Happy Packaging Team",
     body: [
@@ -3652,7 +3652,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Mailer Box vs Shipping Box Compared",
     excerpt:
       "Branded unboxing or plain protection? How mailer boxes and shipping cartons differ in structure, print, cost drivers, and when each one wins.",
-    date: "2027-01-04",
+    date: "2026-12-22",
     category: "Guides",
     author: "Be Happy Packaging Team",
     body: [
@@ -3707,7 +3707,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Custom Rigid Box Cost Per Unit",
     excerpt:
       "No invented price lists: the cost drivers behind rigid box quotes at 300, 500, and 1,000 units, why reorders cost less, and how to get an accurate number.",
-    date: "2027-01-07",
+    date: "2026-12-22",
     category: "Pricing",
     author: "Be Happy Packaging Team",
     body: [
