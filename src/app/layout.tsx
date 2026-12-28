@@ -39,6 +39,11 @@ export const metadata: Metadata = {
   },
   description:
     "Custom folding cartons, corrugated, rigid boxes, displays, labels, bags, and eco-friendly packaging — plus packaging design services. 300-unit minimums, 12–15 day door-to-door delivery, shipping to the USA, UK & Canada.",
+  verification: {
+    other: {
+      "p:domain_verify": "aebfd2478504b00e880dd873b728c258",
+    },
+  },
   openGraph: {
     title: `${siteConfig.name} | Custom Packaging & Design`,
     description:
