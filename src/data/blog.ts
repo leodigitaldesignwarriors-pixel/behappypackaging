@@ -3855,6 +3855,67 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Want real numbers for your specification? [Request a quote at 300, 500, and 1,000 units](/get-a-quote), or [order a sample from $150](/samples) first and approve the exact box your customers will hold." },
     ],
   },
+  {
+    slug: "online-custom-packaging-denver-shipping",
+    cover: "/images/blog/online-custom-packaging-denver-shipping.svg",
+    title: "Denver Address, Nationwide Shipping: How Our Online-Only Packaging Works",
+    seoTitle: "Custom Packaging in Denver, Shipped Nationwide",
+    excerpt:
+      "Be Happy Packaging is online-only with a Denver address: 300-unit minimums, samples from $150, design support, and 12–15 day door-to-door delivery.",
+    date: "2026-12-28",
+    category: "Guides",
+    author: "Be Happy Packaging Team",
+    body: [
+      { type: "p", text: "If you found us by searching for custom packaging in Denver, here is the honest version up front: Be Happy Packaging is an online-only custom packaging manufacturer. Our published business address is 1500 N Grant St Ste C, Denver, CO 80203, United States — but there is no showroom, counter, or warehouse you can walk into, and customers cannot visit that address. Everything happens online and by post: design support remotely, samples shipped to your door, and finished packaging delivered to you, whether you are in Colorado or anywhere else we ship — the USA, UK, and Canada." },
+      { type: "p", text: "That model is deliberate, and for most small and growing brands it works in your favour. This page explains how ordering actually works, what the Denver address does and does not mean, and how to judge whether an online-only packaging partner fits your brand." },
+      { type: "h2", text: "What \"online-only\" means in practice" },
+      { type: "list", items: [
+        "No walk-ins, no pickup. Samples and orders arrive by post. If you need same-day local pickup, we are not the right supplier, and we would rather say that now than after you have paid.",
+        "Design support is remote. You send your logo, brand colours, product dimensions, and any reference packaging you like. We prepare the dieline and artwork for your approval — you do not need finished artwork to start.",
+        "You approve a real sample, not a render. [Samples start from $150 depending on product size, printed or unprinted](/samples), so you can hold the actual structure with your actual artwork before committing to a run.",
+        "Delivery is door-to-door in 12–15 days after artwork approval, to the USA, UK, and Canada.",
+        "We are reachable around the clock. Hours are 24/7 except occasional holidays, and the number is +1 (672) 273-0521.",
+      ] },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/sampling-ladder.png",
+        alt: "The sampling ladder from material swatch to structural blank, printed sample and production run",
+        width: 1600,
+        height: 880,
+        caption: "You approve a real sample, not a render — each sampling rung answers a question the previous one cannot.",
+      },
+      { type: "h2", text: "Why brands choose this over a local printer" },
+      { type: "p", text: "A local printer makes sense for flyers and short runs of flat print. Custom boxes are a different purchase: structure, board, print, and finishing all have to work together, and the minimums at traditional factories often start in the thousands. Our minimum is 300 units per design, which is the quantity most small brands actually need for a first launch or a seasonal run. If you are weighing a first order, our guide to [custom packaging for small businesses starting at 300 units](/blog/custom-packaging-small-business-300-units) walks through how to size that run without overordering." },
+      { type: "p", text: "The trade-off is real, so here it is plainly: you cannot inspect a factory floor or collect boxes the same day. What you get instead is a sample-first process, design help included, and a minimum that does not force you to warehouse thousands of boxes. For brands shipping products to customers — [custom mailer boxes](/products/mailer-boxes) for e-commerce, [rigid boxes](/products/rigid) for premium and gift products — that usually matters more than a local counter." },
+      {
+        type: "figure",
+        src: "/images/blog/diagrams/which-box-decision.png",
+        alt: "Decision diagram for choosing between corrugated, folding carton and rigid packaging",
+        width: 1600,
+        height: 820,
+        caption: "Start with what happens to the box after opening — that answer picks your format, wherever you order from.",
+      },
+      { type: "h2", text: "How an order works, step by step" },
+      { type: "list", ordered: true, items: [
+        "Quote. Send your product dimensions and weight, quantity (300, 500, and 1,000 are the usual comparison points), the format you have in mind, and your delivery country. [Request a quote](/get-a-quote) with those details.",
+        "Design. We build the dieline around your product and lay out your artwork for approval. See [our process](/our-process) for what happens at each stage.",
+        "Sample. Approve a physical sample — printed if you want to check colour and finish, unprinted if structure is the only question. Samples are from $150 depending on product size.",
+        "Production and delivery. Once artwork is approved, your run is produced and delivered door-to-door in 12–15 days.",
+      ] },
+      { type: "h2", text: "For Colorado brands specifically" },
+      { type: "p", text: "If you are a Colorado food, beauty, apparel, or coffee brand, nothing about ordering changes — and that is the point. You get the same 300-unit minimum, the same sample process, and the same 12–15 day delivery as a brand in any other state. What we will not do is pretend to be a Denver storefront we are not. If a supplier's address matters to you, check whether you can actually visit it; ours is a published business address for an online-only operation, and we state that on the site, in our listings, and here." },
+      { type: "h2", text: "Frequently asked questions" },
+      { type: "faq", items: [
+        { q: "Can I visit your Denver address?", a: "No. We are online-only and customers cannot visit 1500 N Grant St Ste C, Denver, CO 80203. Samples and orders are shipped to you." },
+        { q: "Do you only serve Denver or Colorado?", a: "No. We ship custom packaging across the USA, UK, and Canada. Denver is our published business address, not a service boundary." },
+        { q: "What is the minimum order?", a: "300 units per design, across mailer boxes, folding cartons, rigid boxes, and most other formats." },
+        { q: "How much is a sample?", a: "Samples start from $150 depending on product size, printed or unprinted." },
+        { q: "How long does delivery take?", a: "Typically 12–15 days door-to-door after artwork approval." },
+        { q: "Do I need finished artwork?", a: "No. Design support is included — a logo, brand colours, and reference examples are enough to start." },
+      ] },
+      { type: "p", text: "Ready to start without a warehouse commitment? [Order a sample from $150](/samples) or [request a 300-unit quote](/get-a-quote)." },
+    ],
+  },
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
@@ -3941,5 +4002,10 @@ export const blogInternalLinks: Record<string, { href: string; label: string }[]
     { href: "/products/rigid", label: "order custom rigid boxes (300-unit minimums)" },
     { href: "/blog/custom-box-pricing-guide", label: "our custom box pricing guide" },
     { href: "/get-a-quote", label: "get a rigid box quote at 300, 500 and 1,000 units" },
+  ],
+  "online-custom-packaging-denver-shipping": [
+    { href: "/our-process", label: "see how our online packaging process works" },
+    { href: "/samples", label: "order a packaging sample from $150" },
+    { href: "/products/mailer-boxes", label: "custom mailer boxes for e-commerce brands" },
   ],
 };
