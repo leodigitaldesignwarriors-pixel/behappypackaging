@@ -94,6 +94,43 @@ export default function ProductsPage() {
         </div>
       </section>
 
+      {/* Industry entry points. Each card carries the #industry-<slug> id the
+          header/footer links target, so those links land on real content
+          (and the explorer below applies the matching filter) instead of
+          stranding visitors on the hero. Cosmetic and food have dedicated
+          landing pages; the rest filter the grid below. */}
+      <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
+        <Reveal>
+          <h2 className="font-heading text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+            Shop by industry
+          </h2>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone sm:text-base">
+            Start from your industry and we will show the formats that fit it — every category
+            starts at a {siteConfig.moq}-unit minimum with samples from $150.
+          </p>
+        </Reveal>
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {siteConfig.industries.map((industry) => (
+            <div
+              key={industry.slug}
+              id={`industry-${industry.slug}`}
+              className="scroll-mt-28 rounded-2xl border border-black/5 bg-white p-6 shadow-sm"
+            >
+              <h3 className="font-heading text-lg font-bold text-ink">{industry.name}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-stone">{industry.blurb}</p>
+              <Link
+                href={industry.href}
+                className="mt-4 inline-block text-sm font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim"
+              >
+                {industry.href.startsWith("/industries/")
+                  ? `Explore ${industry.name.toLowerCase()} packaging`
+                  : `See ${industry.name.toLowerCase()} packaging below`}
+              </Link>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <ProductsExplorer />
     </>
   );
