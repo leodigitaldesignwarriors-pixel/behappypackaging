@@ -131,6 +131,7 @@ export default function Header() {
                           <li key={product.slug}>
                             <Link
                               href={`/products/${product.slug}`}
+                              onClick={() => setProductsOpen(false)}
                               data-cursor="View"
                               className="block text-sm text-ink transition-colors hover:text-yellow-dim"
                             >
@@ -149,7 +150,8 @@ export default function Header() {
                     {siteConfig.industries.map((industry) => (
                       <li key={industry.slug}>
                         <Link
-                          href={`/products#industry-${industry.slug}`}
+                          href={industry.href}
+                          onClick={() => setProductsOpen(false)}
                           data-cursor="View"
                           className="block text-sm text-ink transition-colors hover:text-yellow-dim"
                         >
@@ -163,6 +165,7 @@ export default function Header() {
 
               <Link
                 href="/products"
+                onClick={() => setProductsOpen(false)}
                 data-cursor="Explore"
                 className="mt-6 inline-block text-sm font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4"
               >

@@ -22,11 +22,21 @@ function ProductsExplorerContent() {
   // instead of query parameters, so they don't create crawlable duplicate
   // URLs. Legacy ?industry=/?category= links still work via searchParams.
   useEffect(() => {
+    const scrollToExplorer = () => {
+      // Wait a frame so the filtered grid has rendered, then bring it into
+      // view — otherwise hash links land on the hero/footer and look dead.
+      requestAnimationFrame(() => {
+        document
+          .getElementById("products-explorer")
+          ?.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    };
     const applyHash = () => {
       const hash = window.location.hash.replace(/^#/, "");
       if (hash.startsWith("industry-")) {
         setTab("industry");
         setActiveIndustry(hash.slice("industry-".length));
+        scrollToExplorer();
       } else if (hash.startsWith("category-")) {
         const slug = hash.slice("category-".length);
         const group = categoryGroups.find(
@@ -35,6 +45,7 @@ function ProductsExplorerContent() {
         if (group) {
           setTab("type");
           setActiveCategory(group.group);
+          scrollToExplorer();
         }
       }
     };
@@ -55,7 +66,10 @@ function ProductsExplorerContent() {
 
   return (
     <>
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <section
+        id="products-explorer"
+        className="mx-auto max-w-7xl scroll-mt-24 px-4 py-16 sm:px-6 lg:px-8"
+      >
         <div className="mb-10 flex gap-2">
           <button
             type="button"

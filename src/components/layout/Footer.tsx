@@ -38,7 +38,7 @@ export default function Footer() {
               {siteConfig.industries.map((industry) => (
                 <li key={industry.slug}>
                   <Link
-                    href={`/products#industry-${industry.slug}`}
+                    href={industry.href}
                     className="transition-colors hover:text-yellow"
                   >
                     {industry.name}

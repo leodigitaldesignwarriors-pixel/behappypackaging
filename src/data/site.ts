@@ -48,12 +48,42 @@ export const siteConfig = {
     pinterest: "",
   },
   industries: [
-    { slug: "cosmetic-beauty", name: "Cosmetic & Beauty" },
-    { slug: "food-beverage", name: "Food & Beverage" },
-    { slug: "retail-ecommerce", name: "Retail & E-commerce" },
-    { slug: "gift", name: "Gift" },
-    { slug: "cbd-cannabis", name: "CBD & Cannabis" },
-    { slug: "eco-sustainable", name: "Eco/Sustainable Brands" },
+    {
+      slug: "cosmetic-beauty",
+      name: "Cosmetic & Beauty",
+      href: "/industries/cosmetic-beauty-packaging",
+      blurb: "Folding cartons, rigid sets, labels and inserts for skincare and beauty lines.",
+    },
+    {
+      slug: "food-beverage",
+      name: "Food & Beverage",
+      href: "/industries/food-beverage-packaging",
+      blurb: "Bakery boxes, pouches and shelf-ready cartons for food and drink brands.",
+    },
+    {
+      slug: "retail-ecommerce",
+      name: "Retail & E-commerce",
+      href: "/products#industry-retail-ecommerce",
+      blurb: "Mailer boxes, displays and retail-ready packaging that ships and sells.",
+    },
+    {
+      slug: "gift",
+      name: "Gift",
+      href: "/products#industry-gift",
+      blurb: "Rigid gift boxes and sets built for occasions, seasons and PR kits.",
+    },
+    {
+      slug: "cbd-cannabis",
+      name: "CBD & Cannabis",
+      href: "/products#industry-cbd-cannabis",
+      blurb: "Cartons and labels sized for jars, droppers and small-format products.",
+    },
+    {
+      slug: "eco-sustainable",
+      name: "Eco/Sustainable Brands",
+      href: "/products#industry-eco-sustainable",
+      blurb: "Right-sized, recyclable packaging options for sustainability-led brands.",
+    },
   ],
   announcements: [
     "Free shipping on orders within the USA, UK & Canada",

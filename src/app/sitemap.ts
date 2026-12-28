@@ -41,5 +41,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  return [...staticRoutes, ...productRoutes, ...blogRoutes];
+  const industryRoutes = [
+    "/industries/cosmetic-beauty-packaging",
+    "/industries/food-beverage-packaging",
+  ].map((path) => ({
+    url: `${baseUrl}${path}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
+  return [...staticRoutes, ...industryRoutes, ...productRoutes, ...blogRoutes];
 }
