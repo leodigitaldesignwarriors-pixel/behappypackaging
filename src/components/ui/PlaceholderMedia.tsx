@@ -13,6 +13,8 @@ interface PlaceholderMediaProps {
   src?: string;
   /** Set true for above-the-fold images (hero banners) to skip lazy-loading. */
   priority?: boolean;
+  loading?: "eager" | "lazy";
+  fetchPriority?: "high" | "low" | "auto";
   sizes?: string;
   /**
    * Background use, e.g. a full-bleed hero behind headline text. Keeps the
@@ -33,6 +35,8 @@ export default function PlaceholderMedia({
   rounded = "rounded-2xl",
   src,
   priority = false,
+  loading,
+  fetchPriority,
   sizes = "(max-width: 768px) 100vw, 50vw",
   decorative = false,
 }: PlaceholderMediaProps) {
@@ -50,6 +54,8 @@ export default function PlaceholderMedia({
           alt={label || ""}
           fill
           priority={priority}
+          loading={loading}
+          fetchPriority={fetchPriority}
           sizes={sizes}
           className="object-cover"
         />

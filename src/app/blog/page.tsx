@@ -35,15 +35,19 @@ export default function BlogIndexPage() {
         heroImage={heroImageSrc("/images/hero/blog-hero.jpg")}
       />
 
-      <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {blogPosts.map((post) => (
+          {blogPosts.map((post, index) => (
             <Link key={post.slug} href={`/blog/${post.slug}`} data-cursor="Read" className="group block">
               <PlaceholderMedia
                 label={post.title}
                 aspect="aspect-[4/3]"
                 rounded="rounded-2xl"
                 src={cacheBustedSrc(post.cover ?? `/images/blog/${post.slug}.jpg`)}
+                priority={index < 3}
+                loading={index < 3 ? "eager" : "lazy"}
+                fetchPriority={index < 3 ? "high" : "auto"}
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               />
               <div className="pt-4">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-yellow-dim">
