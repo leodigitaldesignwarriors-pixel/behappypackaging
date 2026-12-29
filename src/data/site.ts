@@ -61,6 +61,18 @@ export const siteConfig = {
       blurb: "Bakery boxes, pouches and shelf-ready cartons for food and drink brands.",
     },
     {
+      slug: "candle",
+      name: "Candle",
+      href: "/industries/candle-packaging",
+      blurb: "Cartons, rigid gift sets and inserts sized to jars, tins and vessels.",
+    },
+    {
+      slug: "jewelry",
+      name: "Jewelry",
+      href: "/industries/jewelry-packaging",
+      blurb: "Rigid gift boxes and fitted inserts for rings, necklaces and sets.",
+    },
+    {
       slug: "retail-ecommerce",
       name: "Retail & E-commerce",
       href: "/products#industry-retail-ecommerce",
