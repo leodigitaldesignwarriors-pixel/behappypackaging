@@ -125,7 +125,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               {Array.from({ length: product.galleryCount }).map((_, i) => (
                 <PlaceholderMedia
                   key={i}
-                  label={`${product.heading} — ${product.tagline.toLowerCase()} (photo ${i + 1} of ${product.galleryCount})`}
+                  label={`${product.galleryAlt ?? `${product.heading} — ${product.tagline.toLowerCase()}`} (photo ${i + 1} of ${product.galleryCount})`}
                   aspect="aspect-[4/3]"
                   rounded="rounded-2xl"
                   src={cacheBustedSrc(`/images/products/${product.imageSlug ?? product.slug}/gallery-${i + 1}.png`)}
@@ -251,7 +251,9 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 <Link href="/products/box-inserts" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom box inserts</Link>
                 , or step up to{" "}
                 <Link href="/products/corrugated" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom corrugated shipping boxes</Link>{" "}
-                for bulk and warehouse orders. Selling in Dallas? See our guide to{" "}
+                for bulk and warehouse orders, or pair your mailer with{" "}
+                <Link href="/products/folding-carton" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">sustainable folding cartons</Link>{" "}
+                for the retail shelf. Selling in Dallas? See our guide to{" "}
                 <Link href="/blog/custom-mailer-boxes-dallas" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom mailer boxes in Dallas</Link>
                 .
               </>
@@ -264,6 +266,21 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 suit soft goods like apparel.
               </>
             )}
+          </p>
+        </section>
+      )}
+
+      {product.slug === "folding-carton" && (
+        <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+          <h2 className="font-heading text-xl font-bold text-ink">Related packaging</h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-stone sm:text-base">
+            Shipping direct to customers? Protect cartons in transit with{" "}
+            <Link href="/products/mailer-boxes" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom printed mailer boxes</Link>
+            , explore more{" "}
+            <Link href="/products/eco-friendly-packaging" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">eco-friendly packaging options</Link>
+            , or see how cartons fit into{" "}
+            <Link href="/industries/cosmetic-beauty-packaging" className="font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4 transition-colors hover:text-yellow-dim">custom cosmetic and beauty packaging</Link>
+            .
           </p>
         </section>
       )}
