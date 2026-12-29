@@ -42,6 +42,7 @@ export const metadata: Metadata = {
   verification: {
     other: {
       "p:domain_verify": "aebfd2478504b00e880dd873b728c258",
+      "msvalidate.01": "3D3E54A6BCFEE862D68BA8EC8E58BC41",
     },
   },
   openGraph: {
