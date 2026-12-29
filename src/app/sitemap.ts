@@ -44,6 +44,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const industryRoutes = [
     "/industries/cosmetic-beauty-packaging",
     "/industries/food-beverage-packaging",
+    "/industries/candle-packaging",
+    "/industries/jewelry-packaging",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
     changeFrequency: "monthly" as const,

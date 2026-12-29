@@ -184,3 +184,165 @@ export const foodBeverage: IndustryLanding = {
     { label: "Coffee, Tea & Chocolate Packaging", href: "/blog/coffee-tea-chocolate-packaging-dallas" },
   ],
 };
+
+export const candle: IndustryLanding = {
+  slug: "candle",
+  path: "/industries/candle-packaging",
+  name: "Candle",
+  h1: "Custom Candle Packaging Boxes",
+  title: "Custom Candle Boxes Wholesale | 300-Unit Minimums",
+  description:
+    "Custom candle packaging boxes wholesale: folding cartons and rigid gift boxes sized to your jars, with inserts that keep candles protected. 300-unit minimums, samples from $150, 12–15 day delivery.",
+  eyebrow: "Candle",
+  intro:
+    "A candle is bought with the eyes before it is ever lit. We design and manufacture custom candle packaging boxes — folding cartons sized to your jar or tin, rigid boxes for gift sets, and inserts that keep glass protected in transit — from a 300-unit minimum, with design support included.",
+  heroImage: "/images/products/folding-carton/thumbnail.png",
+  heroAlt: "Custom candle packaging boxes",
+  sections: [
+    {
+      heading: "Cartons sized to your jar, tin or vessel",
+      body: "Candle vessels vary widely, so a stock box rarely fits well. A custom folding carton is built around your exact jar diameter and height, with room planned for the lid and label, so the candle sits snug instead of rattling. Your branding, scent name and care information print on the panels customers read at the shelf and in photos.",
+      links: [
+        { label: "Custom folding cartons", href: "/products/folding-carton" },
+        { label: "Candle box packaging guide", href: "/blog/candle-box-packaging-guide" },
+      ],
+    },
+    {
+      heading: "Rigid gift sets for seasons and occasions",
+      body: "Candle gift sets, seasonal collections and Valentine's editions suit a rigid box: it holds its shape, presents like a gift before it is opened, and with a fitted insert each candle stays in its own place. At a 300-unit minimum, a limited seasonal scent can have its own box without a warehouse-sized commitment.",
+      links: [
+        { label: "Custom rigid boxes", href: "/products/rigid" },
+        { label: "Valentine's gift box packaging", href: "/blog/valentines-gift-box-packaging" },
+      ],
+    },
+    {
+      heading: "Inserts that protect glass in transit",
+      body: "Glass jars and heavy wax need protection between your studio and the customer. Custom box inserts hold the vessel centred and separated from the box walls, reducing movement and knocks in shipping. Tell us how your candles are packed and sold, and we will recommend the right structure for the weight and fragility involved.",
+      links: [
+        { label: "Custom box inserts", href: "/products/box-inserts" },
+        { label: "Custom labels & stickers", href: "/products/labels-stickers" },
+      ],
+    },
+    {
+      heading: "Low minimums, samples first, fast delivery",
+      body: "Every design starts at a 300-unit minimum, so a new scent or seasonal run stays affordable. Samples are available from $150 depending on product size, printed or unprinted, so you can check fit and print before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK and Canada. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
+      links: [
+        { label: "Request samples", href: "/samples" },
+        { label: "Get a free quote", href: "/get-a-quote" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "What is the minimum order for custom candle boxes?",
+      answer:
+        "Our minimum is 300 units per design, across folding cartons, rigid gift boxes and inserts — low enough for seasonal scents and limited runs.",
+    },
+    {
+      question: "Can I get a sample of my candle packaging before ordering?",
+      answer:
+        "Yes. Samples start from $150 depending on product size, printed or unprinted, so you can check the fit around your jar and the print quality before production.",
+    },
+    {
+      question: "Do you help with the design and dieline?",
+      answer:
+        "Yes, design support is available — structural and dieline design, brand application and print-ready artwork — whether you arrive with finished files or just a logo and an idea.",
+    },
+    {
+      question: "How long does production and delivery take?",
+      answer:
+        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK and Canada with tracking on every order.",
+    },
+    {
+      question: "Which box style suits a candle gift set?",
+      answer:
+        "Single candles usually suit a folding carton sized to the vessel. Multi-candle sets and seasonal gift editions usually suit a rigid box with a fitted insert so each candle stays in place. Our candle box packaging guide walks through the options.",
+    },
+  ],
+  guides: [
+    { label: "Candle Box Packaging Guide", href: "/blog/candle-box-packaging-guide" },
+    { label: "Valentine's Gift Box Packaging", href: "/blog/valentines-gift-box-packaging" },
+    { label: "Custom Candle Boxes Dallas", href: "/blog/custom-candle-boxes-dallas" },
+  ],
+};
+
+export const jewelry: IndustryLanding = {
+  slug: "jewelry",
+  path: "/industries/jewelry-packaging",
+  name: "Jewelry",
+  h1: "Custom Jewelry Packaging Boxes",
+  title: "Custom Jewelry Boxes Wholesale | 300-Unit Minimums",
+  description:
+    "Custom jewelry packaging boxes wholesale: rigid gift boxes and inserts sized to rings, necklaces and sets, printed with your branding. 300-unit minimums, samples from $150, 12–15 day delivery.",
+  eyebrow: "Jewelry",
+  intro:
+    "Jewelry packaging is part of the gift — it is the first thing opened and often the thing kept. We design and manufacture custom jewelry packaging boxes — rigid boxes sized to the piece, inserts that hold it in place, and outer cartons for shipping — from a 300-unit minimum, with design support included.",
+  heroImage: "/images/products/rigid/thumbnail.png",
+  heroAlt: "Custom rigid jewelry packaging boxes",
+  sections: [
+    {
+      heading: "Rigid boxes sized to the piece",
+      body: "A ring, a pendant and a bracelet set each need a different footprint. Custom rigid jewelry boxes are built to the exact dimensions of the piece and its insert, so the presentation feels deliberate rather than padded out. Your branding prints on the lid and panels customers see when the box is opened and photographed.",
+      links: [
+        { label: "Custom rigid boxes", href: "/products/rigid" },
+        { label: "Custom rigid box cost per unit", href: "/blog/custom-rigid-box-cost-per-unit" },
+      ],
+    },
+    {
+      heading: "Inserts that hold jewelry in place",
+      body: "An insert keeps a necklace laid out, a ring upright and earrings paired, instead of tangled at the bottom of the box. Custom box inserts are cut to your piece and your box, so the presentation survives shipping and still looks arranged when the lid comes off.",
+      links: [
+        { label: "Custom box inserts", href: "/products/box-inserts" },
+        { label: "Custom labels & stickers", href: "/products/labels-stickers" },
+      ],
+    },
+    {
+      heading: "Gift-ready for Valentine's and occasions",
+      body: "Jewelry is bought for occasions, and the box carries that moment. Seasonal editions and Valentine's collections suit a dedicated rigid design, and at a 300-unit minimum a limited run does not need a huge commitment. Plan ahead: with 12–15 day delivery after artwork approval, seasonal packaging should be decided well before the occasion.",
+      links: [
+        { label: "Valentine's gift box packaging", href: "/blog/valentines-gift-box-packaging" },
+        { label: "Rigid boxes guide", href: "/blog/rigid-boxes-dallas" },
+      ],
+    },
+    {
+      heading: "Low minimums, samples first, fast delivery",
+      body: "Every design starts at a 300-unit minimum, so a new collection can launch with its own box. Samples are available from $150 depending on product size, printed or unprinted, so you can check structure and presentation before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK and Canada. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
+      links: [
+        { label: "Request samples", href: "/samples" },
+        { label: "Get a free quote", href: "/get-a-quote" },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "What is the minimum order for custom jewelry boxes?",
+      answer:
+        "Our minimum is 300 units per design, across rigid boxes and inserts — low enough for a new collection or a seasonal edition.",
+    },
+    {
+      question: "Can I get a sample before ordering?",
+      answer:
+        "Yes. Samples start from $150 depending on product size, printed or unprinted, so you can check the structure, insert fit and presentation before production.",
+    },
+    {
+      question: "Do you help with design and dielines?",
+      answer:
+        "Yes, design support is available — structural and dieline design, brand application and print-ready artwork — whether you arrive with finished files or just a logo and an idea.",
+    },
+    {
+      question: "How long does production and delivery take?",
+      answer:
+        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK and Canada with tracking on every order.",
+    },
+    {
+      question: "Which format suits a jewelry set?",
+      answer:
+        "Single pieces and sets usually suit a rigid box with a fitted insert cut to the piece, so everything stays arranged in transit. Our rigid box cost guide explains what drives the per-unit price.",
+    },
+  ],
+  guides: [
+    { label: "Valentine's Gift Box Packaging", href: "/blog/valentines-gift-box-packaging" },
+    { label: "Custom Rigid Box Cost Per Unit", href: "/blog/custom-rigid-box-cost-per-unit" },
+    { label: "Custom Jewelry Boxes Dallas", href: "/blog/custom-jewelry-boxes-dallas" },
+  ],
+};
