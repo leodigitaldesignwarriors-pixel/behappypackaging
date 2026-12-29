@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { pageMetadata, breadcrumbSchema } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 import Link from "next/link";
-import Reveal from "@/components/animation/Reveal";
 import PageHero from "@/components/ui/PageHero";
 import PlaceholderMedia from "@/components/ui/PlaceholderMedia";
 import { blogPosts } from "@/data/blog";
@@ -37,7 +36,7 @@ export default function BlogIndexPage() {
       />
 
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <Reveal stagger={0.08} className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {blogPosts.map((post) => (
             <Link key={post.slug} href={`/blog/${post.slug}`} data-cursor="Read" className="group block">
               <PlaceholderMedia
@@ -59,7 +58,7 @@ export default function BlogIndexPage() {
               </div>
             </Link>
           ))}
-        </Reveal>
+        </div>
       </section>
     </>
   );
