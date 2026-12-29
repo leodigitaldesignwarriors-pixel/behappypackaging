@@ -4154,6 +4154,658 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Ready to size a box around your vessel? [Order a sample from $150](/samples) or [request a quote at 300, 500 and 1,000 units](/get-a-quote) with your jar diameter, lidded height and filled weight." },
     ],
   },
+  {
+    "author": "Be Happy Packaging Team",
+    "body": [
+      {
+        "text": "Custom jewelry boxes do two jobs at once: they hold a small, valuable object perfectly still, and they carry the brand moment when the lid opens. A ring that slides around inside an oversized box, a necklace chain that arrives tangled, or a logo printed slightly off-centre on the lid all read as carelessness — and jewelry is the category where customers notice care most. This guide covers how custom jewelry packaging is sized, which inserts suit rings, earrings, necklaces and sets, and how logo printing choices change the finished box.",
+        "type": "p"
+      },
+      {
+        "text": "Our terms, stated up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address. For the product overview, start with our [jewelry packaging page](/industries/jewelry-packaging); this guide goes deeper on sizing and construction so you can brief a quote accurately.",
+        "type": "p"
+      },
+      {
+        "text": "Start with the piece, not the box catalogue",
+        "type": "h2"
+      },
+      {
+        "text": "Jewelry box sizes are usually described by the piece they hold rather than by outer dimensions, but the insert is what actually decides fit. A standard ring box insert has a slit or slot that grips the band so the stone sits upright; the same outer box with a flat pad suits studs or a pendant instead. Measure your largest piece in each category — ring band width and stone height, pendant drop, chain length, bangle diameter — then choose the smallest box whose insert presents it without forcing the lid.",
+        "type": "p"
+      },
+      {
+        "caption": "Typical custom jewelry box sizes by piece. Always confirm against your actual pieces and insert.",
+        "head": [
+          "Piece",
+          "Typical box footprint",
+          "Insert that works",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Ring",
+            "About 2 x 2 in, taller for large stones",
+            "Slotted pad that grips the band",
+            "Stone height vs lid depth; band thickness"
+          ],
+          [
+            "Stud earrings",
+            "About 2 x 2 to 2.5 x 2.5 in",
+            "Pad with two holes or a card",
+            "Posts bending if the pad is too soft"
+          ],
+          [
+            "Pendant / necklace",
+            "About 3 x 3 to 3.5 x 3.5 in",
+            "Pad with chain slots or hooks",
+            "Chain tangling in transit; clasp position"
+          ],
+          [
+            "Bracelet / bangle",
+            "About 3.5 x 3.5 in or long slim box",
+            "Cushion roll or flat pad with tabs",
+            "Bangle rolling; diameter vs box width"
+          ],
+          [
+            "Set (necklace + earrings)",
+            "About 4 x 4 in and up",
+            "Divided tray with separate zones",
+            "Pieces touching and scratching each other"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "text": "These footprints are starting points used across the industry, not fixed rules. A chunky signet ring needs more lid clearance than a slim band; a long pendant chain may need a taller box or a chain pouch inside. When you request a quote, send the piece dimensions and a photo of the piece on a ruler — that prevents the most common jewelry packaging mistake, which is ordering a beautiful box the piece does not sit in properly.",
+        "type": "p"
+      },
+      {
+        "text": "Insert options: pad, card, tray or cushion",
+        "type": "h2"
+      },
+      {
+        "text": "The insert is the working part of custom jewelry packaging boxes. Slotted pads hold rings upright for photography and the opening moment. Earring cards keep pairs aligned and give you a printed surface for care instructions. Necklace pads use small slits or hooks so the chain lies in a controlled curve instead of pooling. For sets, a divided tray keeps each piece in its own zone so metal and stones never rub in transit.",
+        "type": "p"
+      },
+      {
+        "text": "Insert materials range from paperboard platforms and foam pads to velvet-look covered pads and moulded trays, in general industry terms. Softer pads photograph warmly and grip delicate pieces; firmer platforms give a cleaner, more architectural look and suit minimalist brands. Colour matters too: a dark insert makes pale metals and diamonds read brighter in photos, while an off-white insert suits gold and coloured stones. Whatever you choose, test it with the real piece — an insert that looks perfect empty can push a ring too high for the lid to close.",
+        "type": "p"
+      },
+      {
+        "alt": "Open custom jewelry boxes with fitted inserts holding a ring, necklace and earrings beside a yellow branded box",
+        "caption": "The insert decides fit: slotted pads for rings, chain slots for necklaces, divided trays for sets.",
+        "height": 900,
+        "src": "/images/blog/custom-jewelry-boxes-guide-inserts.svg",
+        "type": "figure",
+        "width": 1600
+      },
+      {
+        "text": "Box structures: rigid, folding carton or drawer",
+        "type": "h2"
+      },
+      {
+        "text": "Most premium custom jewelry boxes are rigid boxes: thick board wrapped in printed paper, built as a base with a lift-off or hinged lid. Rigid construction keeps sharp corners, feels substantial in the hand, and protects the insert. Our [custom rigid boxes](/products/rigid) are the usual starting point for fine and demi-fine jewelry. Folding cartons — printed paperboard that ships flat and folds into shape — suit fashion jewelry, larger earring cards, and ranges where storage space and unit cost matter more than weight in the hand.",
+        "type": "p"
+      },
+      {
+        "text": "Drawer-style boxes, where an inner tray slides out of a sleeve, create a slow reveal and photograph well for social content, but the sliding fit must be precise: too tight and customers tug, too loose and the tray spills in a parcel. Two-piece lift-off lids are the most forgiving structure for shipping because the insert can be packed separately and the lid depth can absorb pad height. Whichever structure you choose, plan the shipping layer as well — a presentation box travelling direct to a customer needs an outer mailer or protective packaging around it.",
+        "type": "p"
+      },
+      {
+        "text": "Logo printing that survives small lids",
+        "type": "h2"
+      },
+      {
+        "text": "A jewelry box lid may be only two inches across, so logo artwork needs to be simplified for small sizes: a wordmark or monogram with generous spacing reads better than fine lines and small taglines. In general printing terms, brands choose between flat printed logos, metallic foil accents, and blind embossed or debossed marks for a tonal effect; the right choice depends on your artwork, box colour and budget, and should be confirmed at quote stage rather than assumed. Keep the logo centred with clear space around it, and proof it at actual size — a design that looks balanced on screen can crowd a real lid.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Supply vector artwork (AI, EPS or PDF) so the logo stays sharp at small sizes.",
+          "Check contrast: pale logos on pale boxes disappear in customer photos.",
+          "Decide lid-only branding vs lid plus insert card printing for care and story copy.",
+          "Keep any tagline large enough to read at arm's length, or move it to the insert card.",
+          "Proof colour on the actual box material, because coated and uncoated papers shift colour."
+        ],
+        "type": "list"
+      },
+      {
+        "text": "What drives cost, and common mistakes",
+        "type": "h2"
+      },
+      {
+        "text": "Unit cost follows structure first, then box size, insert type, print coverage, colours and quantity. A rigid ring box with a covered pad and a folding earring carton are different cost classes, and standardising one or two footprints across a range usually costs less than a unique box for every piece. Because those variables interact, we quote against your exact piece, structure and quantity — [request a quote](/get-a-quote) at 300, 500 and 1,000 units to see how quantity changes the price. Common mistakes to avoid: sizing from a competitor's box instead of your piece, forgetting lid clearance for tall stones, choosing an insert colour that fights your metal tones in photos, and approving artwork without a physical sample.",
+        "type": "p"
+      },
+      {
+        "text": "That is why we recommend sampling before a full run. [Order a sample from $150](/samples), printed to judge logo and colour or unprinted to test fit, then place the real piece inside, close the lid, shake the packed parcel, and photograph the opening as a customer would. Design support is included, so your logo, brand colours and piece dimensions are enough to start. Questions about sizing a specific piece? Call us on +1 (672) 273-0521 or see the [jewelry packaging overview](/industries/jewelry-packaging).",
+        "type": "p"
+      },
+      {
+        "text": "Frequently asked questions",
+        "type": "h2"
+      },
+      {
+        "items": [
+          {
+            "a": "Most ring boxes are around 2 x 2 inches with a slotted pad, but stone height decides lid depth. Measure the ring's widest point and tallest stone setting, then confirm the insert and lid clearance with a sample.",
+            "q": "What size custom jewelry box do I need for a ring?"
+          },
+          {
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test fit and logo printing before a full run.",
+            "q": "What is the minimum order for custom jewelry boxes?"
+          },
+          {
+            "a": "Rigid boxes suit fine and demi-fine jewelry where weight, sharp corners and presentation matter. Folding cartons suit fashion jewelry and earring cards where flat storage and lower unit cost matter more.",
+            "q": "Rigid box or folding carton for jewelry?"
+          },
+          {
+            "a": "Often yes, if inserts change by piece: the same outer box can take a ring pad, earring card or necklace pad. Standardising footprints simplifies storage and usually improves pricing.",
+            "q": "Can one box size work for a whole jewelry range?"
+          },
+          {
+            "a": "Use simplified vector artwork with strong contrast and clear space around the mark, and proof it at actual lid size. Fine lines and small taglines rarely survive at two inches wide.",
+            "q": "How should a logo be prepared for a small jewelry box lid?"
+          },
+          {
+            "a": "Yes for direct-to-customer orders. The presentation box protects the piece and carries the brand moment; an outer mailer or protective layer protects the presentation box itself in transit.",
+            "q": "Do jewelry presentation boxes need outer shipping packaging?"
+          }
+        ],
+        "type": "faq"
+      },
+      {
+        "text": "Ready to size boxes around your pieces? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your piece dimensions, preferred structure and logo artwork.",
+        "type": "p"
+      }
+    ],
+    "category": "Guides",
+    "cover": "/images/blog/custom-jewelry-boxes-guide.svg",
+    "date": "2026-12-30",
+    "excerpt": "Custom jewelry boxes from 300 units: ring, earring, necklace and set sizes, insert options, materials and logo printing, with samples from $150.",
+    "seoTitle": "Custom Jewelry Boxes with Logo: Sizes, Inserts & Printing",
+    "slug": "custom-jewelry-boxes-guide",
+    "title": "Custom Jewelry Boxes: Sizes, Inserts and Logo Printing Guide for Jewelry Brands"
+  },
+  {
+    "author": "Be Happy Packaging Team",
+    "body": [
+      {
+        "text": "Magnetic gift boxes are the presentation format brands reach for when the opening moment matters: a rigid box whose lid or flap closes with a soft, satisfying snap from magnets concealed inside the board. Magnetic closure gift boxes suit premium retail, corporate gifting, PR kits and high-value e-commerce orders because they feel engineered rather than folded. This guide explains how the closure works, which sizes and inserts suit common products, and how to brief custom magnetic boxes with your logo.",
+        "type": "p"
+      },
+      {
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address. Magnetic gift boxes are a rigid-box construction, so start with our [custom rigid boxes](/products/rigid) overview, then use this guide to specify closure style, size and insert.",
+        "type": "p"
+      },
+      {
+        "text": "How magnetic closure gift boxes work",
+        "type": "h2"
+      },
+      {
+        "text": "In a magnetic closure box, small magnets are embedded in the lid flap or lid edge and matched with steel plates or opposing magnets in the box wall, all hidden under the wrapped paper. When the flap closes, the magnets pull it into alignment and hold it shut without a visible clasp, ribbon or tuck tab. The two common formats are the flap-front box, where a hinged lid folds over the front wall like a book cover, and the lift-off or hinged lid where magnets simply keep the lid seated.",
+        "type": "p"
+      },
+      {
+        "text": "Magnet strength should match box size and contents. A small box for a candle or skincare set needs a gentle snap; a large box carrying bottles or a hamper needs stronger or more numerous magnets so the lid does not drift open in transit. Too strong is also a failure: customers should open the box with one hand without tearing tissue or tipping contents. That balance is exactly what a physical sample is for — magnet feel cannot be judged from a rendering.",
+        "type": "p"
+      },
+      {
+        "caption": "Magnetic gift box formats compared. The right format depends on contents, storage and the opening moment you want.",
+        "head": [
+          "Format",
+          "Best for",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Flap-front magnetic box",
+            "Gift sets, PR kits, corporate gifts, unboxing content",
+            "Flap alignment; artwork wrapping over the hinge"
+          ],
+          [
+            "Hinged lid with magnetic catch",
+            "Jewelry, watches, premium single products",
+            "Hinge wear; lid staying open for display"
+          ],
+          [
+            "Lift-off lid, magnetic seat",
+            "Candles, skincare sets, hampers",
+            "Lid depth vs contents height"
+          ],
+          [
+            "Collapsible magnetic box",
+            "Large gifts where storage space is tight",
+            "Corner strength once assembled; assembly time"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "text": "Sizing magnetic boxes around real contents",
+        "type": "h2"
+      },
+      {
+        "text": "Size from the contents as packed, not from the product alone. Lay out everything that goes in the box — product, insert or tissue, card, any accessories — and measure the footprint and stacked height. Add working clearance so items lift out without scraping the walls, then check lid or flap clearance over the tallest item. Common gift-box footprints run from roughly 6 x 6 inches for small sets to 12 x 9 inches and larger for hampers, but your contents decide: a box that is even half an inch too shallow will not close flat, and a magnetic flap that cannot sit flat cannot snap shut.",
+        "type": "p"
+      },
+      {
+        "text": "Inserts turn a magnetic box from a container into a presentation. A fitted platform or divided tray from our [box inserts](/products/box-inserts) range holds bottles, jars or products in fixed positions so the reveal looks composed and nothing shifts in transit. Tissue paper suits softer goods and apparel; a printed insert card carries the story, care notes or a gift message. Decide the insert before finalising box dimensions, because insert thickness adds to the height the lid must clear.",
+        "type": "p"
+      },
+      {
+        "alt": "Close-up of a matte black magnetic closure gift box lid opening to show the concealed magnetic flap edge and yellow interior",
+        "caption": "Concealed magnets pull the flap into alignment — strength should match box size and contents.",
+        "height": 900,
+        "src": "/images/blog/magnetic-gift-boxes-guide-detail.svg",
+        "type": "figure",
+        "width": 1600
+      },
+      {
+        "text": "Custom magnetic gift boxes with logo: design choices",
+        "type": "h2"
+      },
+      {
+        "text": "Branded gift boxes work hardest on the lid, because that is the surface photographed before opening. A centred logo with generous clear space reads premium; artwork that wraps continuously over the flap hinge needs careful file setup so patterns align when closed. In general printing terms, brands choose flat printed logos, metallic foil accents, or embossed and debossed marks; confirm the exact finish at quote stage rather than assuming any specific option. Interior printing or a contrasting interior colour is a popular reveal detail, but it adds cost and should be decided with the sample, not after.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Supply vector logo artwork and proof it at actual lid size.",
+          "Check flap artwork alignment across the hinge on a physical sample.",
+          "Choose interior colour or print deliberately — it is the first thing seen on opening.",
+          "Keep gift messages and care copy on an insert card so box artwork stays timeless.",
+          "Test magnet strength with the real contents packed, including tissue and card."
+        ],
+        "type": "list"
+      },
+      {
+        "text": "Magnetic boxes vs other rigid gift boxes",
+        "type": "h2"
+      },
+      {
+        "text": "Compared with a standard lift-off rigid box, a magnetic closure adds cost and a small amount of weight, and in return gives a cleaner silhouette, a lid that stays shut in a parcel, and an opening action customers film. Compared with drawer boxes, magnetic flaps are simpler to pack and less sensitive to sliding fit. Compared with folding cartons, magnetic rigid boxes cost more per unit and take more storage space because they do not ship flat in the same way, unless a collapsible construction is used. For custom gift boxes with logo at premium price points, that trade usually favours magnetic; for everyday retail cartons, it usually does not.",
+        "type": "p"
+      },
+      {
+        "text": "Cost factors and mistakes to avoid",
+        "type": "h2"
+      },
+      {
+        "text": "Unit cost follows box size, board thickness, magnet count and strength, print coverage, interior treatment, insert complexity and quantity. Large-format boxes also cost more to store and ship, so right-sizing is a genuine saving, not just an aesthetic choice. Because those variables interact, we quote against your exact contents and quantity — [request a quote](/get-a-quote) at 300, 500 and 1,000 units. Mistakes to avoid: sizing to the product without the insert, artwork that misaligns across the flap, magnets too weak for a heavy lid, and approving the design without opening and closing a real sample twenty times.",
+        "type": "p"
+      },
+      {
+        "text": "Before a full run, [order a sample from $150](/samples) — printed to judge logo, colour and flap alignment, or unprinted to test structure and magnet feel — then pack the real contents, close the flap, carry the box by its base, and ship it to yourself in its outer packaging. Design support is included, so your logo, brand colours and contents dimensions are enough to start. Questions? Call +1 (672) 273-0521 or browse [custom rigid boxes](/products/rigid).",
+        "type": "p"
+      },
+      {
+        "text": "Frequently asked questions",
+        "type": "h2"
+      },
+      {
+        "items": [
+          {
+            "a": "A rigid box with magnets concealed in the lid or flap and matching plates in the wall, so it closes with a soft snap and no visible clasp. Formats include flap-front, hinged lid and lift-off lid styles.",
+            "q": "What is a magnetic closure gift box?"
+          },
+          {
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test magnet strength and fit first.",
+            "q": "What is the minimum order for custom magnetic gift boxes?"
+          },
+          {
+            "a": "The box protects presentation, but direct-to-customer orders still need outer shipping packaging. The magnetic closure keeps the lid seated inside the parcel; it does not replace a mailer or shipper.",
+            "q": "Are magnetic gift boxes strong enough for shipping?"
+          },
+          {
+            "a": "Interior colour or printing is a common reveal detail in rigid gift packaging generally. Confirm the exact interior treatment and cost when you request a quote, and judge it on a printed sample.",
+            "q": "Can magnetic boxes be printed inside?"
+          },
+          {
+            "a": "Measure contents as packed, including insert, tissue and card, add working clearance, and check the flap or lid clears the tallest item so it can sit flat and snap shut.",
+            "q": "How do I size a magnetic gift box?"
+          },
+          {
+            "a": "Magnetic flaps are simpler to pack and give a clean snap-close reveal. Drawer boxes create a slow slide reveal but depend on precise sliding fit. Sample both if the opening moment is central to your brand.",
+            "q": "Magnetic box or drawer box for gifting?"
+          }
+        ],
+        "type": "faq"
+      },
+      {
+        "text": "Ready to brief a magnetic gift box? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your contents dimensions, preferred format and logo artwork.",
+        "type": "p"
+      }
+    ],
+    "category": "Guides",
+    "cover": "/images/blog/magnetic-gift-boxes-guide.svg",
+    "date": "2026-12-30",
+    "excerpt": "Magnetic gift boxes from 300 units: how magnetic closure rigid boxes work, sizes, inserts, logo printing and cost factors, with samples from $150.",
+    "seoTitle": "Magnetic Gift Boxes with Logo: Magnetic Closure Rigid Box Guide",
+    "slug": "magnetic-gift-boxes-guide",
+    "title": "Magnetic Gift Boxes: A Complete Guide to Magnetic Closure Rigid Boxes With Your Logo"
+  },
+  {
+    "author": "Be Happy Packaging Team",
+    "body": [
+      {
+        "text": "Custom soap boxes have to solve a specific problem: a handmade bar is fragrant, slightly soft, often uneven at the edges, and sold as much by scent and story as by function. The box must protect the bar, let the scent story be told on small panels, and survive both a retail shelf and a parcel. This guide covers how custom soap packaging is sized, when a full carton beats a sleeve or wrap, and how handmade soap packaging should be planned for retail and shipping together.",
+        "type": "p"
+      },
+      {
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address. Soap sits within our [cosmetic and beauty packaging](/industries/cosmetic-beauty-packaging) range, and most soap bars travel in a [custom folding carton](/products/folding-carton); this guide explains how to specify that carton well.",
+        "type": "p"
+      },
+      {
+        "text": "Measure the cured bar, not the mould",
+        "type": "h2"
+      },
+      {
+        "text": "Handmade bars change size as they cure and are cut, so measure finished, cured bars from a real batch — length, width and thickness at the widest points, including any textured top. A typical bath bar might be around 3.5 x 2.5 x 1 inches, but your cut decides the box. Add a small working clearance, roughly 1/16 to 1/8 inch per side, so the bar slides in without scraping its edges, but not so much that it rattles and chips its corners in transit. If you sell several bar shapes, standardising one carton footprint with different printed designs usually costs less than a unique box per scent.",
+        "type": "p"
+      },
+      {
+        "caption": "Soap packaging formats compared. Retail and shipping usually point to a full carton.",
+        "head": [
+          "Format",
+          "Best for",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Full folding carton",
+            "Retail shelves, shipping, full label panels",
+            "Bar must be fully cured and dry before packing"
+          ],
+          [
+            "Sleeve / belly band",
+            "Minimal brands, markets, scent-forward display",
+            "Ends exposed to scuffs; limited panel space"
+          ],
+          [
+            "Wrap + label",
+            "Rustic handmade positioning, low volumes",
+            "Less protection; inconsistent folds at scale"
+          ],
+          [
+            "Rigid gift box",
+            "Soap gift sets and collections",
+            "Higher unit cost; justify with set pricing"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "text": "Carton, sleeve or wrap: choosing the format",
+        "type": "h2"
+      },
+      {
+        "text": "A full folding carton is the retail default for soap packaging boxes: it protects every face, stacks neatly, carries complete ingredient and net-weight panels, and ships inside a mailer without the bar touching other products. A sleeve or belly band shows the bar itself, which suits market stalls and scent-led selling, but leaves edges exposed and gives you far less room for required information. Paper wraps look artisanal and work at small scale, yet folding consistency and protection drop as volume grows. Gift sets of three or four bars justify a rigid box with a divider, priced as a collection rather than a single bar.",
+        "type": "p"
+      },
+      {
+        "text": "Consider scent transfer and storage too. Strongly fragranced bars packed in thin sleeves can perfume neighbouring stock, and bars packed before they are fully cured can sweat inside a closed carton. Whatever format you choose, pack a sample box with a real cured bar, leave it for a week, then check the bar, the box interior and the scent before committing to a run.",
+        "type": "p"
+      },
+      {
+        "alt": "Retail shelf display of handmade soap bars in printed custom soap cartons in yellow, black and off-white designs",
+        "caption": "On shelf, soap cartons must read by scent and colour from a few feet away.",
+        "height": 761,
+        "src": "/images/blog/custom-soap-boxes-guide-retail.svg",
+        "type": "figure",
+        "width": 1600
+      },
+      {
+        "text": "Plan the panels: identity, ingredients, net weight",
+        "type": "h2"
+      },
+      {
+        "text": "Soap cartons carry more mandatory information than their size suggests. In the United States, how a soap is labelled depends on its claims: true soap making only cleansing claims is regulated differently from products making cosmetic or drug claims, and the FDA and FTC rules differ accordingly. In general planning terms, reserve the front panel for brand, scent or product identity and net weight; use the back for ingredients, directions and warnings; and keep a side panel for business details and barcode. Treat this as panel-planning guidance, not legal advice, and have final artwork checked for your products and markets.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Front: brand, scent name, product identity and net weight, readable at shelf distance.",
+          "Back: ingredient list, directions, warnings and any claims you are entitled to make.",
+          "Side: business name and address details, barcode area, batch or date space.",
+          "Keep type at least 1/16 inch high and dark on light for legibility on small panels.",
+          "Use a scent colour system so customers can find their variant without reading every word."
+        ],
+        "type": "list"
+      },
+      {
+        "text": "Designing for shelf and screen",
+        "type": "h2"
+      },
+      {
+        "text": "Most handmade soap is discovered twice: once on a shelf or market table, and once in a phone photo. A strong scent colour, a large readable scent name and consistent layout across the range do more work than intricate illustration that disappears at small size. Matte, uncoated-looking boards suit natural positioning in general terms, while brighter coated boards suit bold, playful brands; either way, proof colour on the actual board because soap carton panels are small and colour shifts are obvious across a range. If you sell online, photograph the boxed bar beside the unboxed bar so customers understand size and texture before ordering.",
+        "type": "p"
+      },
+      {
+        "text": "Shipping handmade soap without damage",
+        "type": "h2"
+      },
+      {
+        "text": "A retail carton is not a shipping container. For direct-to-customer orders, pack boxed bars inside a mailer or shipper with cushioning so cartons cannot rub, crush or absorb moisture in transit. Bars are dense for their size, so a set of four needs more protection than its dimensions suggest. Drop-test the packed parcel, including a corner drop, and check bar edges and carton corners afterwards. Subscription and gift orders deserve the same test, because a dented gift box undermines the premium the customer paid for.",
+        "type": "p"
+      },
+      {
+        "text": "Cost factors and ordering well",
+        "type": "h2"
+      },
+      {
+        "text": "Unit cost follows format first, then carton size, board weight, print coverage, colours and quantity. One standard footprint across scents, with design changes only, is usually the most economical route for a growing range. Because variables interact, we quote against your bar dimensions and quantity — [request a quote](/get-a-quote) at 300, 500 and 1,000 units. Before a full run, [order a sample from $150](/samples), printed to judge colour and panel legibility or unprinted to test fit, then pack a cured bar and run the shelf, storage and shipping checks above. Design support is included, so your logo, scent list and bar dimensions are enough to start. Questions? Call +1 (672) 273-0521.",
+        "type": "p"
+      },
+      {
+        "text": "Frequently asked questions",
+        "type": "h2"
+      },
+      {
+        "items": [
+          {
+            "a": "Measure cured bars at their widest points, including textured tops, then add roughly 1/16 to 1/8 inch clearance per side. A common bath bar is around 3.5 x 2.5 x 1 inches, but your cut decides the carton.",
+            "q": "What size box does a handmade soap bar need?"
+          },
+          {
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test fit with a real cured bar first.",
+            "q": "What is the minimum order for custom soap boxes?"
+          },
+          {
+            "a": "Full cartons suit retail and shipping with complete label panels. Sleeves show the bar and suit markets but expose edges. Wraps look artisanal at small scale but protect less as volume grows.",
+            "q": "Carton, sleeve or wrap for handmade soap?"
+          },
+          {
+            "a": "Plan front-panel brand, scent identity and net weight, with ingredients, directions, warnings and business details on back and side panels. US rules depend on the claims made, so have final artwork checked for your market.",
+            "q": "What information belongs on a soap box?"
+          },
+          {
+            "a": "Yes, if bars share a footprint. Standardising the carton and changing printed design by scent simplifies storage and usually improves pricing across the range.",
+            "q": "Can one carton size cover several soap scents?"
+          },
+          {
+            "a": "Yes. Pack boxed bars in a mailer or shipper with cushioning, and drop-test the parcel, because bars are dense and carton corners dent easily in transit.",
+            "q": "Do soap cartons need outer packaging for shipping?"
+          }
+        ],
+        "type": "faq"
+      },
+      {
+        "text": "Ready to box your range properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your cured bar dimensions, scent list and logo artwork.",
+        "type": "p"
+      }
+    ],
+    "category": "Guides",
+    "cover": "/images/blog/custom-soap-boxes-guide.svg",
+    "date": "2026-12-30",
+    "excerpt": "Custom soap boxes from 300 units: bar sizing, carton vs sleeve vs wrap, label panels, retail display and shipping protection, samples from $150.",
+    "seoTitle": "Custom Soap Boxes: Handmade Soap Packaging for Retail & Shipping",
+    "slug": "custom-soap-boxes-guide",
+    "title": "Custom Soap Boxes: How to Package Handmade Soap Bars for Retail and Shipping"
+  },
+  {
+    "author": "Be Happy Packaging Team",
+    "body": [
+      {
+        "text": "Custom retail boxes are judged in about three seconds: a shopper scanning a shelf decides whether your product looks trustworthy, legible and worth picking up. Shelf-ready packaging has to stand upright, face forward, carry required information on small panels, and survive restocking by busy retail staff. This guide explains how to choose retail box structures, size them to real products and shelf space, and plan print areas so the box sells on shelf and photographs well online.",
+        "type": "p"
+      },
+      {
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address. Most retail products travel in a [custom folding carton](/products/folding-carton), with [display packaging](/products/display) for counter and shelf presentation; this guide helps you choose between them.",
+        "type": "p"
+      },
+      {
+        "text": "Shelf-ready means more than a printed carton",
+        "type": "h2"
+      },
+      {
+        "text": "A shelf-ready box stands without leaning, keeps its front panel facing the aisle, and can be restocked quickly without staff rebuilding the display. That means a stable base relative to height, board stiff enough not to bow under the product's weight, and a closure that stays shut when handled. Tall, narrow cartons for light products may need a wider footprint or a display tray to avoid toppling; heavy products need board weight matched to the load so bases do not sag on shelf.",
+        "type": "p"
+      },
+      {
+        "caption": "Retail box structures compared. Match structure to product weight, shelf format and price point.",
+        "head": [
+          "Structure",
+          "Best for",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Tuck-end folding carton",
+            "Most retail products, full ranges, fine print",
+            "Board weight vs product weight; base stability"
+          ],
+          [
+            "Carton with hanging tab",
+            "Peg-hook display, small light products",
+            "Tab strength; total hanging weight limits"
+          ],
+          [
+            "Display tray / counter unit",
+            "Impulse items, multiples, checkout placement",
+            "Retailer space rules; replenishment format"
+          ],
+          [
+            "Sleeve over primary pack",
+            "Seasonal editions, minimal ranges",
+            "Limited panel space; sleeve slipping"
+          ],
+          [
+            "Rigid retail box",
+            "Premium and giftable products",
+            "Higher unit cost and storage volume"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "text": "Size to the product and the shelf",
+        "type": "h2"
+      },
+      {
+        "text": "Measure the product as sold, including caps, pumps, cables or accessories in the box, then add working clearance so it inserts without forcing and removes without tearing. Then check the shelf: retail shelf depth and height, peg spacing if you hang product, and how many facings you expect. A carton even slightly too tall for the shelf gap will be laid flat or not stocked at all. Standardising footprints across a range helps retailers planogram your products together and usually improves your pricing, because one structure serves many designs.",
+        "type": "p"
+      },
+      {
+        "text": "Weight distribution matters as much as dimensions. A heavy base with a light top stands well; a top-heavy bottle in a tall carton tips when the shelf is bumped. If your product is fragile, plan an insert or platform that holds it off the carton walls, and remember that insert thickness adds to the internal dimensions the carton must provide.",
+        "type": "p"
+      },
+      {
+        "alt": "Custom retail cartons with euro-slot hanging tabs on store peg hooks beside shelf-ready folding cartons",
+        "caption": "Hanging tabs and shelf cartons are different structures — choose by how the retailer displays your product.",
+        "height": 761,
+        "src": "/images/blog/custom-retail-boxes-guide-shelf.svg",
+        "type": "figure",
+        "width": 1600
+      },
+      {
+        "text": "Plan print areas like a shopper reads",
+        "type": "h2"
+      },
+      {
+        "text": "Shoppers read retail boxes in order: brand, product identity, variant or scent, key benefit, then details. Your front panel should answer the first four without turning the box over. Required information — net quantity, ingredients or materials where applicable, warnings, business details and barcode — belongs on planned panels, not squeezed into leftover space. Barcode placement deserves early attention: retailers need it scannable, flat and away from folds and seams, with clear space around it.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Front panel: brand, product identity, variant and one clear benefit, readable at arm's length.",
+          "Side panels: directions, ingredients or specifications, and comparison information.",
+          "Back panel: full details, warnings, business information and story copy.",
+          "Barcode: flat area away from folds, with clear space on all sides.",
+          "Keep live type inside fold scores and extend background colour past cut lines for bleed."
+        ],
+        "type": "list"
+      },
+      {
+        "text": "Colour and finish choices should serve recognition across a range. A consistent layout with variant colours helps shoppers find their option and helps staff restock correctly. In general printing terms, matte surfaces suit calm or premium positioning and hide shelf scuffs better, while gloss suits bright, high-energy products; confirm exact finishes at quote stage. Proof colour on the actual board, because small panels and uncoated stock shift colour noticeably.",
+        "type": "p"
+      },
+      {
+        "text": "Retail packaging vs shipping packaging",
+        "type": "h2"
+      },
+      {
+        "text": "A retail carton is designed for shelves, not parcels. If you also sell direct-to-consumer, plan the shipping layer separately: the retail box travels inside a mailer or shipper with cushioning, or you use a sturdier e-commerce structure for online orders. Sending a shelf carton through a parcel network unprotected is the fastest route to dented corners, scuffed print and returns. Brands that standardise one retail footprint can usually find one mailer size that protects the whole range, which simplifies packing.",
+        "type": "p"
+      },
+      {
+        "text": "Cost factors, mistakes and sampling",
+        "type": "h2"
+      },
+      {
+        "text": "Unit cost follows structure, size, board weight, print coverage, colours, inserts and quantity. Display trays and hanging tabs add converting steps, so confirm the retailer actually wants that format before paying for it. Because variables interact, we quote against your product and quantity — [request a quote](/get-a-quote) at 300, 500 and 1,000 units. Common mistakes: sizing to the product but not the shelf, barcode over a fold, front panels that hide the variant, and board too light for the product weight.",
+        "type": "p"
+      },
+      {
+        "text": "Before a full run, [order a sample from $150](/samples) — printed to judge colour and legibility, or unprinted to test structure — then pack the real product, stand it on a shelf beside competitors, photograph it from a shopper's distance, and ship it to yourself in its outer packaging. Design support is included, so your logo, brand colours and product dimensions are enough to start. Questions? Call +1 (672) 273-0521 or browse [display packaging](/products/display).",
+        "type": "p"
+      },
+      {
+        "text": "Frequently asked questions",
+        "type": "h2"
+      },
+      {
+        "items": [
+          {
+            "a": "It stands upright without leaning, faces forward, stays closed when handled, carries legible front-panel information, and can be restocked quickly. Board stiffness and base stability matter as much as print.",
+            "q": "What makes a retail box shelf-ready?"
+          },
+          {
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test shelf presence before a full run.",
+            "q": "What is the minimum order for custom retail boxes?"
+          },
+          {
+            "a": "Folding cartons suit most shelf products and full ranges. Display trays suit impulse items and counter placement where the retailer gives you that space. Confirm retailer format rules first.",
+            "q": "Folding carton or display tray for retail?"
+          },
+          {
+            "a": "On a flat panel away from folds and seams, with clear space around it so scanners read it first time. Plan barcode position during artwork layout, not afterwards.",
+            "q": "Where should the barcode go on a retail box?"
+          },
+          {
+            "a": "Not unprotected. Pack retail cartons inside a mailer or shipper with cushioning, or use a sturdier e-commerce structure for online orders, and drop-test the packed parcel.",
+            "q": "Can retail boxes be shipped direct to customers?"
+          },
+          {
+            "a": "Measure the product as sold, add working clearance and insert thickness, then check shelf height, depth and peg spacing so the carton actually fits the retail space.",
+            "q": "How do I size a retail carton?"
+          }
+        ],
+        "type": "faq"
+      },
+      {
+        "text": "Ready to make your product shelf-ready? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your product dimensions, retail format and logo artwork.",
+        "type": "p"
+      }
+    ],
+    "category": "Guides",
+    "cover": "/images/blog/custom-retail-boxes-guide.svg",
+    "date": "2026-12-30",
+    "excerpt": "Custom retail boxes from 300 units: shelf-ready structures, sizing, print areas, display options and retail vs shipping packaging, samples from $150.",
+    "seoTitle": "Custom Retail Boxes: Shelf-Ready Packaging Guide for Brands",
+    "slug": "custom-retail-boxes-guide",
+    "title": "Custom Retail Boxes: How to Choose Shelf-Ready Packaging for Your Products"
+  },
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
@@ -4264,4 +4916,8 @@ export const blogInternalLinks: Record<string, { href: string; label: string }[]
     { href: "/blog/custom-candle-boxes-dallas", label: "custom candle boxes in Dallas" },
     { href: "/samples", label: "order a packaging sample from $150" },
   ],
+  "custom-jewelry-boxes-guide": [{ href: "/industries/jewelry-packaging", label: "custom jewelry packaging" }, { href: "/products/rigid", label: "custom rigid jewelry boxes" }, { href: "/blog/magnetic-gift-boxes-guide", label: "magnetic gift boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
+  "magnetic-gift-boxes-guide": [{ href: "/products/rigid", label: "custom rigid gift boxes" }, { href: "/products/box-inserts", label: "gift box inserts" }, { href: "/blog/custom-jewelry-boxes-guide", label: "custom jewelry boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
+  "custom-soap-boxes-guide": [{ href: "/industries/cosmetic-beauty-packaging", label: "cosmetic and beauty packaging" }, { href: "/products/folding-carton", label: "custom folding cartons for soap" }, { href: "/blog/skincare-box-packaging-guide", label: "skincare box packaging guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
+  "custom-retail-boxes-guide": [{ href: "/products/folding-carton", label: "custom retail folding cartons" }, { href: "/products/display", label: "display packaging for retail" }, { href: "/blog/custom-soap-boxes-guide", label: "custom soap boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
 };
