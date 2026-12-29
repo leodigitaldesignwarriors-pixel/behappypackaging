@@ -57,6 +57,7 @@ export const cosmeticBeauty: IndustryLanding = {
       links: [
         { label: "Custom labels & stickers", href: "/products/labels-stickers" },
         { label: "Custom box inserts", href: "/products/box-inserts" },
+        { label: "Custom printed mailer boxes", href: "/products/mailer-boxes" },
       ],
     },
     {

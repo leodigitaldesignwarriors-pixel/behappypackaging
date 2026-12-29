@@ -26,6 +26,8 @@ export interface Product {
   galleryCount: number;
   /** Reuse another product's image folder when dedicated photos don't exist yet. */
   imageSlug?: string;
+  /** Keyword-rich base alt text for gallery images (photo number is appended). */
+  galleryAlt?: string;
 }
 
 export const products: Product[] = [
@@ -33,22 +35,26 @@ export const products: Product[] = [
     slug: "folding-carton",
     name: "Folding Carton",
     heading: "Custom Folding Cartons",
-    seoTitle: "Custom Folding Cartons | 300-Unit Minimums",
+    seoTitle: "Sustainable Folding Cartons | Custom Printed, 300-Unit Minimums",
     metaDescription:
-      "Custom folding cartons printed edge-to-edge on FSC-certified paperboard, with foil, spot UV and lamination. Low 300-unit minimums — get a free quote.",
-    tagline: "Versatile all-round packaging",
+      "Sustainable folding cartons custom printed with your branding for cosmetics, food and retail brands. Custom sizes from a 300-unit minimum, samples from $150.",
+    tagline: "Sustainable, versatile retail packaging",
     category: "Core",
     industries: ["cosmetic-beauty", "food-beverage", "retail-ecommerce", "gift"],
     description:
-      "Folding cartons are the workhorse of custom packaging — lightweight, fully printable, and easy to fold flat for cheap storage and shipping before assembly. We build yours from FSC-certified paperboard, printed edge-to-edge in full color with your branding, then add finishes like matte or gloss lamination, spot UV, foil stamping, or embossing to make it stand out on a shelf. Because tooling is fast and dielines are reusable, folding cartons pair naturally with our 300-unit minimum, making them the easiest way to launch a new SKU or test a limited edition without a large upfront run. From cosmetics and supplements to snack boxes and subscription mailers, this is the category most brands start with. Every carton is engineered to protect its contents in transit while still opening with a satisfying, on-brand unboxing moment your customers will want to share.",
+      "Sustainable folding cartons are the workhorse of custom packaging — lightweight, fully printable, and easy to fold flat for cheap storage and shipping before assembly. We build yours from FSC-certified paperboard, printed edge-to-edge in full color with your branding, then add finishes like matte or gloss lamination, spot UV, foil stamping, or embossing to make it stand out on a shelf. Because tooling is fast and dielines are reusable, folding cartons pair naturally with our 300-unit minimum, making them the easiest way to launch a new SKU or test a limited edition without a large upfront run. From cosmetics and supplements to snack boxes and subscription mailers, this is the category most brands start with. Every carton is engineered to protect its contents in transit while still opening with a satisfying, on-brand unboxing moment your customers will want to share. As a sustainable packaging choice, paperboard folding cartons ship and store flat before assembly, so they take up far less space in transit and in your stockroom than pre-formed boxes, and right-sizing each carton to the product inside cuts wasted material on every order.",
     useCases: ["Cosmetics & skincare", "Subscription boxes", "Food & snack packaging", "Retail SKU launches"],
     materials: ["FSC-certified paperboard (SBS/C1S)", "Kraft board", "Matte or gloss lamination", "Spot UV & foil stamping"],
     faqs: [
       { question: "What thickness of board do you use?", answer: "Standard is 16pt–24pt SBS paperboard, chosen based on your product weight and desired rigidity." },
       { question: "Can I add a window to my carton?", answer: "Yes — die-cut PVC or PET windows are available so customers can see the product before purchase." },
+      { question: "What makes folding cartons a sustainable packaging choice?", answer: "Paperboard folding cartons ship and store flat, so they use far less space in transit and storage than pre-formed boxes, and each carton is right-sized to your product to cut wasted material. If recyclability is a priority for your brand, tell us on your quote and we will flag the board and finish options that suit." },
+      { question: "What is the minimum order for custom folding cartons?", answer: "Our minimum is 300 units per design, so you can launch a new SKU or test a limited edition without a large upfront run." },
+      { question: "Can I get a sample folding carton first?", answer: "Yes — samples are available from $150 depending on product size, printed or unprinted, so you can check size, print and board feel before committing to a full run." },
     ],
     sampleTier: "printed-small",
     galleryCount: 4,
+    galleryAlt: "Sustainable folding cartons — custom printed folding carton packaging",
   },
   {
     slug: "corrugated",
@@ -75,14 +81,14 @@ export const products: Product[] = [
     slug: "mailer-boxes",
     name: "Mailer Boxes",
     heading: "Custom Mailer Boxes with Your Logo",
-    seoTitle: "Custom Mailer Boxes Wholesale | 300-Unit Minimums",
+    seoTitle: "Custom Printed Mailer Boxes Wholesale | 300-Unit Minimums",
     metaDescription:
-      "Custom mailer boxes with your logo, printed inside and out for e-commerce and subscription brands. Wholesale pricing, 300-unit minimums — get a free quote.",
+      "Custom printed mailer boxes with your logo for e-commerce and subscription brands. Wholesale pricing from a 300-unit minimum, samples from $150 — get a quote.",
     tagline: "Branded e-commerce shipping boxes",
     category: "Core",
     industries: ["retail-ecommerce", "cosmetic-beauty", "gift", "eco-sustainable"],
     description:
-      "A custom mailer box is the box your customer actually opens — the roll-end tuck-top (RETT) corrugated box that ships your product and carries your branding at the same time. Unlike a plain shipping carton, a mailer box is printed inside and out with your logo and artwork, sized to your product so there's no wasted space or excess void fill, and finished to make the unboxing feel like part of the purchase. That's why mailer boxes are the default for e-commerce, subscription, beauty, and apparel brands that ship direct to customers. Ours are built from fluted corrugated board for strength in transit, with custom inserts available to hold products in place and present them properly when the lid opens. Not sure whether you need a mailer box, a plain corrugated shipper, or a flexible mailer bag? Rigid or fragile products belong in a mailer box; soft goods like apparel can ship in mailer bags; bulk and warehouse case packs are corrugated territory. With a 300-unit minimum, design support, and 12–15 day door-to-door delivery across the USA, UK, and Canada, you can launch branded unboxing without committing to a warehouse-sized print run.",
+      "Custom printed mailer boxes are the boxes your customer actually opens — the roll-end tuck-top (RETT) corrugated box that ships your product and carries your branding at the same time. Unlike a plain shipping carton, a mailer box is printed inside and out with your logo and artwork, sized to your product so there's no wasted space or excess void fill, and finished to make the unboxing feel like part of the purchase. That's why mailer boxes are the default for e-commerce, subscription, beauty, and apparel brands that ship direct to customers. Ours are built from fluted corrugated board for strength in transit, with custom inserts available to hold products in place and present them properly when the lid opens. Not sure whether you need a mailer box, a plain corrugated shipper, or a flexible mailer bag? Rigid or fragile products belong in a mailer box; soft goods like apparel can ship in mailer bags; bulk and warehouse case packs are corrugated territory. Ordering custom mailer boxes wholesale keeps the per-unit cost down as volume rises above the minimum, which is why growing e-commerce and subscription brands standardize on one printed mailer size per product line. With a 300-unit minimum, design support, and 12–15 day door-to-door delivery across the USA, UK, and Canada, you can launch branded unboxing without committing to a warehouse-sized print run.",
     useCases: ["E-commerce & Shopify orders", "Subscription boxes", "Beauty & cosmetics shipments", "Apparel & gift shipments"],
     materials: ["Fluted corrugated board", "Inside & outside full-color printing", "Recycled kraft liner options", "Custom inserts & dividers"],
     faqs: [
@@ -92,10 +98,12 @@ export const products: Product[] = [
       { question: "Can mailer boxes be made to my exact size?", answer: "Yes, every mailer box dieline is sized to your product dimensions to reduce void fill, dimensional-weight shipping costs, and movement in transit. Custom inserts can be added to hold products in place." },
       { question: "How much do custom mailer boxes cost?", answer: "Pricing depends on size, board grade, print coverage (outside only vs inside and out), quantity, and inserts. Send your dimensions and quantity for a wholesale quote — unit cost drops as volume rises above the 300-unit minimum." },
       { question: "How long does production and delivery take, and can I get a sample first?", answer: "Door-to-door delivery is typically 12–15 days after artwork approval. Samples are available from $150 depending on product size, printed or unprinted, so you can check size, print, and board strength before committing to a full run." },
+      { question: "Do you offer wholesale pricing on custom printed mailer boxes?", answer: "Yes — mailer boxes are priced wholesale from our 300-unit minimum per design, and the per-unit cost drops as your quantity rises. Send your box dimensions, quantity and print coverage for an exact quote." },
     ],
     sampleTier: "paper-large",
     galleryCount: 4,
     imageSlug: "corrugated",
+    galleryAlt: "Custom printed mailer boxes with logo for e-commerce shipping",
   },
   {
     slug: "rigid",
@@ -205,15 +213,15 @@ export const products: Product[] = [
   {
     slug: "mailer-bags",
     name: "Mailer Bags",
-    heading: "Custom Mailer Bags",
-    seoTitle: "Custom Mailer Bags for E-commerce",
+    heading: "Custom Printed Mailer Bags",
+    seoTitle: "Custom Printed Mailer Bags | 300-Unit Minimums",
     metaDescription:
-      "Custom poly and paper mailer bags for apparel and e-commerce shipping — lightweight, tear-resistant and fully branded. Low 300-unit minimums.",
+      "Custom printed mailer bags for apparel and e-commerce shipping — lightweight, tear-resistant and fully branded with your logo. 300-unit minimums, samples from $150.",
     tagline: "Flexible shipping mailer bags",
     category: "Custom Bags",
     industries: ["retail-ecommerce", "eco-sustainable"],
     description:
-      "For e-commerce brands shipping soft goods — apparel, accessories, linens — a rigid box is often overkill. Custom poly and paper mailer bags are lightweight, tear- and water-resistant, and dramatically cheaper to ship than boxed equivalents, while still giving you a full-bleed printed surface to put your branding front and center the moment a package lands on a doorstep. We offer both recyclable poly mailers and curbside-recyclable paper mailers, with self-seal adhesive strips and optional tear-notch or double-seal returns strips built in. Because mailer bags fold flat, storage and outbound shipping costs stay low even at volume, and our 300-unit minimum makes it easy to test a new print design or seasonal campaign before committing to a large print run. This is the category most direct-to-consumer apparel and accessories brands settle into once they're shipping regularly.",
+      "For e-commerce brands shipping soft goods — apparel, accessories, linens — a rigid box is often overkill, and custom printed mailer bags are the lighter, cheaper-to-ship alternative. Custom poly and paper mailer bags are lightweight, tear- and water-resistant, and dramatically cheaper to ship than boxed equivalents, while still giving you a full-bleed printed surface to put your branding front and center the moment a package lands on a doorstep. We offer both recyclable poly mailers and curbside-recyclable paper mailers, with self-seal adhesive strips and optional tear-notch or double-seal returns strips built in. Because mailer bags fold flat, storage and outbound shipping costs stay low even at volume, and our 300-unit minimum makes it easy to test a new print design or seasonal campaign before committing to a large print run. This is the category most direct-to-consumer apparel and accessories brands settle into once they're shipping regularly.",
     useCases: ["Apparel & soft goods shipping", "D2C e-commerce fulfillment", "Subscription shipments", "Return-ready shipments"],
     materials: ["Recyclable poly film", "Curbside-recyclable paper", "Self-seal adhesive strips"],
     faqs: [
@@ -222,6 +230,7 @@ export const products: Product[] = [
     ],
     sampleTier: "printed-small",
     galleryCount: 4,
+    galleryAlt: "Custom printed mailer bags with logo for e-commerce shipping",
   },
   {
     slug: "pouches",
