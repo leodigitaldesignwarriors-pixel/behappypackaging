@@ -30,7 +30,7 @@
 
   <div class="tool">
     <div class="controls">
-      <div class="pick"><label for="box">Box style</label><select id="box"><optgroup label="Shipping and trays"><option value="">Mailer box</option><option value="open-tray-template">Open tray</option></optgroup><optgroup label="Folding cartons"><option value="reverse-tuck-end-box-template">Reverse tuck end box</option><option value="straight-tuck-end-box-template">Straight tuck end box</option><option value="snap-lock-bottom-box-template">Snap lock bottom box</option><option value="auto-lock-bottom-box-template">Auto bottom box</option></optgroup><optgroup label="Two-piece and gift boxes"><option value="box-with-lid-template">Box with lid</option><option value="pillow-box-template">Pillow box</option><option value="pyramid-box-template">Pyramid box</option><option value="tapered-box-template">Tapered open box</option></optgroup><optgroup label="Sleeves and drawers"><option value="box-sleeve-template">Box sleeve</option><option value="drawer-box-template">Sleeve drawer box</option><option value="double-wall-drawer-box-template">Double-wall drawer box</option></optgroup><optgroup label="Shaped boxes"><option value="triangle-box-template">Triangle box</option><option value="hexagon-box-template" selected>Hexagon and polygon box</option><option value="hexagon-box-with-lid-template">Hexagon and polygon box with lid</option><option value="polygon-tray-template">Polygon tray</option><option value="pizza-slice-box-template">Slice box with lid</option><option value="coffin-box-template">Coffin box with lid</option></optgroup><optgroup label="Rigid boxes"><option value="rigid-box-with-lid-template">Rigid box with lid</option><option value="shoulder-box-template">Shoulder box</option><option value="rigid-drawer-box-template">Rigid drawer box</option><option value="magnetic-gift-box-template">Magnetic gift box</option><option value="collapsible-magnetic-box-template">Collapsible magnetic box</option></optgroup></select></div>
+      <div class="pick"><label for="box">Box style</label><select id="box"><optgroup label="FEFCO boxes (corrugated)"><option value="shipping-box-template">Shipping box (FEFCO 0201)</option><option value="half-slotted-box-template">Half-slotted box (FEFCO 0200)</option></optgroup><optgroup label="Folding boxes"><option value="snap-lock-bottom-box-template">Snap lock bottom box</option><option value="auto-lock-bottom-box-template">Auto bottom box</option><option value="box-sleeve-template">Box sleeve</option><option value="triangle-box-template">Triangle box</option><option value="hexagon-box-template" selected>Hexagon and polygon box</option></optgroup><optgroup label="Tray boxes"><option value="open-tray-template">Open tray</option><option value="polygon-tray-template">Polygon tray</option></optgroup><optgroup label="Display boxes"><option value="counter-display-box-template">Counter display box</option></optgroup><optgroup label="Tuck end boxes"><option value="straight-tuck-end-box-template">Straight tuck end box</option><option value="reverse-tuck-end-box-template">Reverse tuck end box</option></optgroup><optgroup label="Mailer boxes"><option value="">Mailer box</option></optgroup><optgroup label="Rigid boxes"><option value="rigid-box-with-lid-template">Rigid box with lid</option><option value="shoulder-box-template">Shoulder box</option><option value="rigid-drawer-box-template">Rigid drawer box</option><option value="magnetic-gift-box-template">Magnetic gift box</option><option value="collapsible-magnetic-box-template">Collapsible magnetic box</option></optgroup><optgroup label="Gift boxes"><option value="box-with-lid-template">Box with lid</option><option value="pillow-box-template">Pillow box</option><option value="drawer-box-template">Sleeve drawer box</option><option value="double-wall-drawer-box-template">Double-wall drawer box</option><option value="hexagon-box-with-lid-template">Hexagon and polygon box with lid</option></optgroup><optgroup label="Window boxes"><option value="window-box-template">Window box</option></optgroup><optgroup label="DIY boxes"><option value="gable-box-template">Gable box with handle</option><option value="pyramid-box-template">Pyramid box</option><option value="tapered-box-template">Tapered open box</option><option value="pizza-slice-box-template">Slice box with lid</option><option value="coffin-box-template">Coffin box with lid</option></optgroup><optgroup label="Doll boxes"><option value="doll-box-template">Doll box</option></optgroup><optgroup label="Blind boxes"><option value="blind-box-template">Blind box</option></optgroup><optgroup label="Envelope packaging"><option value="envelope-template">Envelope mailer</option></optgroup><optgroup label="Pouch packaging"><option value="stand-up-pouch-template">Stand-up pouch</option></optgroup><optgroup label="Paper bags"><option value="paper-bag-template">Paper bag</option></optgroup></select></div>
       <div class="pair">
         <fieldset><legend>Unit</legend><div class="seg">
           <label><input type="radio" name="unit" value="mm" checked><span>mm</span></label>
@@ -96,7 +96,7 @@
         <p class="note" id="mk-msg" role="status"></p>
         <p class="note">Your picture stays on this device. Shape and proportions come from the template; colours and finishes are a guide only.</p>
       </div>
-      <div class="legend" id="legend"><span><i style="color:var(--cut)"></i>Cut</span><span><i style="color:var(--fold);border-top-style:dashed"></i><b id="fold-name">Fold</b></span><span><i style="color:var(--bleed)"></i>Bleed, if added</span><span data-rigid hidden><i style="color:var(--mark)"></i>Magnet or tape, do not cut</span><span data-rigid hidden><i class="sw"></i>Greyboard</span><span>Shown from the inside of the box</span></div>
+      <div class="legend" id="legend"><span><i style="color:var(--cut)"></i>Cut</span><span><i style="color:var(--fold);border-top-style:dashed"></i><b id="fold-name">Fold</b></span><span><i style="color:var(--bleed)"></i>Bleed, if added</span><span id="tear-key" hidden><i style="color:var(--tear);border-top-style:dashed"></i>Perforation</span><span id="mark-key" data-rigid hidden><i style="color:var(--mark)"></i><b id="mark-name">Magnet or tape, do not cut</b></span><span data-rigid hidden><i class="sw"></i>Greyboard</span><span>Shown from the inside of the box</span></div>
       <dl class="read"><dt>Inside</dt><dd id="read-inside"></dd><dt id="out-t">Outside</dt><dd id="read-outside"></dd><dt id="sheet-t">Flat sheet</dt><dd id="read-sheet"></dd></dl>
     </div>
   </div>
@@ -124,48 +124,87 @@
 
   <section id="styles" aria-labelledby="styles-title">
     <h2 id="styles-title">All box templates</h2>
-    <h3 class="styles-h">Shipping and trays</h3>
+    <div class="grps">
+    <div class="grp"><h3 class="styles-h">FEFCO boxes (corrugated)</h3>
     <ul class="styles">
-      <li><a href="/box-template-generator"><svg data-thumb="mailer" aria-hidden="true"></svg>Mailer box</a></li>
-      <li><a href="/box-template-generator/open-tray-template"><svg data-thumb="tray" aria-hidden="true"></svg>Open tray</a></li>
-    </ul>
-    <h3 class="styles-h">Folding cartons</h3>
+      <li><a href="/box-template-generator/shipping-box-template"><svg data-thumb="shipping-carton" aria-hidden="true"></svg>Shipping box (FEFCO 0201)</a></li>
+      <li><a href="/box-template-generator/half-slotted-box-template"><svg data-thumb="half-slotted" aria-hidden="true"></svg>Half-slotted box (FEFCO 0200)</a></li>
+    </ul></div>
+    <div class="grp"><h3 class="styles-h">Folding boxes</h3>
     <ul class="styles">
-      <li><a href="/box-template-generator/reverse-tuck-end-box-template"><svg data-thumb="reverse-tuck" aria-hidden="true"></svg>Reverse tuck end box</a></li>
-      <li><a href="/box-template-generator/straight-tuck-end-box-template"><svg data-thumb="straight-tuck" aria-hidden="true"></svg>Straight tuck end box</a></li>
       <li><a href="/box-template-generator/snap-lock-bottom-box-template"><svg data-thumb="snap-lock" aria-hidden="true"></svg>Snap lock bottom box</a></li>
       <li><a href="/box-template-generator/auto-lock-bottom-box-template"><svg data-thumb="auto-bottom" aria-hidden="true"></svg>Auto bottom box</a></li>
-    </ul>
-    <h3 class="styles-h">Two-piece and gift boxes</h3>
-    <ul class="styles">
-      <li><a href="/box-template-generator/box-with-lid-template"><svg data-thumb="box-with-lid" aria-hidden="true"></svg>Box with lid</a></li>
-      <li><a href="/box-template-generator/pillow-box-template"><svg data-thumb="pillow" aria-hidden="true"></svg>Pillow box</a></li>
-      <li><a href="/box-template-generator/pyramid-box-template"><svg data-thumb="pyramid" aria-hidden="true"></svg>Pyramid box</a></li>
-      <li><a href="/box-template-generator/tapered-box-template"><svg data-thumb="tapered" aria-hidden="true"></svg>Tapered open box</a></li>
-    </ul>
-    <h3 class="styles-h">Sleeves and drawers</h3>
-    <ul class="styles">
       <li><a href="/box-template-generator/box-sleeve-template"><svg data-thumb="sleeve" aria-hidden="true"></svg>Box sleeve</a></li>
-      <li><a href="/box-template-generator/drawer-box-template"><svg data-thumb="drawer" aria-hidden="true"></svg>Sleeve drawer box</a></li>
-      <li><a href="/box-template-generator/double-wall-drawer-box-template"><svg data-thumb="double-wall-drawer" aria-hidden="true"></svg>Double-wall drawer box</a></li>
-    </ul>
-    <h3 class="styles-h">Shaped boxes</h3>
-    <ul class="styles">
       <li><a href="/box-template-generator/triangle-box-template"><svg data-thumb="triangle" aria-hidden="true"></svg>Triangle box</a></li>
       <li><a href="/box-template-generator/hexagon-box-template" aria-current="page"><svg data-thumb="polygon" aria-hidden="true"></svg>Hexagon and polygon box</a></li>
-      <li><a href="/box-template-generator/hexagon-box-with-lid-template"><svg data-thumb="polygon-with-lid" aria-hidden="true"></svg>Hexagon and polygon box with lid</a></li>
+    </ul></div>
+    <div class="grp"><h3 class="styles-h">Tray boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/open-tray-template"><svg data-thumb="tray" aria-hidden="true"></svg>Open tray</a></li>
       <li><a href="/box-template-generator/polygon-tray-template"><svg data-thumb="polygon-tray" aria-hidden="true"></svg>Polygon tray</a></li>
-      <li><a href="/box-template-generator/pizza-slice-box-template"><svg data-thumb="slice" aria-hidden="true"></svg>Slice box with lid</a></li>
-      <li><a href="/box-template-generator/coffin-box-template"><svg data-thumb="coffin" aria-hidden="true"></svg>Coffin box with lid</a></li>
-    </ul>
-    <h3 class="styles-h">Rigid boxes</h3>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Display boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/counter-display-box-template"><svg data-thumb="display" aria-hidden="true"></svg>Counter display box</a></li>
+    </ul></div>
+    <div class="grp"><h3 class="styles-h">Tuck end boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/straight-tuck-end-box-template"><svg data-thumb="straight-tuck" aria-hidden="true"></svg>Straight tuck end box</a></li>
+      <li><a href="/box-template-generator/reverse-tuck-end-box-template"><svg data-thumb="reverse-tuck" aria-hidden="true"></svg>Reverse tuck end box</a></li>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Mailer boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator"><svg data-thumb="mailer" aria-hidden="true"></svg>Mailer box</a></li>
+    </ul></div>
+    <div class="grp"><h3 class="styles-h">Rigid boxes</h3>
     <ul class="styles">
       <li><a href="/box-template-generator/rigid-box-with-lid-template"><svg data-thumb="rigid-lid" aria-hidden="true"></svg>Rigid box with lid</a></li>
       <li><a href="/box-template-generator/shoulder-box-template"><svg data-thumb="rigid-shoulder" aria-hidden="true"></svg>Shoulder box</a></li>
       <li><a href="/box-template-generator/rigid-drawer-box-template"><svg data-thumb="rigid-drawer" aria-hidden="true"></svg>Rigid drawer box</a></li>
       <li><a href="/box-template-generator/magnetic-gift-box-template"><svg data-thumb="rigid-magnetic" aria-hidden="true"></svg>Magnetic gift box</a></li>
       <li><a href="/box-template-generator/collapsible-magnetic-box-template"><svg data-thumb="rigid-collapsible" aria-hidden="true"></svg>Collapsible magnetic box</a></li>
-    </ul>
+    </ul></div>
+    <div class="grp"><h3 class="styles-h">Gift boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/box-with-lid-template"><svg data-thumb="box-with-lid" aria-hidden="true"></svg>Box with lid</a></li>
+      <li><a href="/box-template-generator/pillow-box-template"><svg data-thumb="pillow" aria-hidden="true"></svg>Pillow box</a></li>
+      <li><a href="/box-template-generator/drawer-box-template"><svg data-thumb="drawer" aria-hidden="true"></svg>Sleeve drawer box</a></li>
+      <li><a href="/box-template-generator/double-wall-drawer-box-template"><svg data-thumb="double-wall-drawer" aria-hidden="true"></svg>Double-wall drawer box</a></li>
+      <li><a href="/box-template-generator/hexagon-box-with-lid-template"><svg data-thumb="polygon-with-lid" aria-hidden="true"></svg>Hexagon and polygon box with lid</a></li>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Window boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/window-box-template"><svg data-thumb="window-box" aria-hidden="true"></svg>Window box</a></li>
+    </ul></div>
+    <div class="grp"><h3 class="styles-h">DIY boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/gable-box-template"><svg data-thumb="gable" aria-hidden="true"></svg>Gable box with handle</a></li>
+      <li><a href="/box-template-generator/pyramid-box-template"><svg data-thumb="pyramid" aria-hidden="true"></svg>Pyramid box</a></li>
+      <li><a href="/box-template-generator/tapered-box-template"><svg data-thumb="tapered" aria-hidden="true"></svg>Tapered open box</a></li>
+      <li><a href="/box-template-generator/pizza-slice-box-template"><svg data-thumb="slice" aria-hidden="true"></svg>Slice box with lid</a></li>
+      <li><a href="/box-template-generator/coffin-box-template"><svg data-thumb="coffin" aria-hidden="true"></svg>Coffin box with lid</a></li>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Doll boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/doll-box-template"><svg data-thumb="doll-box" aria-hidden="true"></svg>Doll box</a></li>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Blind boxes</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/blind-box-template"><svg data-thumb="blind-box" aria-hidden="true"></svg>Blind box</a></li>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Envelope packaging</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/envelope-template"><svg data-thumb="envelope" aria-hidden="true"></svg>Envelope mailer</a></li>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Pouch packaging</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/stand-up-pouch-template"><svg data-thumb="pouch" aria-hidden="true"></svg>Stand-up pouch</a></li>
+    </ul></div>
+    <div class="grp one"><h3 class="styles-h">Paper bags</h3>
+    <ul class="styles">
+      <li><a href="/box-template-generator/paper-bag-template"><svg data-thumb="paper-bag" aria-hidden="true"></svg>Paper bag</a></li>
+    </ul></div>
+    </div>
   </section>
   <section class="split">
     <div class="prose">
@@ -193,6 +232,7 @@
 <script src="/box-template-generator/geometry.js"></script>
 <script src="/box-template-generator/boxes.js"></script>
 <script src="/box-template-generator/rigid.js"></script>
+<script src="/box-template-generator/packs.js"></script>
 <script src="/box-template-generator/exports.js"></script>
 <script src="/box-template-generator/app.js"></script>
 </body>

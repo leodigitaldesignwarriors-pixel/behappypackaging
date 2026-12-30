@@ -218,7 +218,7 @@
     if (geo.faces) return geo.faces;
     var M = G.pose(geo.nodes, 1), all = [], out = [];
     geo.nodes.forEach(function (n) {
-      if (n.hidden) return;
+      if (n.hidden || n.inner) return;   // inner: folded away inside, so no place for a logo
       var page = pageOf(geo.page[n.id]), S = n.shell;
       function add(pts, normal, toPage) { all.push({ n: n, pts: pts, normal: normal, page: toPage }); }
       if (!S) { add(polyOf(n).map(function (p) { return [p[0], p[1], -t / 2]; }), [0, 0, -1], function (p) { return page(p[0], p[1]); }); return; }

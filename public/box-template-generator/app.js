@@ -9,7 +9,7 @@
   var ROOT = document.body.dataset.root, BOX = document.body.dataset.box, NAME = document.body.dataset.name, FILE = document.body.dataset.file;
   var STYLE = B.STYLES[BOX], FIELDS = STYLE.fields;
   var UNIT = { mm: { k: 1, dp: 1 }, cm: { k: 10, dp: 2 }, 'in': { k: 25.4, dp: 3 } };
-  var PRESETS = STYLE.rigid ? [['grey-1.5', 1.5, 'Greyboard'], ['grey-2', 2, 'Greyboard'], ['grey-2.5', 2.5, 'Greyboard']] :
+  var PRESETS = STYLE.stock ? STYLE.stock : STYLE.rigid ? [['grey-1.5', 1.5, 'Greyboard'], ['grey-2', 2, 'Greyboard'], ['grey-2.5', 2.5, 'Greyboard']] :
     [['cardstock', 0.5, 'Cardstock'], ['e-flute', 1.5, 'E-flute'], ['b-flute', 3, 'B-flute']];
 
   var state = { v: {}, t: STYLE.t[0], type: 'inside', unit: 'mm' };
@@ -17,7 +17,7 @@
   var bad = {};          // field -> message, for text that is not a number
   var geo = null, valid = true, view = '2d', box3d = null, zoom = 1, pan = [0, 0];
   // Mockup look. Nothing is added to links or quotes until the visitor changes it.
-  var look = { paper: STYLE.rigid ? 'colour' : STYLE.t[0] >= 1 ? 'kraft' : 'white', colour: '#1d4a3c', finish: STYLE.rigid ? 'matte' : 'none', changed: false }, art = null;
+  var look = { paper: STYLE.paper ? STYLE.paper : STYLE.rigid ? 'colour' : STYLE.t[0] >= 1 ? 'kraft' : 'white', colour: '#1d4a3c', finish: STYLE.rigid ? 'matte' : 'none', changed: false }, art = null;
 
   function round(v, dp) { return String(+v.toFixed(dp)); }
   function show(mm) { return round(mm / UNIT[state.unit].k, UNIT[state.unit].dp); }
@@ -86,10 +86,12 @@
   $('type').hidden = $('out-t').hidden = $('read-outside').hidden = !STYLE.off;
   PRESETS.concat([['custom', 0, 'Custom thickness']]).forEach(function (p) {
     var o = new Option(p[2] + (p[1] ? ', ' + p[1] + ' mm' : ''), p[0]);
-    if (p[1] && (p[1] > STYLE.t[2] || p[1] < STYLE.t[1])) { o.disabled = true; o.text += ', too thick for this box'; }
+    if (p[1] && (p[1] > STYLE.t[2] || p[1] < STYLE.t[1])) { o.disabled = true; o.text += p[1] > STYLE.t[2] ? ', too thick for this box' : ', too thin for this box'; }
     $('material').add(o);
   });
   document.querySelectorAll('[data-rigid]').forEach(function (e) { e.hidden = !STYLE.rigid; });
+  if (STYLE.tear) $('tear-key').hidden = false;
+  if (STYLE.markName) { $('mark-key').hidden = false; $('mark-name').textContent = STYLE.markName; }
   if (STYLE.rigid) { $('fold-name').textContent = 'Fold or V-groove'; $('sheet-t').textContent = 'Full drawing'; $('full-t').textContent = 'Board page, paper page'; }
   $('open-end').textContent = STYLE.openEnd || 'Flat';
 
@@ -111,7 +113,7 @@
   }
   function materialName() {
     var o = $('material').value, p = PRESETS.filter(function (p) { return p[0] === o; })[0];
-    return (p ? p[2] : 'Custom board') + ', ' + round(state.t, 2) + ' mm';
+    return (p ? p[2] : STYLE.stock ? 'Custom' : 'Custom board') + ', ' + round(state.t, 2) + ' mm';
   }
   function validate() {
     var msgs = {}, e = 1e-6, o;
@@ -218,9 +220,13 @@
   function lines(g, target, bleed) {
     var p = X.paths(g, bleed);
     p.bleed.forEach(function (d) { el('path', { d: d, 'class': 'bleed' }, target); });
+    // Marks go under the cut lines on flat packs, and over the board on rigid boxes.
+    function marks() { p.mark.forEach(function (d) { el('path', { d: d, 'class': 'mark' }, target); }); }
+    if (!g.rigid) marks();
     p.cut.forEach(function (d, i) { el('path', { d: d, 'class': i >= g.outlines.length ? 'cut slot' : g.rigid && !g.outlines[i].wrap ? 'cut board' : 'cut' }, target); });
-    p.mark.forEach(function (d) { el('path', { d: d, 'class': 'mark' }, target); });
+    if (g.rigid) marks();
     p.crease.forEach(function (d) { el('path', { d: d, 'class': 'crease' }, target); });
+    p.tear.forEach(function (d) { el('path', { d: d, 'class': 'tear' }, target); });
   }
   function draw2d() {
     svg.replaceChildren();
