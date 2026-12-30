@@ -4,7 +4,8 @@
   'use strict';
   var G = window.BoxGeometry, X = window.BoxExports, B = window.Boxes;
   var $ = function (id) { return document.getElementById(id); };
-  var ADDRESS = location.search;   // read now, because drawing updates the address
+  // A shared link carries the size. Otherwise use what this page kept, so a refresh or the back button does not lose it.
+  var ADDRESS = location.search || (history.state && history.state.design) || '';
   var ROOT = document.body.dataset.root, BOX = document.body.dataset.box, NAME = document.body.dataset.name, FILE = document.body.dataset.file;
   var STYLE = B.STYLES[BOX], FIELDS = STYLE.fields;
   var UNIT = { mm: { k: 1, dp: 1 }, cm: { k: 10, dp: 2 }, 'in': { k: 25.4, dp: 3 } };
@@ -162,8 +163,10 @@
     address();
   }
   function address() {
-    try { history.replaceState(null, '', '?' + query() + location.hash); } catch (e) { /* not allowed for local files in some browsers */ }
+    // The address stays short. Copy link gives the full one.
+    try { history.replaceState({ design: query() }, '', location.pathname + location.hash); } catch (e) { /* not allowed for local files in some browsers */ }
   }
+  window.addEventListener('hashchange', function () { if (geo && valid) address(); });
   function pages() {
     var n = X.tileCount(geo, $('paper').value, $('bleed').checked);
     $('tiles').textContent = n + ' ' + X.PAPER[$('paper').value].name + (n === 1 ? ' page' : ' pages');
