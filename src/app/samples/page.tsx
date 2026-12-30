@@ -13,6 +13,12 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Try before you commit: samples from $150 depending on product size, printed or unprinted. Request yours today.",
   path: "/samples",
+  image: {
+    url: "/images/hero/samples-cover.svg",
+    width: 1920,
+    height: 1080,
+    alt: "Custom packaging samples — printed mailer, folding carton and rigid boxes with paper swatches",
+  },
 });
 
 export default function SamplesPage() {
@@ -28,15 +34,15 @@ export default function SamplesPage() {
         eyebrow="Samples"
         title="Hold it before you order 300 of it."
         subtitle="A sample answers the things a PDF proof cannot — how the board feels, how the lid sits, whether the colour is the colour you approved."
-        mediaLabel="Printed box samples and paper swatches"
-        heroImage={heroImageSrc("/images/hero/samples-hero.jpg")}
+        mediaLabel="Custom packaging samples — printed mailer, folding carton and rigid boxes with paper swatches"
+        heroImage={heroImageSrc("/images/hero/samples-cover.svg")}
       >
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <span className="rounded-full border border-off-white/25 px-4 py-2 text-sm text-off-white/90">
-            from from ${siteConfig.samples.printedSmall.price} printed sample
+            from ${siteConfig.samples.printedSmall.price} printed sample
           </span>
           <span className="rounded-full border border-off-white/25 px-4 py-2 text-sm text-off-white/90">
-            from from ${siteConfig.samples.paperLarge.price} paper swatches
+            from ${siteConfig.samples.paperLarge.price} paper swatches
           </span>
           <span className="rounded-full border border-off-white/25 px-4 py-2 text-sm text-off-white/90">
             Most brands order one with their first quote

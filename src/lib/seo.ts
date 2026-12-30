@@ -9,6 +9,8 @@ interface PageMetadataOptions {
   /** Canonical path, e.g. "/products/rigid". Use "/" for the homepage. */
   path: string;
   type?: "website" | "article";
+  /** Page-specific social share image; defaults to the site-wide /og-image.png. */
+  image?: { url: string; width: number; height: number; alt: string };
 }
 
 /**
@@ -16,7 +18,7 @@ interface PageMetadataOptions {
  * Open Graph / Twitter tags, so social shares don't fall back to the generic
  * site-wide pair from the root layout.
  */
-export function pageMetadata({ title, description, path, type = "website" }: PageMetadataOptions): Metadata {
+export function pageMetadata({ title, description, path, type = "website", image }: PageMetadataOptions): Metadata {
   const canonical = path === "/" ? baseUrl : `${baseUrl}${path}`;
   const fullTitle = title.includes(siteConfig.name) ? title : `${title} | ${siteConfig.name}`;
   return {
@@ -29,13 +31,13 @@ export function pageMetadata({ title, description, path, type = "website" }: Pag
       url: canonical,
       siteName: siteConfig.name,
       type,
-      images: [{ url: "/og-image.png", width: 1729, height: 910, alt: siteConfig.name }],
+      images: [image ?? { url: "/og-image.png", width: 1729, height: 910, alt: siteConfig.name }],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: ["/og-image.png"],
+      images: [image?.url ?? "/og-image.png"],
     },
   };
 }
