@@ -21,6 +21,7 @@
       cut: geo.outlines.concat(geo.slots).map(d),
       crease: geo.creases.map(function (l) { return d(l).slice(0, -1); }),
       mark: (geo.marks || []).map(d),
+      tear: (geo.tears || []).map(function (l) { return d(l).slice(0, -1); }),
       bleed: bleed ? printed(geo).map(function (o) { return d(G.offsetOutline(o, G.BLEED)); }) : []
     };
   }
@@ -39,7 +40,9 @@
         return group(l, i % 2 ? '#0000ff' : '#ff0000', list.map(function (s) { return i % 2 ? d(s).slice(0, -1) : d(s); }), i % 2 ? ' stroke-dasharray="3 2"' : '');
       }).join('') + group('MARK_DO_NOT_CUT', '#8a2be2', p.mark) :
       group('CUT', '#ff0000', p.cut) +
-      group('CREASE', '#0000ff', p.crease, ' stroke-dasharray="3 2"')) + '</svg>\n';
+      group('CREASE', '#0000ff', p.crease, ' stroke-dasharray="3 2"') +
+      (p.tear.length ? group('PERFORATION', '#ff7800', p.tear, ' stroke-dasharray="1.5 1"') : '') +
+      (p.mark.length ? group('MARK_DO_NOT_CUT', '#8a2be2', p.mark) : '')) + '</svg>\n';
   }
 
   /* Artwork guide: the sheet as seen from the OUTSIDE, with no margin, so a design exported at this
@@ -61,7 +64,7 @@
 
   /* DXF R12: mm, two layers. Cut shapes are closed polylines so corners always join. */
   function dxf(geo) {
-    var o = [];
+    var o = [], marks = geo.marks || [], tears = geo.tears || [], extra = geo.rigid || marks.length;
     function w() { for (var i = 0; i < arguments.length; i += 2) o.push(arguments[i], arguments[i + 1]); }
     function xy(p, a, b) { w(a, n(p[0]), b, n(geo.height - p[1])); }   // DXF y points up
     w(0, 'SECTION', 2, 'HEADER', 9, '$ACADVER', 1, 'AC1009', 9, '$INSUNITS', 70, 4, 9, '$MEASUREMENT', 70, 1,
@@ -70,12 +73,13 @@
     w(0, 'TABLE', 2, 'LTYPE', 70, 2,
       0, 'LTYPE', 2, 'CONTINUOUS', 70, 0, 3, 'Solid line', 72, 65, 73, 0, 40, 0,
       0, 'LTYPE', 2, 'DASHED', 70, 0, 3, 'Dashed line', 72, 65, 73, 2, 40, 5, 49, 3, 49, -2, 0, 'ENDTAB');
-    w(0, 'TABLE', 2, 'LAYER', 70, geo.rigid ? 5 : 2);
+    w(0, 'TABLE', 2, 'LAYER', 70, (geo.rigid ? 4 : 2) + (extra ? 1 : 0) + (tears.length ? 1 : 0));
     (geo.rigid ? LAYERS : ['CUT', 'CREASE']).forEach(function (l, i) { w(0, 'LAYER', 2, l, 70, 0, 62, i % 2 ? 5 : 1, 6, i % 2 ? 'DASHED' : 'CONTINUOUS'); });
-    if (geo.rigid) w(0, 'LAYER', 2, 'MARK_DO_NOT_CUT', 70, 0, 62, 6, 6, 'CONTINUOUS');
+    if (tears.length) w(0, 'LAYER', 2, 'PERFORATION', 70, 0, 62, 30, 6, 'DASHED');
+    if (extra) w(0, 'LAYER', 2, 'MARK_DO_NOT_CUT', 70, 0, 62, 6, 6, 'CONTINUOUS');
     w(0, 'ENDTAB', 0, 'ENDSEC');
     w(0, 'SECTION', 2, 'ENTITIES');
-    geo.outlines.concat(geo.slots, geo.marks || []).forEach(function (loop, i) {
+    geo.outlines.concat(geo.slots, marks).forEach(function (loop, i) {
       var L = i < geo.outlines.length + geo.slots.length ? layer(geo, loop) : 'MARK_DO_NOT_CUT';
       w(0, 'POLYLINE', 8, L, 66, 1, 10, 0, 20, 0, 30, 0, 70, 1);
       loop.forEach(function (p) { w(0, 'VERTEX', 8, L); xy(p, 10, 20); w(30, 0); });
@@ -87,6 +91,7 @@
       l.forEach(function (p) { w(0, 'VERTEX', 8, 'CREASE'); xy(p, 10, 20); w(30, 0); });
       w(0, 'SEQEND', 8, 'CREASE');
     });
+    tears.forEach(function (l) { w(0, 'LINE', 8, 'PERFORATION'); xy(l[0], 10, 20); w(30, 0); xy(l[1], 11, 21); w(31, 0); });
     w(0, 'ENDSEC', 0, 'EOF');
     return o.join('\r\n') + '\r\n';
   }
@@ -123,12 +128,13 @@
   function drawing(geo, bleed) {
     var o = ['0.25 w 0 J 0 j [] 0 d'];
     if (bleed) { o.push('0 0.59 0.24 RG'); printed(geo).forEach(function (l) { o.push(loopOps(G.offsetOutline(l, G.BLEED))); }); }
+    if (geo.marks) { o.push('0.54 0.17 0.89 RG'); geo.marks.forEach(function (s) { o.push(loopOps(s)); }); }
     o.push('1 0 0 RG');
     geo.outlines.concat(geo.slots).forEach(function (s) { o.push(loopOps(s)); });
     o.push('0 0 1 RG [3 2] 0 d');
     geo.creases.forEach(function (l) { o.push(loopOps(l, true)); });
+    if (geo.tears && geo.tears.length) { o.push('1 0.47 0 RG [1.5 1] 0 d'); geo.tears.forEach(function (l) { o.push(loopOps(l, true)); }); }
     o.push('[] 0 d');
-    if (geo.marks) { o.push('0.54 0.17 0.89 RG'); geo.marks.forEach(function (s) { o.push(loopOps(s)); }); }
     return o;
   }
   function testLine(x, y) {

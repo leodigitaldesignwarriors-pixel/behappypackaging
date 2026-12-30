@@ -54,7 +54,8 @@
 
   /* ---------- Tube: a row of walls joined by a glue flap inside the last one ----------
      walls: { id, label, w, top, bot } with top and bot measured from the middle. turn is the fold between walls.
-     The wall carrying the glue flap is cut short so the flap sits one board thickness inside. */
+     The wall carrying the glue flap is cut short so the flap sits one board thickness inside.
+     A wall can also have a sloping top (topA and topB at its two edges), extra fold lines, and tear lines (heights). */
   function tube(walls, r, turn, t, glue) {
     var nodes = [], e = t / Math.sin(turn), kind = [];
     walls.forEach(function (w, i) { kind[i] = i === r ? 'c' : i > r ? 'r' : 'l'; });
@@ -64,12 +65,14 @@
     function add(i, parent) {
       var w = walls[i], k = kind[i], u0 = k === 'c' ? -w.w / 2 : 0, u1 = u0 + w.w, p = [];
       if (i === 0) { if (k === 'c') u0 += e; else u1 -= e; }
-      p.push([u0, -w.bot], [u1, -w.bot], [u1, w.top]);
+      p.push([u0, -w.bot], [u1, -w.bot], [u1, w.topB == null ? w.top : w.topB]);
       if (w.notch) for (var a = 0; a <= 12; a++) p.push([(k === 'c' ? 0 : w.w / 2) + w.notch * Math.cos(a * Math.PI / 12), w.top - w.notch * Math.sin(a * Math.PI / 12)]);
-      p.push([u0, w.top]);
-      var n = { id: w.id, label: w.label, poly: p.map(map(k)), holes: (w.holes || []).map(function (h) { return h.map(map(k)); }) };
+      p.push([u0, w.topA == null ? w.top : w.topA]);
+      var n = { id: w.id, label: w.label, poly: p.map(map(k)), holes: (w.holes || []).map(function (h) { return h.map(map(k)); }),
+        folds: (w.folds || []).map(function (l) { return l.map(map(k)); }), tears: (w.tear || []).map(function (y) { return [[u0, y], [u1, y]].map(map(k)); }) };
       if (parent == null) { n.parent = null; n.at = [0, 0]; n.rot = 0; } else {
-        var q = walls[parent], hi = Math.min(w.top, q.top), lo = -Math.min(w.bot, q.bot), s = k === 'r' ? 1 : -1;
+        var q = walls[parent], a = k === 'r' ? w.topA : w.topB, b = k === 'r' ? q.topB : q.topA;
+        var hi = Math.min(a == null ? w.top : a, b == null ? q.top : b), lo = -Math.min(w.bot, q.bot), s = k === 'r' ? 1 : -1;
         n.parent = q.id; n.angle = turn; n.stage = [0, 0.45];
         n.at = kind[parent] === 'c' ? [s * q.w / 2, 0] : [0, q.w];
         n.rot = kind[parent] === 'c' ? -s * Q : 0;
@@ -97,19 +100,34 @@
   }
 
   /* ---------- Folding cartons ---------- */
+  /* Four base flaps that lock without glue (1-2-3 bottom), for walls ordered back, side, front, side. */
+  function snapBase(T, L, W, t) {
+    var Wc = W + t;
+    // The tongue of the front flap passes through the notch and rests on the back flap.
+    var wa = L - t - 1, na = L / 4, wb = L - 1;
+    T.flap(0, 'bottom', t / 2, { id: 'lock-back', label: 'Lock flap', stage: [0.45, 0.62],
+      poly: [[-wa / 2, 0], [wa / 2, 0], [wa / 2 - 1, W * 0.7], [na + 1, W * 0.7], [na, W * 0.45], [-na, W * 0.45], [-na - 1, W * 0.7], [-wa / 2 + 1, W * 0.7]] });
+    var sw = Wc - t / 2 - CLEAR - 1, sl = Math.min(W * 0.5, L / 4 - 1);
+    [1, 3].forEach(function (i) {
+      T.flap(i, 'bottom', Wc / 2 + (i === 1 ? 1 : -1) * (1 - t / 2 - CLEAR) / 2, { id: 'lock-side' + i, label: 'Side flap', stage: [0.55, 0.72], poly: trap(sw, sl, Math.min(sl * 0.5, sw / 4)) });
+    });
+    T.flap(2, 'bottom', L / 2 + t / 2, { id: 'lock-front', label: 'Lock flap', stage: [0.68, 0.95],
+      poly: [[-wb / 2, 0], [wb / 2, 0], [wb / 2 - 1, W * 0.5], [na - 1, W * 0.5], [na - 2, W * 0.75], [-na + 2, W * 0.75], [-na + 1, W * 0.5], [-wb / 2 + 1, W * 0.5]] });
+  }
+
   function carton(v, t, opt, bottom) {
     var L = v.l, W = v.w, H = v.h, Lc = L + t, Wc = W + t, h = H / 2;
     var bot = { tuck: [1.5, 0.5, 1.5], reverse: [1.5, 0.5, 1.5], snap: [0.5, 1.5, 2.5], auto: [2.5, 0.5, 2.5] }[bottom];
     var top = h + 1.5 * t, side = h + 0.5 * t;
     var T = tube([
       { id: 'back', label: 'Back', w: Lc, top: top, bot: h + bot[0] * t },
-      { id: 'right', label: 'Side', w: Wc, top: side, bot: h + bot[1] * t },
+      { id: 'right', label: 'Side', w: Wc, top: side, bot: h + bot[1] * t, holes: opt.cut && opt.cut.side },
       { id: 'front', label: 'Front', w: Lc, top: top, bot: h + bot[2] * t,
-        notch: opt.thumb ? Math.min(10, L / 5, H / 6) : 0, holes: opt.window ? [roundRect(Lc / 2, 0, L * 0.6, H * 0.5)] : [] },
-      { id: 'left', label: 'Side', w: Wc, top: side, bot: h + bot[1] * t }
+        notch: opt.thumb ? Math.min(10, L / 5, H / 6) : 0, holes: opt.cut ? opt.cut.front : opt.window ? [roundRect(Lc / 2, 0, L * 0.6, H * 0.5)] : [] },
+      { id: 'left', label: 'Side', w: Wc, top: side, bot: h + bot[1] * t, holes: opt.cut && opt.cut.side }
     ], 0, Q, t, { w: Math.min(15, W * 0.4), top: h - 1, bot: h - 1 });
 
-    var tuck = Math.min(20, Math.max(8, W * 0.25), H * 0.4), dust = Math.min(L / 2 - 1, W * 0.6, 60);
+    var tuck = Math.min(20, Math.max(8, W * 0.25), H * 0.4, opt.cut ? opt.cut.tuck : 99), dust = Math.min(L / 2 - 1, W * 0.6, 60);
     function lid(i, end, name) {   // closing panel with a tongue that slides behind the opposite wall
       T.flap(i, end, i ? L / 2 : t / 2, { id: name, label: name === 'top' ? 'Top' : 'Bottom', stage: [0.64, 0.95], poly: rect(-(L - CLEAR) / 2, 0, (L - CLEAR) / 2, W) });
       T.nodes.push({ id: name + '-tuck', label: 'Tuck', parent: name, at: [0, W], rot: 0, stage: [0.6, 0.86], poly: tongue(L - 2 * t - 1, tuck) });
@@ -122,18 +140,7 @@
     lid(0, 'top', 'top'); dusts('top', true);
     if (bottom === 'tuck') { lid(0, 'bottom', 'bottom'); dusts('bottom', true); }
     if (bottom === 'reverse') { lid(2, 'bottom', 'bottom'); dusts('bottom', false); }
-    if (bottom === 'snap') {
-      // The tongue of the front flap passes through the notch and rests on the back flap.
-      var wa = L - t - 1, na = L / 4, wb = L - 1;
-      T.flap(0, 'bottom', t / 2, { id: 'lock-back', label: 'Lock flap', stage: [0.45, 0.62],
-        poly: [[-wa / 2, 0], [wa / 2, 0], [wa / 2 - 1, W * 0.7], [na + 1, W * 0.7], [na, W * 0.45], [-na, W * 0.45], [-na - 1, W * 0.7], [-wa / 2 + 1, W * 0.7]] });
-      var sw = Wc - t / 2 - CLEAR - 1, sl = Math.min(W * 0.5, L / 4 - 1);
-      [1, 3].forEach(function (i) {
-        T.flap(i, 'bottom', Wc / 2 + (i === 1 ? 1 : -1) * (1 - t / 2 - CLEAR) / 2, { id: 'lock-side' + i, label: 'Side flap', stage: [0.55, 0.72], poly: trap(sw, sl, Math.min(sl * 0.5, sw / 4)) });
-      });
-      T.flap(2, 'bottom', L / 2 + t / 2, { id: 'lock-front', label: 'Lock flap', stage: [0.68, 0.95],
-        poly: [[-wb / 2, 0], [wb / 2, 0], [wb / 2 - 1, W * 0.5], [na - 1, W * 0.5], [na - 2, W * 0.75], [-na + 2, W * 0.75], [-na + 1, W * 0.5], [-wb / 2 + 1, W * 0.5]] });
-    }
+    if (bottom === 'snap') snapBase(T, L, W, t);
     if (bottom === 'auto') {
       // The corner triangle of each large flap is glued to the side flap, so the base opens by itself.
       var a = (L - t - 1) / 2, d1 = Math.min(W / 2 - CLEAR, a), d2 = W / 2 + Math.min(W * 0.15, 12), g = d1 / Math.SQRT2;
@@ -281,7 +288,8 @@
         return piece.map(function (n) {
           function w(p) { var q = G.apply(M[n.id], [p[0], p[1], 0]); return [q[0], q[1]]; }
           var h = n.parent ? hinge(n) : null;
-          return { n: n, poly: n.poly.map(w), holes: (n.holes || []).map(function (x) { return x.map(w); }), crease: h && [w([h[0], 0]), w([h[1], 0])] };
+          return { n: n, poly: n.poly.map(w), holes: (n.holes || []).map(function (x) { return x.map(w); }), crease: h && [w([h[0], 0]), w([h[1], 0])],
+            folds: (n.folds || []).map(function (x) { return x.map(w); }), tears: (n.tears || []).map(function (x) { return x.map(w); }) };
         });
       }
       var list = world(), s = span([].concat.apply([], list.map(function (x) { return x.poly; })));
@@ -296,13 +304,15 @@
     function page(p) { return [p[0] - b[0], b[3] - p[1]]; }
     var maps = {};   // panel position -> place on the sheet, as [origin, step for x, step for y]
     pieces.forEach(function (piece) { Object.assign(maps, sheetMaps(piece, b[0], b[3])); });
-    var geo = { nodes: nodes, width: b[2] - b[0], height: b[3] - b[1], page: maps, outlines: [], slots: [], creases: [], panels: [], area: 0 };
+    var geo = { nodes: nodes, width: b[2] - b[0], height: b[3] - b[1], page: maps, outlines: [], slots: [], creases: [], tears: [], panels: [], area: 0 };
     loops.forEach(function (list) {
       geo.outlines.push(G.outerLoop(list.map(function (x) { return x.poly.map(page); })));
       list.forEach(function (x) {
         var s = span(x.n.poly), poly = x.poly.map(page);
         x.holes.forEach(function (h) { geo.slots.push(h.map(page)); });
         if (x.crease) geo.creases.push(x.crease.map(page));
+        x.folds.forEach(function (l) { geo.creases.push(l.map(page)); });
+        x.tears.forEach(function (l) { geo.tears.push(l.map(page)); });
         geo.panels.push(label(x.n.label, [s[2] - s[0], s[3] - s[1]], poly));
         geo.area += area(poly);
       });
@@ -481,5 +491,6 @@
   /* Outside minus inside for each field. */
   function offsets(id, v, t) { var S = STYLES[id]; return S.off ? S.off(Object.assign({}, S.fixed, v), t) : {}; }
 
-  root.Boxes = { STYLES: STYLES, build: build, offsets: offsets };
+  root.Boxes = { STYLES: STYLES, build: build, offsets: offsets,
+    kit: { rect: rect, trap: trap, roundRect: roundRect, toward: toward, tube: tube, carton: carton, snapBase: snapBase, F: F, LWH: LWH, THIN: THIN } };
 })(typeof globalThis !== 'undefined' ? globalThis : window);
