@@ -72,6 +72,14 @@ export default function Header() {
             </button>
           </div>
 
+          {/* Static pages, so a plain link. Below xl the bar is full; the Products menu has the link there. */}
+          <a
+            href="/box-template-generator"
+            className="hidden whitespace-nowrap text-sm font-medium text-ink transition-colors hover:text-yellow-dim xl:block"
+          >
+            Box Templates
+          </a>
+
           {navLinks.map((link) => (
             <Link
               key={link.href}
