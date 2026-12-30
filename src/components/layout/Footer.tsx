@@ -53,6 +53,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-white/70">
               <li><Link href="/design-services" className="transition-colors hover:text-yellow">Design Services</Link></li>
               <li><Link href="/samples" className="transition-colors hover:text-yellow">Samples</Link></li>
+              <li><a href="/box-template-generator" className="transition-colors hover:text-yellow">Box Template Generator</a></li>
               <li><Link href="/our-process" className="transition-colors hover:text-yellow">Our Process</Link></li>
               <li><Link href="/sustainability" className="transition-colors hover:text-yellow">Sustainability</Link></li>
             </ul>

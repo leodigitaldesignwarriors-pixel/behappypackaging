@@ -52,5 +52,39 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...industryRoutes, ...productRoutes, ...blogRoutes];
+  // Static pages in public/box-template-generator.
+  const boxTemplateRoutes = [
+    "",
+    "/about",
+    "/auto-lock-bottom-box-template",
+    "/box-sleeve-template",
+    "/box-with-lid-template",
+    "/coffin-box-template",
+    "/collapsible-magnetic-box-template",
+    "/double-wall-drawer-box-template",
+    "/drawer-box-template",
+    "/hexagon-box-template",
+    "/hexagon-box-with-lid-template",
+    "/how-to-make-a-mailer-box",
+    "/magnetic-gift-box-template",
+    "/open-tray-template",
+    "/pillow-box-template",
+    "/pizza-slice-box-template",
+    "/polygon-tray-template",
+    "/pyramid-box-template",
+    "/reverse-tuck-end-box-template",
+    "/rigid-box-with-lid-template",
+    "/rigid-drawer-box-template",
+    "/shoulder-box-template",
+    "/snap-lock-bottom-box-template",
+    "/straight-tuck-end-box-template",
+    "/tapered-box-template",
+    "/triangle-box-template",
+  ].map((path) => ({
+    url: `${baseUrl}/box-template-generator${path}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...industryRoutes, ...productRoutes, ...boxTemplateRoutes, ...blogRoutes];
 }

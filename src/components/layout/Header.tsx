@@ -171,6 +171,14 @@ export default function Header() {
               >
                 Browse all products
               </Link>
+              {/* Static pages outside the app router, so a plain link. */}
+              <a
+                href="/box-template-generator"
+                data-cursor="Open"
+                className="ml-8 mt-6 inline-block text-sm font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4"
+              >
+                Free box template generator
+              </a>
             </div>
           </motion.div>
         )}
@@ -193,6 +201,12 @@ export default function Header() {
               >
                 Products
               </Link>
+              <a
+                href="/box-template-generator"
+                className="border-b border-black/10 py-3 text-lg font-heading font-semibold text-ink"
+              >
+                Box Templates
+              </a>
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
