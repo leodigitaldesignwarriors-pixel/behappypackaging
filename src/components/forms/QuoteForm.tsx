@@ -13,6 +13,7 @@ type Status = "idle" | "submitting" | "success" | "error";
 interface QuoteFormProps {
   initialProduct?: string;
   initialType?: QuoteType;
+  initialDetails?: string;
   className?: string;
 }
 
@@ -24,7 +25,7 @@ const typeLabels: Record<QuoteType, string> = {
   sample: "Sample Request",
 };
 
-export default function QuoteForm({ initialProduct = "", initialType = "manufacturing", className }: QuoteFormProps) {
+export default function QuoteForm({ initialProduct = "", initialType = "manufacturing", initialDetails = "", className }: QuoteFormProps) {
   const [type, setType] = useState<QuoteType>(initialType);
   const [product, setProduct] = useState(initialProduct);
   const [status, setStatus] = useState<Status>("idle");
@@ -154,6 +155,7 @@ export default function QuoteForm({ initialProduct = "", initialType = "manufact
           id="details"
           name="details"
           rows={4}
+          defaultValue={initialDetails}
           placeholder="Tell us about your product, timeline, or design needs…"
           className={inputClass(false)}
         />
