@@ -29,6 +29,7 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li><Link href="/box-styles" className="transition-colors hover:text-yellow">Box Styles</Link></li>
             </ul>
           </div>
 

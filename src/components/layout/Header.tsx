@@ -179,6 +179,14 @@ export default function Header() {
               >
                 Browse all products
               </Link>
+              <Link
+                href="/box-styles"
+                onClick={() => setProductsOpen(false)}
+                data-cursor="View"
+                className="ml-8 mt-6 inline-block text-sm font-semibold text-ink underline decoration-yellow decoration-2 underline-offset-4"
+              >
+                Browse by box style
+              </Link>
               {/* Static pages outside the app router, so a plain link. */}
               <a
                 href="/box-template-generator"
@@ -208,6 +216,13 @@ export default function Header() {
                 className="border-b border-black/10 py-3 text-lg font-heading font-semibold text-ink"
               >
                 Products
+              </Link>
+              <Link
+                href="/box-styles"
+                onClick={() => setMobileOpen(false)}
+                className="border-b border-black/10 py-3 text-lg font-heading font-semibold text-ink"
+              >
+                Box Styles
               </Link>
               <a
                 href="/box-template-generator"
