@@ -4806,6 +4806,574 @@ export const blogPosts: BlogPost[] = [
     "slug": "custom-retail-boxes-guide",
     "title": "Custom Retail Boxes: How to Choose Shelf-Ready Packaging for Your Products"
   },
+  {
+    "slug": "custom-gable-boxes-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2026-12-31",
+    "cover": "/images/blog/custom-gable-boxes-guide.svg",
+    "title": "Custom Gable Boxes: Sizes, Handle Strength and When a Carry Box Beats a Carton",
+    "seoTitle": "Custom Gable Boxes: Sizes, Handles & Uses Guide",
+    "excerpt": "Custom gable boxes from 300 units: how the handle closure works, sizing by product weight, retail vs gift uses, and samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "A gable box is the carry box with the peaked, barn-roof top and an integrated handle \u2014 the shape customers recognise from gift shops, bakeries and party favours. Custom gable boxes earn their place when the customer, not a courier, carries the product home: the handle is the feature, and everything else in the design has to protect it. This guide covers how the closure works, how to size a gable box by product and weight, and when a standard carton is the better buy."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Gable boxes sit in our [custom folding carton](/products/folding-carton) family; if your product ships rather than being carried, compare them with [custom mailer boxes](/products/mailer-boxes) before committing."
+      },
+      {
+        "type": "h2",
+        "text": "How a gable box closes \u2014 and where it fails"
+      },
+      {
+        "type": "p",
+        "text": "Two scored top panels fold up to meet at a ridge, and interlocking handle tabs slot together so the load transfers into the side walls. There is no separate lid and usually no glue at the top, which makes assembly fast and the box easy to open without tearing. The weak points are predictable: the handle slots tear if the board is too light for the load, the ridge gaps if the box is overfilled, and the base corners crush if heavy items concentrate in one spot. A well-specified gable box is therefore a weight decision first and a print decision second."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Product type",
+          "Typical footprint",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Party favours, small gifts",
+            "4 x 2.5 x 2.5 in to 6 x 3.5 x 3.5 in",
+            "Handle is decorative; light board is fine"
+          ],
+          [
+            "Candles, jars, bottled goods",
+            "6 x 4 x 4 in to 8 x 5 x 5 in",
+            "Glass needs an insert or divider so jars cannot strike"
+          ],
+          [
+            "Gift sets, apparel, hampers",
+            "8 x 5 x 5 in to 12 x 6 x 6 in",
+            "Test handle slots at full packed weight, not empty"
+          ],
+          [
+            "Retail carry-out",
+            "Sized to the largest SKU",
+            "Ridge must close flat; overfill reads as cheap"
+          ]
+        ],
+        "caption": "Typical custom gable box sizes. Inside height is measured to the shoulder, below the peaked top."
+      },
+      {
+        "type": "h2",
+        "text": "Sizing: footprint, shoulder height and weight"
+      },
+      {
+        "type": "p",
+        "text": "Measure your product's length, width and height, then add working clearance of roughly 1/8 inch per side so items drop in without forcing the walls. The critical dimension is shoulder height \u2014 the straight wall below where the roof panels begin. Anything taller than the shoulder pushes into the peak, stops the handle tabs engaging cleanly, and leaves a visible gap at the ridge. Weigh the fully packed box, including inserts and tissue, and tell your supplier that number: board grade and handle-slot reinforcement follow from it, not from the footprint alone."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/custom-gable-boxes-guide-detail.svg",
+        "alt": "Hand carrying a bright yellow custom gable box by its integrated top handle",
+        "width": 1600,
+        "height": 900,
+        "caption": "The handle carries the load \u2014 specify board grade by packed weight, and test it full."
+      },
+      {
+        "type": "h2",
+        "text": "Gable box vs tuck carton vs mailer"
+      },
+      {
+        "type": "p",
+        "text": "Choose a gable box when hand-carrying, gifting or event presentation is part of the product: wedding and party favours, retail gift sets, market stalls, and in-store carry-out. Choose a tuck-end folding carton when the box must stack tightly on a shelf, carry dense label panels, or pack efficiently into a shipper \u2014 the peaked top wastes cube in every outer carton. Choose a mailer when the parcel travels through a courier network, because gable handles snag, crush and offer no crush resistance. Many brands run both: a gable box for retail and events, a mailer for online orders, with shared artwork so the brand reads the same in both channels."
+      },
+      {
+        "type": "h2",
+        "text": "Designing the panels"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Front and back are your billboards: logo and product name belong on the straight wall, clear of the roof fold.",
+          "Keep critical text and faces away from the handle slots and ridge scores, where board flexes and print can crack.",
+          "Side panels suit ingredients, care instructions, QR codes and social handles.",
+          "If the inside will be seen when opened, ask about inside printing as an explicit line in your quote rather than assuming it \u2014 it changes the print setup.",
+          "One footprint across a range, with design changes only, usually beats a unique size per product on cost."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Unit cost follows box size, board grade, print coverage, quantity and any insert. Because gable boxes ship flat and assemble by hand, freight and storage are efficient, but assembly time at your end is real \u2014 factor it in for event volumes. We do not publish per-unit gable box prices because size and board interact; the useful comparison is a quote at 300, 500 and 1,000 units for your exact dimensions and packed weight. Order a sample first, pack it with the real product, and carry it around: handle comfort and slot strength only show up in the hand."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What is a gable box used for?",
+            "a": "Hand-carried retail, gift sets, party and wedding favours, market stalls and in-store carry-out \u2014 anywhere the customer carries the product and the integrated handle adds convenience and presentation."
+          },
+          {
+            "q": "How do I size a custom gable box?",
+            "a": "Product length and width plus about 1/8 inch clearance per side, and product height must sit below the shoulder where the roof panels start. Send packed weight as well as dimensions so board grade can be specified."
+          },
+          {
+            "q": "Can gable boxes be shipped by courier?",
+            "a": "They are not designed for it: handles snag and the peaked top crushes. Ship the gable box inside a protective outer carton, or use a mailer box for direct-to-customer orders."
+          },
+          {
+            "q": "Do gable boxes need inserts?",
+            "a": "For glass jars, bottles or multi-item sets, yes \u2014 a divider or platform stops items striking each other and spreads weight across the base. Light single items usually need only tissue."
+          },
+          {
+            "q": "What is the minimum order for custom gable boxes?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test handle strength with your real product first."
+          },
+          {
+            "q": "Can I print my logo on a gable box?",
+            "a": "Yes \u2014 front and back walls are the main logo panels. Keep artwork clear of handle slots and ridge scores, and design support is included when you order."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to carry your product properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your product dimensions, packed weight and logo artwork."
+      }
+    ]
+  },
+  {
+    "slug": "custom-pillow-boxes-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2026-12-31",
+    "cover": "/images/blog/custom-pillow-boxes-guide.svg",
+    "title": "Custom Pillow Boxes: The Small-Product Carton for Gifts, Jewellery and Samples",
+    "seoTitle": "Custom Pillow Boxes: Sizes, Uses & Sizing Guide",
+    "excerpt": "Custom pillow boxes from 300 units: how the curved carton works, what fits inside, sizing rules, retail uses, and samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "A pillow box is a one-piece folding carton with curved, tucking end flaps that give it a soft pillow silhouette. Custom pillow boxes are the small-product specialist: jewellery, cosmetics samples, confectionery-style gifts, accessories and event favours that need more presentation than a pouch but do not justify a rigid box. This guide explains how the structure behaves, what actually fits inside, and how to size one without the end flaps bulging or gaping."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Pillow boxes are a [folding carton](/products/folding-carton) structure; for rigid presentation of higher-value pieces, compare our [jewelry packaging](/industries/jewelry-packaging) options."
+      },
+      {
+        "type": "h2",
+        "text": "How a pillow box works"
+      },
+      {
+        "type": "p",
+        "text": "The carton ships flat, folds into a tube along scored lines, and each end closes with a curved flap that tucks in without glue or tape. That makes assembly quick and the opening experience clean \u2014 the flap lifts with a fingertip. The trade-offs are structural: the curved ends are not load-bearing, the box does not stack as squarely as a tuck carton, and anything heavy or sharp-cornered will push the flaps open. Pillow boxes suit light, soft or well-cushioned products, ideally with tissue or a small insert card so contents do not rattle."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Use",
+          "Typical size",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Jewellery, hair accessories",
+            "3 x 2 x 1 in to 4 x 3 x 1.5 in",
+            "Add a pad or card so pieces sit still"
+          ],
+          [
+            "Cosmetic samples, miniatures",
+            "4 x 3 x 1.5 in to 5 x 3.5 x 2 in",
+            "Bottles need cushioning; glass is the limit"
+          ],
+          [
+            "Gift cards, vouchers, favours",
+            "4 x 2.5 x 1 in to 6 x 4 x 2 in",
+            "Flat items slide \u2014 size close to the contents"
+          ],
+          [
+            "Scarves, ties, soft goods",
+            "6 x 4 x 2 in to 8 x 5 x 2.5 in",
+            "Soft fill supports the curve; avoid overstuffing"
+          ]
+        ],
+        "caption": "Typical custom pillow box sizes. Usable depth is less than the flat width suggests \u2014 see sizing notes."
+      },
+      {
+        "type": "h2",
+        "text": "Sizing rules that prevent bulging ends"
+      },
+      {
+        "type": "p",
+        "text": "Pillow box dimensions are usually quoted as length x width x depth of the finished box, but the curved profile means usable space tapers toward both ends. Keep your product at least 1/2 inch shorter than the box length so the flaps can tuck without riding on the contents, and treat depth as a maximum at the centre only. Measure the product with any tissue, pouch or card it will travel with. If the product is rigid and rectangular \u2014 a small bottle, a tin \u2014 test it in a sample: a box that looks right on a dimension chart can still force the flaps open in the hand."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/custom-pillow-boxes-guide-detail.svg",
+        "alt": "Hands opening a bright yellow custom pillow box at its curved end flap to reveal a small gift",
+        "width": 1600,
+        "height": 900,
+        "caption": "The curved end flap is the opening experience \u2014 and the part that fails first if the box is overfilled."
+      },
+      {
+        "type": "h2",
+        "text": "Pillow box vs tuck carton vs pouch"
+      },
+      {
+        "type": "p",
+        "text": "Choose a pillow box when presentation and a gift-like opening matter more than stacking: favours, samples, small accessories, seasonal gifting. Choose a tuck-end carton when the product needs square stacking, dense label panels, or shipping inside a mailer without movement. Choose a pouch when the product is soft, unbreakable and sold on minimalism. For e-commerce, a pillow box almost always travels inside a mailer or shipper \u2014 it is a presentation carton, not a transit container \u2014 so budget for the outer packaging as part of the same decision."
+      },
+      {
+        "type": "h2",
+        "text": "Designing a small canvas well"
+      },
+      {
+        "type": "list",
+        "items": [
+          "The centre of the front panel is the focal point; the curved ends distort artwork near the edges, so keep logos and faces central.",
+          "One strong colour or pattern reads better at small sizes than fine detail or small type.",
+          "Use the back panel for ingredients, care, or a short brand story; side areas suit social handles and QR codes.",
+          "A ribbon, belly band or sticker seal can finish the box and keep flaps closed in retail displays \u2014 price it as part of the pack, not an afterthought.",
+          "Standardise one or two sizes across a range; design changes are cheaper than new sizes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Unit cost follows size, board grade, print coverage and quantity; pillow boxes use modest board area, which keeps them economical at small sizes. The honest comparison is a quote at 300, 500 and 1,000 units for your exact size \u2014 we do not publish per-unit prices because those variables interact. Sample first with the real product and any tissue or card: flap behaviour, rattle and print position only show up in a physical box."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What are pillow boxes used for?",
+            "a": "Small, light products that benefit from gift-like presentation: jewellery, accessories, cosmetic samples, gift cards, event favours and soft goods."
+          },
+          {
+            "q": "How do I size a custom pillow box?",
+            "a": "Product length at least 1/2 inch shorter than box length so end flaps tuck cleanly, with depth treated as a centre maximum. Measure the product with its tissue, pouch or card included."
+          },
+          {
+            "q": "Do pillow boxes need glue or tape?",
+            "a": "No \u2014 the curved end flaps tuck in without adhesive. A sticker seal or ribbon is optional, mainly for retail display security."
+          },
+          {
+            "q": "Can pillow boxes be shipped direct to customers?",
+            "a": "Not on their own. They are presentation cartons; ship them inside a mailer or protective outer carton with cushioning."
+          },
+          {
+            "q": "What is the minimum order for custom pillow boxes?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted."
+          },
+          {
+            "q": "Can I print my logo on a pillow box?",
+            "a": "Yes. Keep the logo centred on the front panel, clear of the curved ends where artwork distorts, and design support is included when you order."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to box the small things properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your product dimensions and logo artwork."
+      }
+    ]
+  },
+  {
+    "slug": "custom-perfume-boxes-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2026-12-31",
+    "cover": "/images/blog/custom-perfume-boxes-guide.svg",
+    "title": "Custom Perfume Boxes: Protecting Glass, Presenting Fragrance, Labelling Correctly",
+    "seoTitle": "Custom Perfume Boxes: Sizes, Inserts & Labels Guide",
+    "excerpt": "Custom perfume boxes from 300 units: bottle sizing, inserts for glass, rigid vs folding carton, label panels, and samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Perfume is glass, liquid and brand theatre in one small object, and custom perfume boxes have to serve all three. The bottle must not move, leak onto the board, or arrive with a scratched cap; the box must look like the price on the shelf; and the panels must carry ingredient, volume and safety information that fragrance labelling requires. This guide covers sizing around real bottles, insert choices, rigid versus folding carton, and what to put on each panel."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Perfume sits within our [cosmetic and beauty packaging](/industries/cosmetic-beauty-packaging) range, in either a [folding carton](/products/folding-carton) or a [rigid box](/products/rigid) depending on positioning."
+      },
+      {
+        "type": "h2",
+        "text": "Size around the bottle, cap included"
+      },
+      {
+        "type": "p",
+        "text": "Measure the filled bottle at its widest points with the cap on: body width and depth, total height, and where the shoulder and sprayer sit. Inside box dimensions start at those measurements plus clearance for the insert \u2014 a bottle held by a collar or platform needs room for the insert walls, not just the glass. Weight matters too: a filled 100 ml bottle is dense for its size, so base strength and insert support decide whether the box survives retail handling and shipping. Send bottle dimensions and filled weight with any quote request; fragrance names and millilitres alone do not size a box."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Format",
+          "Best for",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Folding carton + insert",
+            "Core ranges, retail shelves, e-commerce in a mailer",
+            "Insert is doing the protection \u2014 specify it, do not skip it"
+          ],
+          [
+            "Rigid two-piece box",
+            "Premium, gifting, limited editions",
+            "Higher unit cost; justify with price point"
+          ],
+          [
+            "Rigid magnetic box",
+            "Discovery sets, gift collections",
+            "Best opening experience; heaviest option"
+          ],
+          [
+            "Sleeve over plain carton",
+            "Seasonal or scent variants",
+            "Core box must still protect glass on its own"
+          ]
+        ],
+        "caption": "Custom perfume box formats compared. Glass protection comes from the insert in every format."
+      },
+      {
+        "type": "h2",
+        "text": "Inserts: the part that actually protects glass"
+      },
+      {
+        "type": "p",
+        "text": "A perfume bottle in an empty box will chip, scratch and eventually break, however thick the board. Inserts hold the bottle off the walls and floor: a collar around the neck or shoulder, a platform with a bottle-shaped cut-out, or a full tray for sets. The insert also creates the reveal when the lid opens, presenting the bottle upright instead of lying in tissue. For discovery sets of small vials, a divided tray with individual cells stops glass touching glass. Specify insert material and fit in your quote, and test with a filled bottle \u2014 an empty display bottle weighs far less and hides movement."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/custom-perfume-boxes-guide-detail.svg",
+        "alt": "Open custom perfume box with a fitted insert holding a plain glass perfume bottle upright",
+        "width": 1600,
+        "height": 900,
+        "caption": "The insert holds the bottle still and creates the reveal \u2014 it is protection and presentation in one part."
+      },
+      {
+        "type": "h2",
+        "text": "Rigid vs folding carton for fragrance"
+      },
+      {
+        "type": "p",
+        "text": "A printed folding carton with a good insert is the retail workhorse: it stacks, carries full label panels, and ships inside a mailer for online orders. A rigid box buys weight, a slower opening, and gift-readiness, at a materially higher unit cost \u2014 the right trade for premium and gifting lines, hard to justify for a core range competing on shelf price. Many fragrance brands run both on one artwork system: folding carton for the core scent, rigid for the gift set. Whichever you choose, the retail box is not the shipping container; online orders need a protective outer mailer with cushioning."
+      },
+      {
+        "type": "h2",
+        "text": "Panels and labelling"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Front: brand, fragrance name, concentration (such as eau de parfum) and net volume, readable at shelf distance.",
+          "Back: ingredients, directions and warnings as your market requires, plus business name and address.",
+          "Fragrance allergen and safety labelling rules differ by market \u2014 confirm current requirements for where you sell before artwork is finalised.",
+          "Keep mandatory text legible and uncovered by seals, sleeves or stickers.",
+          "Batch or lot coding space: plan where it will be printed or applied before the design is locked."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Unit cost follows format first \u2014 folding carton versus rigid \u2014 then box size, board, print coverage, insert complexity and quantity. We do not publish per-unit perfume box prices; compare quotes at 300, 500 and 1,000 units for your bottle and format. Sample with a filled bottle, shake the packed box and listen for movement, then drop-test the full parcel configuration you will actually ship."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What size box does my perfume bottle need?",
+            "a": "Inside dimensions start at the capped bottle's widest measurements plus room for the insert walls. Send body width, depth, capped height and filled weight rather than millilitres alone."
+          },
+          {
+            "q": "Do perfume boxes need an insert?",
+            "a": "For glass, yes. A collar, platform or tray holds the bottle off the box walls and floor and stops movement that chips glass and scratches caps."
+          },
+          {
+            "q": "Rigid or folding carton for perfume?",
+            "a": "Folding carton with an insert for core retail ranges; rigid for premium, gifting and limited editions where the opening experience supports the price."
+          },
+          {
+            "q": "What must go on a perfume box label?",
+            "a": "Brand, fragrance name, concentration and net volume on the front; ingredients, warnings and business details as your market requires. Confirm current fragrance labelling rules before finalising artwork."
+          },
+          {
+            "q": "What is the minimum order for custom perfume boxes?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test fit with a filled bottle first."
+          },
+          {
+            "q": "Can a perfume retail box ship direct to customers?",
+            "a": "Not safely on its own. Ship it inside a protective mailer with cushioning and drop-test the packed parcel."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to box your fragrance properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your capped bottle dimensions, filled weight and logo artwork."
+      }
+    ]
+  },
+  {
+    "slug": "custom-shoe-boxes-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2026-12-31",
+    "cover": "/images/blog/custom-shoe-boxes-guide.svg",
+    "title": "Custom Shoe Boxes: Sizing by Footwear Type, Stacking Strength and Retail Labels",
+    "seoTitle": "Custom Shoe Boxes: Sizes, Strength & Labels Guide",
+    "excerpt": "Custom shoe boxes from 300 units: sizing for sneakers, heels and boots, board strength for stacking, label panels, and samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "A shoe box is warehouse equipment disguised as branding. It must stack in a stockroom without collapsing, survive being pulled from the middle of a pile, carry size and style labels staff can read at a glance, and still look like the brand when the customer carries it home. Custom shoe boxes fail when any one of those jobs is forgotten \u2014 usually strength, because a box that looks perfect empty can fold under six boxes above it. This guide covers sizing by footwear type, structure choices, and the label system that keeps retail operations sane."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Shoe boxes are typically a sturdy [folding carton](/products/folding-carton) or corrugated structure; for direct-to-customer shipping, pair them with [custom mailer boxes](/products/mailer-boxes) or a protective shipper."
+      },
+      {
+        "type": "h2",
+        "text": "Size by footwear type, not by shoe size alone"
+      },
+      {
+        "type": "p",
+        "text": "Measure the pair as packed, with tissue and any inserts: length toe to heel, width across both shoes side by side, and height at the tallest point \u2014 heel, tongue or boot shaft. Allow working clearance so shoes drop in without forcing the walls, but not so much that they slide and scuff each other. One box size per footwear family is normal; one size for everything from sandals to boots wastes freight and stockroom space on every small pair. If you sell across a wide size run, two or three box footprints usually cover it."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Footwear",
+          "Typical box footprint",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Sneakers / trainers",
+            "12-13 x 8-9 x 4.5-5 in",
+            "Tongue height; tissue adds bulk"
+          ],
+          [
+            "Heels / dress shoes",
+            "11-12 x 7-8 x 4-4.5 in",
+            "Heel point loads \u2014 base strength matters"
+          ],
+          [
+            "Sandals / flats",
+            "11-12 x 7 x 3.5-4 in",
+            "Shallow box stacks well; avoid over-sizing"
+          ],
+          [
+            "Boots",
+            "13-14 x 10-11 x 5-6 in and up",
+            "Shaft fold decides height; heaviest pairs"
+          ]
+        ],
+        "caption": "Typical custom shoe box sizes. Always confirm against your packed pair, tissue included."
+      },
+      {
+        "type": "h2",
+        "text": "Structure and stacking strength"
+      },
+      {
+        "type": "p",
+        "text": "The classic two-piece shoe box \u2014 base tray plus separate lid \u2014 stacks squarely, opens fully for display, and lets staff check contents without unfolding anything. One-piece tuck or crash-lock styles use less board and ship flatter, but are slower to open and reseal in store. Whichever structure you choose, board grade must be specified for the stack: the bottom box in a stockroom pile carries everything above it, and humidity weakens board over time. Ask how the box performs stacked at your real pile height with real pairs inside, and test a sample that way \u2014 empty-box rigidity proves little."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/custom-shoe-boxes-guide-detail.svg",
+        "alt": "Open bright yellow custom shoe box with tissue paper and sneakers inside, lid beside it",
+        "width": 1600,
+        "height": 900,
+        "caption": "Test the box packed and stacked, not empty \u2014 stockroom piles are where weak board shows up."
+      },
+      {
+        "type": "h2",
+        "text": "The label system staff actually use"
+      },
+      {
+        "type": "list",
+        "items": [
+          "End panel: style name or SKU, size, colour and barcode \u2014 readable when boxes are shelved end-out.",
+          "Keep the size in the largest type on the label; it is what staff scan for.",
+          "One label position across the whole range, so eyes learn where to look.",
+          "Plan whether labels are printed on the box, applied as stickers, or both \u2014 printed size information locks you into size-specific box stock.",
+          "Front and lid carry the brand; the end panel carries operations. Do not let branding crowd out the size."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Retail, e-commerce and returns"
+      },
+      {
+        "type": "p",
+        "text": "In store, the shoe box is storage, display and carry-home packaging in one. Online, it needs protection: a retail shoe box shipped bare arrives scuffed, crushed at corners, and covered in courier labels, which reads as carelessness on a considered purchase. Ship it inside a mailer or shipper sized to the shoe box, with minimal void so it cannot slide. Returns argue for the same outer packaging being reusable or replaceable, and for the shoe box itself opening without tearing, so returned pairs can be resold in their original box."
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Unit cost follows structure, box size, board grade, print coverage and quantity; larger boot boxes use materially more board and freight cube than sneaker boxes. We do not publish per-unit shoe box prices \u2014 compare quotes at 300, 500 and 1,000 units per size for your exact dimensions. Sample each size, pack real pairs, stack them at stockroom height, and pull the middle box out: that test predicts retail life better than any specification sheet."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What size shoe box do I need?",
+            "a": "Measure the packed pair with tissue: toe-to-heel length, width across both shoes, and height at the tallest point. Typical sneaker boxes run 12-13 x 8-9 x 4.5-5 inches, but your footwear decides."
+          },
+          {
+            "q": "Two-piece or one-piece shoe box?",
+            "a": "Two-piece base-and-lid stacks squarely and opens fully for retail display. One-piece styles ship flatter and use less board, but open and reseal more slowly in store."
+          },
+          {
+            "q": "How strong does a shoe box need to be?",
+            "a": "Strong enough for the bottom of your real stockroom stack, packed with real pairs. Specify board grade by stack height and pair weight, and test a sample under load."
+          },
+          {
+            "q": "Where should size labels go?",
+            "a": "On the end panel, in one consistent position across the range, with size in the largest type and barcode alongside \u2014 readable when boxes are shelved end-out."
+          },
+          {
+            "q": "What is the minimum order for custom shoe boxes?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test fit and stacking first."
+          },
+          {
+            "q": "Can shoe boxes ship direct to customers?",
+            "a": "Ship the retail shoe box inside a protective mailer or shipper. A bare shoe box arrives scuffed and label-covered, which undermines the purchase."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to box your range properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your packed-pair dimensions per size and logo artwork."
+      }
+    ]
+  },
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
@@ -4920,4 +5488,8 @@ export const blogInternalLinks: Record<string, { href: string; label: string }[]
   "magnetic-gift-boxes-guide": [{ href: "/products/rigid", label: "custom rigid gift boxes" }, { href: "/products/box-inserts", label: "gift box inserts" }, { href: "/blog/custom-jewelry-boxes-guide", label: "custom jewelry boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
   "custom-soap-boxes-guide": [{ href: "/industries/cosmetic-beauty-packaging", label: "cosmetic and beauty packaging" }, { href: "/products/folding-carton", label: "custom folding cartons for soap" }, { href: "/blog/skincare-box-packaging-guide", label: "skincare box packaging guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
   "custom-retail-boxes-guide": [{ href: "/products/folding-carton", label: "custom retail folding cartons" }, { href: "/products/display", label: "display packaging for retail" }, { href: "/blog/custom-soap-boxes-guide", label: "custom soap boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
+  "custom-gable-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/products/mailer-boxes", label: "custom mailer boxes for shipping" }, { href: "/blog/custom-pillow-boxes-guide", label: "custom pillow boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "custom-pillow-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/industries/jewelry-packaging", label: "custom jewelry packaging" }, { href: "/blog/custom-gable-boxes-guide", label: "custom gable boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "custom-perfume-boxes-guide": [ { href: "/industries/cosmetic-beauty-packaging", label: "cosmetic and beauty packaging" }, { href: "/products/rigid", label: "custom rigid perfume boxes" }, { href: "/blog/skincare-box-packaging-guide", label: "skincare box packaging guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "custom-shoe-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/products/mailer-boxes", label: "custom mailer boxes for shipping" }, { href: "/blog/custom-retail-boxes-guide", label: "custom retail boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
 };
