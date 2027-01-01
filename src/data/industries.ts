@@ -62,7 +62,7 @@ export const cosmeticBeauty: IndustryLanding = {
     },
     {
       heading: "Low minimums, samples first, fast delivery",
-      body: "Every design starts at a 300-unit minimum, so you can launch a new shade or a limited run without committing to thousands of boxes. Samples are available from $150 depending on product size, printed or unprinted, so you can check structure and colour before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK and Canada. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
+      body: "Every design starts at a 300-unit minimum, so you can launch a new shade or a limited run without committing to thousands of boxes. Samples are available from $150 depending on product size, printed or unprinted, so you can check structure and colour before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK, Canada and Europe. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
       links: [
         { label: "Request samples", href: "/samples" },
         { label: "Get a free quote", href: "/get-a-quote" },
@@ -88,7 +88,7 @@ export const cosmeticBeauty: IndustryLanding = {
     {
       question: "How long does production and delivery take?",
       answer:
-        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK and Canada with tracking on every order.",
+        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK, Canada and Europe with tracking on every order.",
     },
     {
       question: "Which box style suits a skincare set?",
@@ -144,7 +144,7 @@ export const foodBeverage: IndustryLanding = {
     },
     {
       heading: "Low minimums, samples first, fast delivery",
-      body: "Every design starts at a 300-unit minimum, so a new flavour or a market-stall test run stays affordable. Samples are available from $150 depending on product size, printed or unprinted, so you can check fit and print before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK and Canada. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521. Tell us how your product is packed and sold, and we will recommend the right structure for it.",
+      body: "Every design starts at a 300-unit minimum, so a new flavour or a market-stall test run stays affordable. Samples are available from $150 depending on product size, printed or unprinted, so you can check fit and print before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK, Canada and Europe. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521. Tell us how your product is packed and sold, and we will recommend the right structure for it.",
       links: [
         { label: "Request samples", href: "/samples" },
         { label: "Get a free quote", href: "/get-a-quote" },
@@ -170,7 +170,7 @@ export const foodBeverage: IndustryLanding = {
     {
       question: "How long does production and delivery take?",
       answer:
-        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK and Canada with tracking on every order.",
+        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK, Canada and Europe with tracking on every order.",
     },
     {
       question: "Which format suits coffee, tea or chocolate?",
@@ -225,7 +225,7 @@ export const candle: IndustryLanding = {
     },
     {
       heading: "Low minimums, samples first, fast delivery",
-      body: "Every design starts at a 300-unit minimum, so a new scent or seasonal run stays affordable. Samples are available from $150 depending on product size, printed or unprinted, so you can check fit and print before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK and Canada. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
+      body: "Every design starts at a 300-unit minimum, so a new scent or seasonal run stays affordable. Samples are available from $150 depending on product size, printed or unprinted, so you can check fit and print before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK, Canada and Europe. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
       links: [
         { label: "Request samples", href: "/samples" },
         { label: "Get a free quote", href: "/get-a-quote" },
@@ -251,7 +251,7 @@ export const candle: IndustryLanding = {
     {
       question: "How long does production and delivery take?",
       answer:
-        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK and Canada with tracking on every order.",
+        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK, Canada and Europe with tracking on every order.",
     },
     {
       question: "Which box style suits a candle gift set?",
@@ -306,7 +306,7 @@ export const jewelry: IndustryLanding = {
     },
     {
       heading: "Low minimums, samples first, fast delivery",
-      body: "Every design starts at a 300-unit minimum, so a new collection can launch with its own box. Samples are available from $150 depending on product size, printed or unprinted, so you can check structure and presentation before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK and Canada. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
+      body: "Every design starts at a 300-unit minimum, so a new collection can launch with its own box. Samples are available from $150 depending on product size, printed or unprinted, so you can check structure and presentation before production. Once artwork is approved, orders arrive in 12–15 days door-to-door across the USA, UK, Canada and Europe. We are online-only — published address 1500 N Grant St Ste C, Denver, CO 80203, United States — and reachable at +1 (672) 273-0521.",
       links: [
         { label: "Request samples", href: "/samples" },
         { label: "Get a free quote", href: "/get-a-quote" },
@@ -332,7 +332,7 @@ export const jewelry: IndustryLanding = {
     {
       question: "How long does production and delivery take?",
       answer:
-        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK and Canada with tracking on every order.",
+        "Most orders arrive 12–15 days door-to-door from final artwork approval. We ship to the USA, UK, Canada and Europe with tracking on every order.",
     },
     {
       question: "Which format suits a jewelry set?",

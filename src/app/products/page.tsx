@@ -11,7 +11,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = pageMetadata({
   title: "Custom Packaging Products & Boxes",
   description:
-    "Browse custom folding cartons, rigid and corrugated boxes, displays, labels, bags and pouches. 300-unit minimums, free design support, 12–15 day delivery to USA, UK & Canada.",
+    "Browse custom folding cartons, rigid and corrugated boxes, displays, labels, bags and pouches. 300-unit minimums, free design support, 12–15 day delivery to USA, UK, Canada & Europe.",
   path: "/products",
 });
 

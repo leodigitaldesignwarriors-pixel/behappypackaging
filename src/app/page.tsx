@@ -133,7 +133,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <Reveal stagger={0.1} className="grid grid-cols-2 gap-8 text-center lg:grid-cols-4">
           <StatBlock value={siteConfig.yearsInBusiness} suffix="+" label="Years in business" />
-          <StatBlock value={3} label="Countries served" caption="USA · UK · Canada" />
+          <StatBlock value={4} label="Regions served" caption="USA · UK · Canada · Europe" />
           <StatBlock value={siteConfig.moq} label="Unit minimum order" />
           <StatBlock value={siteConfig.turnaround.max} suffix=" days" label="Avg. turnaround" caption="12–15 days door-to-door" />
         </Reveal>
