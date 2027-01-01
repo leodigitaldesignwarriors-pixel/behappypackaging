@@ -78,7 +78,7 @@ export const organizationSchema = {
     postalCode: "80203",
     addressCountry: "US",
   },
-  areaServed: ["US", "GB", "CA"],
+  areaServed: ["US", "GB", "CA", { "@type": "Place", name: "Europe" }],
   sameAs: [siteConfig.social.instagram, siteConfig.social.linkedin],
   openingHoursSpecification: [
     {
@@ -123,7 +123,7 @@ export function serviceSchema({
     description,
     url: `${baseUrl}${path}`,
     provider: { "@id": `${baseUrl}/#organization` },
-    areaServed: ["US", "GB", "CA"],
+    areaServed: ["US", "GB", "CA", { "@type": "Place", name: "Europe" }],
   };
 }
 

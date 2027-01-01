@@ -7,7 +7,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = pageMetadata({
   title: "Shipping Policy",
   description:
-    "We ship custom packaging to the USA, UK and Canada via DHL, FedEx and USPS, 12–15 days door-to-door after final artwork approval. Read our shipping policy.",
+    "We ship custom packaging to the USA, UK, Canada and Europe via DHL, FedEx and USPS, 12–15 days door-to-door after final artwork approval. Read our shipping policy.",
   path: "/shipping-policy",
 });
 

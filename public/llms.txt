@@ -1,6 +1,6 @@
 # Be Happy Packaging
 
-> Be Happy Packaging (behappypackaging.com) is an online-only custom packaging company serving businesses in the United States. It makes custom printed packaging including mailer boxes, folding cartons, rigid boxes, mailer bags, and industry packaging for cosmetic/beauty, food/beverage, candle and jewelry brands.
+> Be Happy Packaging (behappypackaging.com) is an online-only custom packaging company serving businesses in the United States, United Kingdom, Canada and Europe. It makes custom printed packaging including mailer boxes, folding cartons, rigid boxes, mailer bags, and industry packaging for cosmetic/beauty, food/beverage, candle and jewelry brands.
 
 ## Key facts
 
@@ -9,6 +9,7 @@
 - Address: 1500 N Grant St Ste C, Denver, CO 80203, United States (online-only; customers cannot visit this address)
 - Phone: +1 (672) 273-0521
 - Hours: 24/7 except occasional holidays
+- Service regions: United States, United Kingdom, Canada and Europe
 - Website: https://www.behappypackaging.com/
 
 ## Main pages

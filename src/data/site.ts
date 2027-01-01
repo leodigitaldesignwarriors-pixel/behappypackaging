@@ -12,7 +12,7 @@ export const siteConfig = {
   basedIn: "USA",
   moq: 300,
   turnaround: { min: 12, max: 15, unit: "days" },
-  shipsTo: ["USA", "UK", "Canada"] as const,
+  shipsTo: ["USA", "UK", "Canada", "Europe"] as const,
   paymentMethods: "All major credit & debit cards accepted",
   shippingPartners: ["DHL", "FedEx", "USPS"] as const,
   samples: {
@@ -98,7 +98,7 @@ export const siteConfig = {
     },
   ],
   announcements: [
-    "Free shipping on orders within the USA, UK & Canada",
+    "Free shipping on orders within the USA, UK, Canada & Europe",
     "12–15 day door-to-door delivery",
     "Try before you commit — samples from $150",
   ],
@@ -111,7 +111,7 @@ export const siteConfig = {
   ],
   stats: [
     { value: 10, suffix: "+", label: "Years in business" },
-    { value: 3, suffix: "", label: "Countries served (USA, UK, Canada)" },
+    { value: 4, suffix: "", label: "Regions served (USA, UK, Canada, Europe)" },
     { value: 300, suffix: "", label: "Unit minimum order" },
     { value: 15, suffix: " days", label: "Door-to-door delivery (12–15 days)" },
   ],
@@ -201,7 +201,7 @@ export const siteConfig = {
     {
       question: "Where do you ship?",
       answer:
-        "We currently ship to the USA, UK, and Canada using DHL, FedEx, and USPS, with tracking provided on every order.",
+        "We currently ship to the USA, UK, Canada, and Europe using DHL, FedEx, and USPS, with tracking provided on every order.",
     },
     {
       question: "Can I get a sample before ordering?",

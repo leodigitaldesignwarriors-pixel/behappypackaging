@@ -261,7 +261,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Do you work with brands outside Dallas?",
-            a: "Yes. Dallas and DFW are where most of our rigid box clients are, but the process is the same wherever you ship. We deliver to the USA, UK and Canada.",
+            a: "Yes. Dallas and DFW are where most of our rigid box clients are, but the process is the same wherever you ship. We deliver to the USA, UK, Canada and Europe.",
           },
         ],
       },
@@ -435,7 +435,7 @@ export const blogPosts: BlogPost[] = [
           },
           {
             q: "Do you work with brands outside Dallas?",
-            a: "Yes. Dallas and DFW are where most of our beauty clients are, but the process is identical wherever you ship. We deliver to the USA, UK and Canada.",
+            a: "Yes. Dallas and DFW are where most of our beauty clients are, but the process is identical wherever you ship. We deliver to the USA, UK, Canada and Europe.",
           },
         ],
       },
@@ -812,7 +812,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       { type: "p", text: "Watch for: a supplier who gives a single number for the whole process without being asked to break it down. Either they have not thought about it, or they are quoting the fastest leg and letting you assume the rest." },
-      { type: "p", text: "Our answer: 12–15 days door to door from final artwork approval, shipping from our facility to the US, UK or Canada. Everything before approval — quoting, dieline, your artwork, proofing, sampling — sits on top of that, and the artwork stage is usually the longest because it sits with you. There is a full stage-by-stage breakdown in [custom rigid boxes in Dallas](/blog/rigid-boxes-dallas)." },
+      { type: "p", text: "Our answer: 12–15 days door to door from final artwork approval, shipping from our facility to the US, UK, Canada or Europe. Everything before approval — quoting, dieline, your artwork, proofing, sampling — sits on top of that, and the artwork stage is usually the longest because it sits with you. There is a full stage-by-stage breakdown in [custom rigid boxes in Dallas](/blog/rigid-boxes-dallas)." },
 
       { type: "h2", text: "3. What does your proofing process look like, and what does a sample cost?" },
       { type: "p", text: "There are three different things suppliers call a \"proof\", and they are not interchangeable." },
@@ -838,7 +838,7 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "The distinction matters for three practical reasons. A broker's minimum is the factory's minimum plus their margin, and they cannot flex it. Their lead time includes a relay in both directions. And when something goes wrong, they are negotiating on your behalf rather than fixing it." },
       { type: "p", text: "Two follow-ups that settle it quickly: \"Can you send a photo of my job on your line?\" A factory can; a broker has to ask someone. And \"Who do I talk to if the colour is off mid-run?\" A factory names a person or a role; a broker describes a process." },
       { type: "p", text: "Watch for: stock photography of a factory floor with no company signage, and a reluctance to say where production actually happens." },
-      { type: "p", text: "Our answer: printing, lamination, foiling, die-cutting, gluing and assembly all happen in our own facility in Lahore, Pakistan. We are a manufacturer, not a broker, and we ship to the USA, UK and Canada. That is the reason a 300-unit minimum is possible to offer at all — see [our process](/our-process)." },
+      { type: "p", text: "Our answer: printing, lamination, foiling, die-cutting, gluing and assembly all happen in our own facility in Lahore, Pakistan. We are a manufacturer, not a broker, and we ship to the USA, UK, Canada and Europe. That is the reason a 300-unit minimum is possible to offer at all — see [our process](/our-process)." },
 
       { type: "h2", text: "5. Can you design the packaging, or only print what I send?" },
       { type: "p", text: "There is a large gap between a supplier who prints files and one who will design the thing with you, and it changes what you need to have ready before you start." },
@@ -886,7 +886,7 @@ export const blogPosts: BlogPost[] = [
       },
       { type: "p", text: "Where it makes little difference: everything else. Artwork is a file. Proofs are PDFs. Printed samples go in a courier bag. For a launch planned six to eight weeks out, the lead time gap stops mattering, and the cost gap usually does not." },
       { type: "p", text: "The thing that matters far more than a supplier's zip code is whether they print your boxes themselves. A local broker is still a broker. An overseas factory still answers question 4 specifically. Judge on the seven answers, not the postcode." },
-      { type: "p", text: "Our answer: we are a manufacturer in Lahore, Pakistan, shipping to the USA, UK and Canada, with DHL, FedEx and USPS. Most of our US clients are in Dallas and DFW. If your deadline is inside two weeks, buy local — we will tell you that rather than take the order." },
+      { type: "p", text: "Our answer: we are a manufacturer in Lahore, Pakistan, shipping to the USA, UK, Canada and Europe, with DHL, FedEx and USPS. Most of our US clients are in Dallas and DFW. If your deadline is inside two weeks, buy local — we will tell you that rather than take the order." },
 
       { type: "h2", text: "A scoring sheet you can actually fill in" },
       { type: "p", text: "Send the same seven questions to two or three suppliers on the same day, then fill this in from their replies. Score each answer 0, 1 or 2." },
@@ -3551,7 +3551,7 @@ export const blogPosts: BlogPost[] = [
     author: "Be Happy Packaging Team",
     body: [
       { type: "p", text: "If you run a small product brand, custom packaging usually feels like a trap with two exits: order thousands of boxes you may never use, or keep shipping in plain stock packaging that says nothing about your brand. A 300-unit minimum changes that maths. It is small enough to test a design, a size, and a product line — and large enough that the boxes are genuinely yours, printed with your artwork and built around your product." },
-      { type: "p", text: "We are an online-only custom packaging manufacturer: design support and samples by post, 12–15 day door-to-door delivery, shipping across the USA, UK, and Canada. This guide explains how to use a 300-unit first run well, what to order first, and how to avoid the overordering mistakes that tie up cash in cardboard." },
+      { type: "p", text: "We are an online-only custom packaging manufacturer: design support and samples by post, 12–15 day door-to-door delivery, shipping across the USA, UK, Canada, and Europe. This guide explains how to use a 300-unit first run well, what to order first, and how to avoid the overordering mistakes that tie up cash in cardboard." },
       { type: "h2", text: "Why 300 units is the small-business sweet spot" },
       {
         type: "figure",
@@ -3614,7 +3614,7 @@ export const blogPosts: BlogPost[] = [
         { q: "What is the minimum order for custom packaging?", a: "Our minimum is 300 units per design. That applies across mailer boxes, folding cartons, rigid boxes, and most other formats, so a small brand can launch one design without committing to thousands." },
         { q: "Can I mix designs within 300 units?", a: "Minimums are per design because each design needs its own setup. If you have several variants, start with the best seller at 300 units and add variants on the reorder once the format is proven." },
         { q: "How much does a sample cost?", a: "Samples start from $150 depending on product size, printed or unprinted. A printed sample shows your artwork on the real structure before you commit to a full run." },
-        { q: "How long does delivery take?", a: "Door-to-door delivery is typically 12–15 days after artwork approval, shipping to the USA, UK, and Canada. We are online-only, so samples and orders arrive by post rather than pickup." },
+        { q: "How long does delivery take?", a: "Door-to-door delivery is typically 12–15 days after artwork approval, shipping to the USA, UK, Canada, and Europe. We are online-only, so samples and orders arrive by post rather than pickup." },
         { q: "Do I need finished artwork?", a: "No. Design support is included. Send your logo, brand colours, and any reference packaging you like, and we will prepare the dieline and artwork for your approval." },
       ] },
       { type: "p", text: "Ready to test branded packaging at a quantity that will not hurt if you pivot? [Order a sample from $150](/samples) or [request a 300-unit quote](/get-a-quote) and start with one hero format." },
@@ -3632,7 +3632,7 @@ export const blogPosts: BlogPost[] = [
     author: "Be Happy Packaging Team",
     body: [
       { type: "p", text: "Valentine's Day packaging fails in one predictable way: the boxes are ordered in late January for a 14 February deadline, and design approvals plus shipping quietly eat the buffer. The fix is to plan backward. This guide covers which gift box styles suit Valentine's products, what to put inside them, and the order-by windows that keep a first order with a sample — and a reorder without one — comfortably on schedule." },
-      { type: "p", text: "We make custom gift packaging at a 300-unit minimum, with samples from $150 depending on product size, printed or unprinted, design support included, and 12–15 day door-to-door delivery across the USA, UK, and Canada. We are online-only, so everything below assumes samples and stock arrive by post." },
+      { type: "p", text: "We make custom gift packaging at a 300-unit minimum, with samples from $150 depending on product size, printed or unprinted, design support included, and 12–15 day door-to-door delivery across the USA, UK, Canada, and Europe. We are online-only, so everything below assumes samples and stock arrive by post." },
       { type: "h2", text: "Order-by dates for 14 February" },
       {
         type: "table",
@@ -3693,7 +3693,7 @@ export const blogPosts: BlogPost[] = [
         { q: "What is the minimum order for gift boxes?", a: "300 units per design. A seasonal sleeve over an evergreen box is a good way to run a Valentine's look at that quantity without leftover seasonal stock." },
         { q: "Magnetic or two-piece rigid for Valentine's?", a: "Magnetic flip-top gives the most premium reveal and costs the most. Two-piece lid-and-base is the classic gift format, faster and cheaper, and pairs well with inserts. Choose based on product price and how theatrical the unboxing needs to be." },
         { q: "Can I get a sample before ordering?", a: "Yes. Samples start from $150 depending on product size, printed or unprinted, so you can check fit, colour, and finish with your actual product before the full run." },
-        { q: "Do you ship outside the USA?", a: "Yes — we ship to the USA, UK, and Canada. We are online-only with a published Denver address; customers cannot visit, and samples and orders arrive by post." },
+        { q: "Do you ship outside the USA?", a: "Yes — we ship to the USA, UK, Canada, and Europe. We are online-only with a published Denver address; customers cannot visit, and samples and orders arrive by post." },
       ] },
       { type: "p", text: "Planning a Valentine's collection? [Order a sample from $150](/samples) to lock the style and fit, or [request a quote](/get-a-quote) with your product dimensions and target date so we can confirm the timeline honestly." },
     ],
@@ -3710,7 +3710,7 @@ export const blogPosts: BlogPost[] = [
     author: "Be Happy Packaging Team",
     body: [
       { type: "p", text: "Every e-commerce order needs a box that survives the courier. Not every order needs a box that performs. The mailer box versus shipping box decision is really a decision about where your branding budget earns its keep: on the outside of a parcel that gets thrown away, or on the box your customer actually opens, photographs, and remembers." },
-      { type: "p", text: "We make both — [custom mailer boxes](/products/mailer-boxes) and [corrugated shipping boxes](/products/corrugated) — at a 300-unit minimum, with design support, samples from $150 depending on product size, printed or unprinted, and 12–15 day door-to-door delivery in the USA, UK, and Canada. Here is how to choose without overpaying for either." },
+      { type: "p", text: "We make both — [custom mailer boxes](/products/mailer-boxes) and [corrugated shipping boxes](/products/corrugated) — at a 300-unit minimum, with design support, samples from $150 depending on product size, printed or unprinted, and 12–15 day door-to-door delivery in the USA, UK, Canada, and Europe. Here is how to choose without overpaying for either." },
       { type: "h2", text: "The structural difference" },
       {
         type: "figure",
@@ -3773,7 +3773,7 @@ export const blogPosts: BlogPost[] = [
         { q: "Can mailer boxes be printed inside and outside?", a: "Yes, inside and outside full-colour printing is standard for our custom mailer boxes, which is what makes the unboxing moment work." },
         { q: "What is the minimum order?", a: "300 units per design for both mailer boxes and corrugated shipping boxes, with design support included." },
         { q: "Which is cheaper, a mailer box or a shipping box?", a: "A plain shipping carton is cheaper per unit. A mailer box replaces the shipper plus inner branded packaging combination, so compare total packaging cost per order, not box price alone." },
-        { q: "How fast can I get them?", a: "Typically 12–15 days door-to-door after artwork approval, shipping across the USA, UK, and Canada." },
+        { q: "How fast can I get them?", a: "Typically 12–15 days door-to-door after artwork approval, shipping across the USA, UK, Canada, and Europe." },
       ] },
       { type: "p", text: "Still deciding? [Request a quote](/get-a-quote) for both formats at 300 units with your product dimensions, and compare the real numbers for your store — or [start with a sample from $150](/samples) and test the unboxing yourself." },
     ],
@@ -3790,7 +3790,7 @@ export const blogPosts: BlogPost[] = [
     author: "Be Happy Packaging Team",
     body: [
       { type: "p", text: "Search for rigid box pricing and you will find confident per-unit numbers that collapse the moment you ask for a quote. That is because a rigid box is not a commodity with a shelf price: it is a hand-assembled structure whose cost moves with size, board, wrap, finishes, inserts, and quantity. Any supplier quoting you a unit price from a photograph is guessing, and the guess will be corrected later — usually upward." },
-      { type: "p", text: "So this guide does something more useful than inventing a price list. It explains exactly what drives a [custom rigid box](/products/rigid) quote at 300, 500, and 1,000 units, why the unit price falls the way it does, and what to send us so your quote is a real number. Our minimum is 300 units per design, samples start from $150 depending on product size, printed or unprinted, and delivery is typically 12–15 days door-to-door in the USA, UK, and Canada." },
+      { type: "p", text: "So this guide does something more useful than inventing a price list. It explains exactly what drives a [custom rigid box](/products/rigid) quote at 300, 500, and 1,000 units, why the unit price falls the way it does, and what to send us so your quote is a real number. Our minimum is 300 units per design, samples start from $150 depending on product size, printed or unprinted, and delivery is typically 12–15 days door-to-door in the USA, UK, Canada, and Europe." },
       { type: "h2", text: "The six cost drivers in every rigid box quote" },
       {
         type: "figure",
@@ -3850,7 +3850,7 @@ export const blogPosts: BlogPost[] = [
         { q: "What is the minimum order for rigid boxes?", a: "300 units per design. Quoting 300, 500, and 1,000 for the same specification shows how setup costs dilute as quantity rises." },
         { q: "Why is my reorder cheaper than my first order?", a: "Tooling — cutting dies and print setup — is paid once per design and reused on reorders of the same dieline. Changing the size or structure resets that saving." },
         { q: "How much is a sample?", a: "Samples start from $150 depending on product size, printed or unprinted. A printed sample confirms colour, finish, and fit before the full run." },
-        { q: "How long does production and delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK, and Canada. We are online-only, so samples and stock arrive by post." },
+        { q: "How long does production and delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK, Canada, and Europe. We are online-only, so samples and stock arrive by post." },
       ] },
       { type: "p", text: "Want real numbers for your specification? [Request a quote at 300, 500, and 1,000 units](/get-a-quote), or [order a sample from $150](/samples) first and approve the exact box your customers will hold." },
     ],
@@ -3866,14 +3866,14 @@ export const blogPosts: BlogPost[] = [
     category: "Guides",
     author: "Be Happy Packaging Team",
     body: [
-      { type: "p", text: "If you found us by searching for custom packaging in Denver, here is the honest version up front: Be Happy Packaging is an online-only custom packaging manufacturer. Our published business address is 1500 N Grant St Ste C, Denver, CO 80203, United States — but there is no showroom, counter, or warehouse you can walk into, and customers cannot visit that address. Everything happens online and by post: design support remotely, samples shipped to your door, and finished packaging delivered to you, whether you are in Colorado or anywhere else we ship — the USA, UK, and Canada." },
+      { type: "p", text: "If you found us by searching for custom packaging in Denver, here is the honest version up front: Be Happy Packaging is an online-only custom packaging manufacturer. Our published business address is 1500 N Grant St Ste C, Denver, CO 80203, United States — but there is no showroom, counter, or warehouse you can walk into, and customers cannot visit that address. Everything happens online and by post: design support remotely, samples shipped to your door, and finished packaging delivered to you, whether you are in Colorado or anywhere else we ship — the USA, UK, Canada, and Europe." },
       { type: "p", text: "That model is deliberate, and for most small and growing brands it works in your favour. This page explains how ordering actually works, what the Denver address does and does not mean, and how to judge whether an online-only packaging partner fits your brand." },
       { type: "h2", text: "What \"online-only\" means in practice" },
       { type: "list", items: [
         "No walk-ins, no pickup. Samples and orders arrive by post. If you need same-day local pickup, we are not the right supplier, and we would rather say that now than after you have paid.",
         "Design support is remote. You send your logo, brand colours, product dimensions, and any reference packaging you like. We prepare the dieline and artwork for your approval — you do not need finished artwork to start.",
         "You approve a real sample, not a render. [Samples start from $150 depending on product size, printed or unprinted](/samples), so you can hold the actual structure with your actual artwork before committing to a run.",
-        "Delivery is door-to-door in 12–15 days after artwork approval, to the USA, UK, and Canada.",
+        "Delivery is door-to-door in 12–15 days after artwork approval, to the USA, UK, Canada, and Europe.",
         "We are reachable around the clock. Hours are 24/7 except occasional holidays, and the number is +1 (672) 273-0521.",
       ] },
       {
@@ -3907,7 +3907,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "Frequently asked questions" },
       { type: "faq", items: [
         { q: "Can I visit your Denver address?", a: "No. We are online-only and customers cannot visit 1500 N Grant St Ste C, Denver, CO 80203. Samples and orders are shipped to you." },
-        { q: "Do you only serve Denver or Colorado?", a: "No. We ship custom packaging across the USA, UK, and Canada. Denver is our published business address, not a service boundary." },
+        { q: "Do you only serve Denver or Colorado?", a: "No. We ship custom packaging across the USA, UK, Canada, and Europe. Denver is our published business address, not a service boundary." },
         { q: "What is the minimum order?", a: "300 units per design, across mailer boxes, folding cartons, rigid boxes, and most other formats." },
         { q: "How much is a sample?", a: "Samples start from $150 depending on product size, printed or unprinted." },
         { q: "How long does delivery take?", a: "Typically 12–15 days door-to-door after artwork approval." },
@@ -3928,7 +3928,7 @@ export const blogPosts: BlogPost[] = [
     author: "Be Happy Packaging Team",
     body: [
       { type: "p", text: "Subscription box packaging has a harder job than ordinary e-commerce packaging. The contents change every cycle, the box has to survive a carrier network without a second outer carton, and the opening moment is part of what subscribers are paying for. Get the structure wrong and you pay for it three times: in damaged products, in postage on empty air, and in a first impression that feels like a warehouse parcel instead of a membership." },
-      { type: "p", text: "This guide covers how to choose a structure, how to size one box for changing monthly kits, how dimensional weight quietly sets your postage bill, and what to test with a sample before ordering a full run. Our own terms are stated plainly where they matter: a 300-unit minimum, samples from $150 depending on product size, printed or unprinted, and 12–15 day door-to-door delivery to the USA, UK and Canada." },
+      { type: "p", text: "This guide covers how to choose a structure, how to size one box for changing monthly kits, how dimensional weight quietly sets your postage bill, and what to test with a sample before ordering a full run. Our own terms are stated plainly where they matter: a 300-unit minimum, samples from $150 depending on product size, printed or unprinted, and 12–15 day door-to-door delivery to the USA, UK, Canada and Europe." },
       { type: "h2", text: "Start with the structure, not the artwork" },
       { type: "p", text: "For most subscription programmes, a printed corrugated mailer with an insert is the right starting point. A die-cut mailer folds into a self-locking box with no tape, opens in one motion, and presents a clean branded surface on the doorstep and on camera. Inside printing turns the lid into your welcome panel, which is why [custom mailer boxes](/products/mailer-boxes) are the default structure for beauty, snack, book, hobby and self-care subscriptions." },
       { type: "p", text: "A regular slotted shipping carton earns its place when the kit is heavy, bulky, or built around bottles and jars that need maximum crush resistance. It is stronger and cheaper per unit of volume, but it needs tape and filler, packs more slowly, and opens like a parcel. A rigid presentation box inside an outer shipper is the premium option for gift-led subscriptions, but you are then paying for two boxes, two lots of freight weight, and a slower pack-out. Our comparison of [mailer box vs shipping box](/blog/mailer-box-vs-shipping-box) works through that trade-off in detail." },
@@ -3983,14 +3983,14 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Unit cost is set by box size, board grade, print coverage (outside only versus inside and outside), the number of colours, extras such as inserts, sleeves and tear strips, and above all by quantity: the same box ordered in larger batches spreads tooling and setup across more units. Freight and postage then follow the packed dimensions and weight, which is why sizing decisions made at the design stage echo through every shipment. We do not publish per-unit prices for subscription boxes because they depend on those variables; the honest comparison is a quote at 300, 500 and 1,000 units for your exact kit, which you can [request here](/get-a-quote)." },
       { type: "p", text: "Quantity planning matters more in subscriptions than in one-off packaging. A 300-unit minimum lets a new programme launch or test a pilot cohort without warehousing thousands of boxes, and reorders can follow subscriber growth rather than forecast optimism. Order with your cycle in mind: design and sample approval first, then production and delivery, so a full season of boxes is never hostage to a single late shipment." },
       { type: "h2", text: "Sample before you commit" },
-      { type: "p", text: "A subscription box should be approved packed, not flat. [Order a sample from $150](/samples), printed if you need to judge colour and finish or unprinted if structure is the question, then pack your heaviest and lightest kits, drop-test them, photograph the opening sequence, and time how long one pack-out takes. Design support is included, so you do not need finished artwork to start — product dimensions, weights and reference examples are enough. We are online-only and customers cannot visit our Denver address; samples and orders ship to you across the USA, UK and Canada, and you can reach us on +1 (672) 273-0521." },
+      { type: "p", text: "A subscription box should be approved packed, not flat. [Order a sample from $150](/samples), printed if you need to judge colour and finish or unprinted if structure is the question, then pack your heaviest and lightest kits, drop-test them, photograph the opening sequence, and time how long one pack-out takes. Design support is included, so you do not need finished artwork to start — product dimensions, weights and reference examples are enough. We are online-only and customers cannot visit our Denver address; samples and orders ship to you across the USA, UK, Canada and Europe, and you can reach us on +1 (672) 273-0521." },
       { type: "h2", text: "Frequently asked questions" },
       { type: "faq", items: [
         { q: "What size subscription box do I need?", a: "Size for your largest realistic monthly kit, measured as packed, plus roughly 1/8–1/4 inch of clearance and insert thickness. Common starting points run from about 8 × 6 × 3 inches for sampler kits to 12 × 9 × 4 inches for bulky multi-product boxes, but your kit envelope should decide, not a catalogue size." },
         { q: "Mailer box or shipping box for a subscription?", a: "A printed corrugated mailer suits most programmes: no tape, one-motion opening, strong branding. Choose a regular slotted shipping carton when contents are heavy, bulky or fragile enough to need maximum crush resistance." },
         { q: "How does dimensional weight affect subscription postage?", a: "Carriers charge by the greater of actual and size-based weight. Under current USPS rules, parcels over one cubic foot (1,728 cubic inches) are divided by 139 after rounding each side up, so oversized light boxes can bill at several times their scale weight. Right-sizing protects margin every cycle." },
         { q: "What is the minimum order for custom subscription boxes?", a: "Our minimum is 300 units per design, which suits a launch or pilot cohort. Samples start from $150 depending on product size, printed or unprinted, so you can approve a packed box before committing." },
-        { q: "How long does production and delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK and Canada. Build design and sample approval time into your launch calendar ahead of that window." },
+        { q: "How long does production and delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK, Canada and Europe. Build design and sample approval time into your launch calendar ahead of that window." },
         { q: "Can the design change every month?", a: "Yes, but vary the cheap components — sleeve, tissue, seal sticker, insert card — and keep the outer box design fixed. That keeps tooling and inventory simple while each delivery still feels new." },
       ] },
       { type: "p", text: "Ready to size a box around your largest month? [Order a sample from $150](/samples) or [request a quote at 300, 500 and 1,000 units](/get-a-quote) with your kit dimensions and weights." },
@@ -4008,7 +4008,7 @@ export const blogPosts: BlogPost[] = [
     author: "Be Happy Packaging Team",
     body: [
       { type: "p", text: "Skincare packaging has to do three jobs at once: protect a glass bottle or jar, carry a surprising amount of legally required information on very small panels, and look calm and premium on a shelf or in a photograph. Most first-run problems come from treating the box as decoration added at the end, when in fact the structure, the panel layout and the label system need to be decided together, before artwork begins." },
-      { type: "p", text: "This guide explains how to choose between a folding carton, a rigid set box and a mailer system, how to measure bottles and jars correctly, how to plan ingredient and net-quantity panels so they stay legible, and what drives cost at wholesale quantities. Our terms are stated where they matter: a 300-unit minimum, samples from $150 depending on product size, printed or unprinted, design support included, and 12–15 day door-to-door delivery to the USA, UK and Canada." },
+      { type: "p", text: "This guide explains how to choose between a folding carton, a rigid set box and a mailer system, how to measure bottles and jars correctly, how to plan ingredient and net-quantity panels so they stay legible, and what drives cost at wholesale quantities. Our terms are stated where they matter: a 300-unit minimum, samples from $150 depending on product size, printed or unprinted, design support included, and 12–15 day door-to-door delivery to the USA, UK, Canada and Europe." },
       { type: "h2", text: "Choose the structure: carton, rigid set, or mailer system" },
       { type: "p", text: "The folding carton is the retail default for skincare. A single sheet of paperboard is printed, die-cut, scored and glued, ships flat, and opens into a crisp box that shelves neatly, accepts fine typography, and works across a whole range from serums to moisturisers. If your product will sit in a boutique, pharmacy or beauty retailer, a [custom folding carton](/products/folding-carton) is usually the structure to start with." },
       { type: "p", text: "A rigid set box — thick board wrapped in printed paper, typically a base with a lift-off lid and a fitted insert — is the presentation option for gift sets, launch kits and premium routines sold as a collection. It feels substantial in the hand and photographs beautifully, but it costs more per unit, takes more storage space because it does not ship flat in the same way, and is wasted on a single low-priced SKU. Reserve [rigid boxes](/products/rigid) for sets and hero products where the box is part of the gift." },
@@ -4060,14 +4060,14 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "What drives wholesale cost" },
       { type: "p", text: "Unit cost follows structure first, then size, board weight, print coverage, number of colours, finishes, inserts, and quantity. A folding carton ordered across a range of SKUs spreads setup costs; a rigid set with a fitted tray is a different cost class and should be justified by the retail price of the set. Because those variables interact, we do not publish per-unit skincare box prices; the meaningful comparison is a quote for your exact container, structure and quantity at 300, 500 and 1,000 units, which you can [request here](/get-a-quote). If a future cosmetic landing page or range plan is on your roadmap, the same structures carry across serums, creams, cleansers and sets, so standardising carton footprints early makes reorders simpler." },
       { type: "h2", text: "Sample the full system" },
-      { type: "p", text: "Approve skincare packaging as a packed, printed object. [Order a sample from $150](/samples) — printed to judge colour, finish and panel legibility, or unprinted to test structure and fit — then pack the real filled container, check that ingredient type is readable at arm's length, drop-test the parcel configuration, and photograph the set as a customer would. Design support is included, so a logo, brand colours, container dimensions and your ingredient and warning copy are enough to start. We are online-only and customers cannot visit our Denver address; samples and orders ship across the USA, UK and Canada, and you can reach us on +1 (672) 273-0521. For a local-market example of beauty packaging decisions, see our guide to [rigid boxes for Dallas beauty brands](/blog/rigid-boxes-dallas-beauty-brands)." },
+      { type: "p", text: "Approve skincare packaging as a packed, printed object. [Order a sample from $150](/samples) — printed to judge colour, finish and panel legibility, or unprinted to test structure and fit — then pack the real filled container, check that ingredient type is readable at arm's length, drop-test the parcel configuration, and photograph the set as a customer would. Design support is included, so a logo, brand colours, container dimensions and your ingredient and warning copy are enough to start. We are online-only and customers cannot visit our Denver address; samples and orders ship across the USA, UK, Canada and Europe, and you can reach us on +1 (672) 273-0521. For a local-market example of beauty packaging decisions, see our guide to [rigid boxes for Dallas beauty brands](/blog/rigid-boxes-dallas-beauty-brands)." },
       { type: "h2", text: "Frequently asked questions" },
       { type: "faq", items: [
         { q: "Folding carton or rigid box for skincare?", a: "Folding cartons suit single SKUs and retail shelves; rigid boxes suit gift sets, routines and premium collections where presentation justifies the higher unit cost. Many brands use both: cartons for the range, rigid for sets." },
         { q: "What must appear on a skincare box in the US?", a: "Generally, product identity and net quantity on the front principal display panel, plus the INCI ingredient declaration, name and place of business, any required warnings, and a domestic adverse-event contact on information panels, under FDA cosmetic labelling rules and MoCRA. Confirm final artwork for your products and markets." },
         { q: "How do I size a box for a serum bottle?", a: "Measure the bottle with dropper seated and cap on, at its widest point and full height, then add roughly 1/8 inch clearance per side and allow for any insert. Send container dimensions, not just fill volume, when requesting a quote." },
         { q: "What is the minimum order for custom skincare boxes?", a: "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can check fit, colour and panel legibility before a full run." },
-        { q: "How long does delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK and Canada. Allow additional time before that for design and sample approval, especially if regulatory copy needs review." },
+        { q: "How long does delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK, Canada and Europe. Allow additional time before that for design and sample approval, especially if regulatory copy needs review." },
         { q: "Can the box and bottle label colours be matched?", a: "They can be proofed as one system, but board and label stock take ink differently, so approve a printed sample of the carton alongside the label rather than relying on screen colours alone." },
       ] },
       { type: "p", text: "Ready to build a carton, set and label system that matches? [Order a sample from $150](/samples) or [request a quote at 300, 500 and 1,000 units](/get-a-quote) with your container dimensions and panel copy." },
@@ -4085,7 +4085,7 @@ export const blogPosts: BlogPost[] = [
     author: "Be Happy Packaging Team",
     body: [
       { type: "p", text: "A candle box has one job before all others: get a glass vessel full of wax to the customer without a chip, a crack or a scuffed lid, and then present it as a gift rather than a jar in a carton. Most candle packaging failures are not print failures. They are sizing failures — a box measured to the wax weight instead of the vessel, a lid forgotten in the height, or an empty box around glass that was free to move at every bump in transit." },
-      { type: "p", text: "This guide covers how to size a box to a jar, tin or tumbler, which insert actually holds glass still, how shelf packaging differs from shipping packaging, what belongs on each panel, and how to build gift-ready sets. Our terms are stated where they matter: a 300-unit minimum, samples from $150 depending on product size, printed or unprinted, design support included, and 12–15 day door-to-door delivery to the USA, UK and Canada." },
+      { type: "p", text: "This guide covers how to size a box to a jar, tin or tumbler, which insert actually holds glass still, how shelf packaging differs from shipping packaging, what belongs on each panel, and how to build gift-ready sets. Our terms are stated where they matter: a 300-unit minimum, samples from $150 depending on product size, printed or unprinted, design support included, and 12–15 day door-to-door delivery to the USA, UK, Canada and Europe." },
       { type: "h2", text: "Size the box to the vessel, lid on" },
       { type: "p", text: "Measure the vessel as the customer receives it: widest diameter of the glass or tin, and full height with the lid on. Inside box length and width start at that diameter plus about 1/8 inch of working clearance, and inside height at the lidded height plus about 1/8 inch. If a die-cut insert wraps the jar, allow roughly another 1/8 inch so the board fits around the glass without forcing; if a moulded insert is used, the insert is designed first and the box is built around it. Wooden lids deserve special care: they sit loose, so an over-tall box lets the lid lift and rattle, while glass dome lids need a little headroom and a top pad rather than pressure." },
       {
@@ -4141,7 +4141,7 @@ export const blogPosts: BlogPost[] = [
       { type: "p", text: "Sets are where candle packaging earns its margin. Two to four jars in a divided insert, presented in a rigid or sturdy carton box with a consistent scent-colour system, reads as a collection rather than a multipack. Keep jar heights aligned so lids sit at one level, give each vessel its own cell so glass never touches glass, and use the inside lid or an insert card for the scent story, burn guidance and gifting message. Seasonal collections can reuse the same structure and insert with new sleeve or lid artwork, which keeps tooling stable while the range feels new. For a Dallas-market view of the same decisions, see our guide to [custom candle boxes in Dallas](/blog/custom-candle-boxes-dallas); this national guide keeps the focus on sizing, protection and sets wherever you sell." },
       { type: "h2", text: "What drives cost, and how to order" },
       { type: "p", text: "Unit cost follows structure, box size, board grade, print coverage, finishes, insert complexity and quantity. A printed carton for a single jar and a rigid gift set with a divided tray are different cost classes, and the insert that prevents breakage is usually cheaper than the returns, replacements and reviews that follow without it. Because those variables interact, we do not publish per-unit candle box prices; the meaningful comparison is a quote for your vessel, structure and quantity at 300, 500 and 1,000 units, which you can [request here](/get-a-quote) with the vessel diameter, lidded height and filled weight." },
-      { type: "p", text: "Before committing, [order a sample from $150](/samples) — printed to judge colour and finish, or unprinted to test fit — then pack the real filled candle, shake it and listen for movement, drop-test the parcel configuration, and check that warning and net-weight panels are legible and uncovered. Design support is included, so a logo, scent list, vessel dimensions and reference examples are enough to start. We are online-only and customers cannot visit our Denver address; samples and orders ship across the USA, UK and Canada, and you can reach us on +1 (672) 273-0521." },
+      { type: "p", text: "Before committing, [order a sample from $150](/samples) — printed to judge colour and finish, or unprinted to test fit — then pack the real filled candle, shake it and listen for movement, drop-test the parcel configuration, and check that warning and net-weight panels are legible and uncovered. Design support is included, so a logo, scent list, vessel dimensions and reference examples are enough to start. We are online-only and customers cannot visit our Denver address; samples and orders ship across the USA, UK, Canada and Europe, and you can reach us on +1 (672) 273-0521." },
       { type: "h2", text: "Frequently asked questions" },
       { type: "faq", items: [
         { q: "What size box does my candle need?", a: "Measure the vessel at its widest point with the lid on. Inside length and width start at that diameter plus about 1/8 inch, inside height at the lidded height plus about 1/8 inch, with extra allowance if an insert wraps the jar. Send real vessel measurements rather than relying on wax weight." },
@@ -4149,7 +4149,7 @@ export const blogPosts: BlogPost[] = [
         { q: "Can a retail candle carton be shipped direct to customers?", a: "Not safely on its own. Use a corrugated mailer-style structure with an insert for DTC orders, or ship the presentation box inside a protective outer carton, and drop-test the packed parcel." },
         { q: "What warning belongs on a candle box?", a: "In the US, plan panel space for the ASTM F2058 fire safety warning — safety alert symbol, WARNING, and statements such as burn within sight and keep away from children — on the top or a side of the packaging, visible and uncovered, alongside net weight and business details. Confirm final wording for your market." },
         { q: "What is the minimum order for custom candle boxes with logo?", a: "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test fit and protection with a real filled candle first." },
-        { q: "How long does delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK and Canada. Allow time before that for design and sample approval, especially for seasonal collections." },
+        { q: "How long does delivery take?", a: "Typically 12–15 days door-to-door after artwork approval, shipping to the USA, UK, Canada and Europe. Allow time before that for design and sample approval, especially for seasonal collections." },
       ] },
       { type: "p", text: "Ready to size a box around your vessel? [Order a sample from $150](/samples) or [request a quote at 300, 500 and 1,000 units](/get-a-quote) with your jar diameter, lidded height and filled weight." },
     ],

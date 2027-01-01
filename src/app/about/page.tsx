@@ -84,7 +84,7 @@ export default function AboutPage() {
               <p>
                 Since then we've built out a full manufacturing and design operation covering folding cartons,
                 corrugated, rigid boxes, displays, labels, bags, pouches, and eco-friendly packaging — shipping
-                to the USA, UK, and Canada, 12–15 days door-to-door.
+                to the USA, UK, Canada, and Europe, 12–15 days door-to-door.
               </p>
               <p>
                 Our team and headquarters are based in Denver, Colorado, where quoting, design, and customer
@@ -134,9 +134,9 @@ export default function AboutPage() {
             </div>
             <div>
               <p className="font-heading text-4xl font-extrabold text-yellow sm:text-5xl">
-                <StatCounter value={3} />
+                <StatCounter value={4} />
               </p>
-              <p className="mt-2 text-sm font-semibold">Countries served</p>
+              <p className="mt-2 text-sm font-semibold">Regions served</p>
             </div>
             <div>
               <p className="font-heading text-4xl font-extrabold text-yellow sm:text-5xl">

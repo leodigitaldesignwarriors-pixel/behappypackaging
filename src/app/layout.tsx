@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
   description:
-    "Custom folding cartons, corrugated, rigid boxes, displays, labels, bags, and eco-friendly packaging — plus packaging design services. 300-unit minimums, 12–15 day door-to-door delivery, shipping to the USA, UK & Canada.",
+    "Custom folding cartons, corrugated, rigid boxes, displays, labels, bags, and eco-friendly packaging — plus packaging design services. 300-unit minimums, 12–15 day door-to-door delivery, shipping to the USA, UK, Canada & Europe.",
   verification: {
     other: {
       "p:domain_verify": "aebfd2478504b00e880dd873b728c258",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${siteConfig.name} | Custom Packaging & Design`,
     description:
-      "Custom packaging manufacturing and design services. Low minimums, fast turnaround, shipped across the USA, UK & Canada.",
+      "Custom packaging manufacturing and design services. Low minimums, fast turnaround, shipped across the USA, UK, Canada & Europe.",
     siteName: siteConfig.name,
     type: "website",
     images: [{ url: "/og-image.png", width: 1729, height: 910, alt: siteConfig.name }],
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${siteConfig.name} | Custom Packaging & Design`,
     description:
-      "Custom packaging manufacturing and design services. Low minimums, fast turnaround, shipped across the USA, UK & Canada.",
+      "Custom packaging manufacturing and design services. Low minimums, fast turnaround, shipped across the USA, UK, Canada & Europe.",
     images: ["/og-image.png"],
   },
 };
