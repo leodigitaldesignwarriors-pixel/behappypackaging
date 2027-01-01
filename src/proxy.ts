@@ -57,8 +57,7 @@ const BLOCKED_PAGE = `<!doctype html>
     text-align: center;
   }
   .card { max-width: 520px; width: 100%; }
-  .logo { font-weight: 900; letter-spacing: .04em; font-size: clamp(20px, 5vw, 28px); line-height: 1.05; }
-  .logo .pack { background: #ffd400; padding: 0 .28em; border-radius: .25em; }
+  .logo { display: block; width: min(340px, 82vw); height: auto; margin: 0 auto; }
   .stage { position: relative; height: 190px; margin: 26px auto 6px; width: 220px; }
   .box { position: absolute; left: 50%; bottom: 26px; width: 150px; margin-left: -75px;
          animation: hop 1.6s ease-in-out infinite; transform-origin: 50% 100%; }
@@ -90,6 +89,12 @@ const BLOCKED_PAGE = `<!doctype html>
   a.mail { display: inline-block; margin-top: 22px; background: #111; color: #ffd400; font-weight: 800;
            text-decoration: none; padding: 13px 24px; border-radius: 999px; }
   a.mail:hover { background: #000; }
+  .social { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 26px; }
+  .social a { display: inline-flex; align-items: center; gap: 8px; background: #fff; color: #111;
+              border: 2px solid #111; border-radius: 999px; padding: 9px 16px;
+              font-weight: 800; font-size: 14px; text-decoration: none; }
+  .social a:hover { background: #ffd400; }
+  .social svg { width: 18px; height: 18px; flex: none; }
   @media (prefers-reduced-motion: reduce) {
     .box, .shadow, .flap-l, .flap-r, .eye { animation: none; }
   }
@@ -97,7 +102,7 @@ const BLOCKED_PAGE = `<!doctype html>
 </head>
 <body>
   <main class="card">
-    <div class="logo">BEHAPPY <span class="pack">PACKAGING</span></div>
+    <img class="logo" src="/images/logo-header.png" alt="Be Happy Packaging" width="2000" height="620">
     <div class="stage" aria-hidden="true">
       <div class="shadow"></div>
       <svg class="box" viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Smiling Be Happy Packaging box">
@@ -114,9 +119,20 @@ const BLOCKED_PAGE = `<!doctype html>
     </div>
     <h1>Ahh <span class="snap">snap!</span></h1>
     <p class="lead">We don&rsquo;t provide service in this region.</p>
-    <p class="sub">Be Happy Packaging serves businesses in the United States.
-       If you think you&rsquo;re seeing this by mistake, or you&rsquo;re ordering for a US business, drop us a line.</p>
+    <p class="sub">Be Happy Packaging provides service in the US, UK, Canada and Europe.
+       If you think you&rsquo;re seeing this by mistake, or you&rsquo;re ordering for a business in one of those regions, drop us a line.</p>
     <a class="mail" href="mailto:hello@behappypackaging.com">hello@behappypackaging.com</a>
+    <nav class="social" aria-label="Be Happy Packaging on social media">
+      <a href="https://www.instagram.com/behappypackaging/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor" stroke="none"/></svg>
+        Instagram</a>
+      <a href="https://www.linkedin.com/company/behappypackaging" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.09h4.56V23H.22zM8.34 8.09h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.31c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34z"/></svg>
+        LinkedIn</a>
+      <a href="https://www.pinterest.com/alibehappypackaging/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.43 7.63 11.17-.11-.95-.2-2.4.04-3.44l1.4-5.96s-.36-.72-.36-1.78c0-1.66.97-2.9 2.17-2.9 1.02 0 1.51.77 1.51 1.69 0 1.03-.66 2.57-1 4-.28 1.19.6 2.16 1.78 2.16 2.13 0 3.77-2.25 3.77-5.49 0-2.87-2.06-4.88-5.01-4.88-3.41 0-5.42 2.56-5.42 5.21 0 1.03.4 2.14.89 2.74.1.12.11.22.08.35l-.33 1.36c-.05.22-.18.26-.4.16-1.5-.7-2.43-2.89-2.43-4.65 0-3.78 2.75-7.26 7.93-7.26 4.16 0 7.4 2.97 7.4 6.93 0 4.14-2.61 7.47-6.23 7.47-1.22 0-2.36-.63-2.75-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.15.92.28 1.9.44 2.91.44 6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg>
+        Pinterest</a>
+    </nav>
   </main>
 </body>
 </html>`;
@@ -152,6 +168,6 @@ export function proxy(request: NextRequest) {
 export const config = {
   matcher: [
     // Everything except crawler/tool files that must always pass.
-    "/((?!robots\\.txt|sitemap\\.xml|llms\\.txt|favicon\\.ico|072f745b93c110ae12fd057032d86265\\.txt).*)",
+    "/((?!robots\\.txt|sitemap\\.xml|llms\\.txt|favicon\\.ico|images/logo-header\\.png|072f745b93c110ae12fd057032d86265\\.txt).*)",
   ],
 };
