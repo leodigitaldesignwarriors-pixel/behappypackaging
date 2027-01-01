@@ -5374,6 +5374,586 @@ export const blogPosts: BlogPost[] = [
       }
     ]
   },
+  {
+    "slug": "packaging-inserts-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2027-01-01",
+    "cover": "/images/blog/packaging-inserts-guide.svg",
+    "title": "Packaging Inserts: Types, Materials and How to Size One That Actually Protects",
+    "seoTitle": "Packaging Inserts: Types, Materials & Sizing Guide",
+    "excerpt": "Packaging inserts from 300 units: platform, divider, tray and collar types compared, how to measure for a snug fit, and samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Packaging inserts are the part of the box your customer may never consciously notice \u2014 and the part that decides whether the product arrives intact, upright and looking deliberate. A jar rattling in an oversized carton, a candle sliding against a lid, a gift set that has rearranged itself in transit: all of those are insert problems, not box problems. This guide compares the main insert types, explains how sizing actually works, and shows where an insert earns its cost."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so packaging ships to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Inserts pair with our [box inserts](/products/box-inserts) range and sit inside [rigid boxes](/products/rigid), [folding cartons](/products/folding-carton) and [mailer boxes](/products/mailer-boxes) alike."
+      },
+      {
+        "type": "h2",
+        "text": "The main insert types, and what each is for"
+      },
+      {
+        "type": "p",
+        "text": "Almost every insert is a variation on four structures. A platform (or fitment) is a flat die-cut sheet with shaped openings that holds products at a set height above the box base. A divider is a grid of interlocking walls that creates separate cells, common for jars, bottles and chocolates. A tray is a formed shallow container that cradles one product or a set. A collar wraps the neck or shoulder of a bottle to stop it tipping. Choosing between them is mostly about product shape, weight and how the box opens."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Insert type",
+          "Best for",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Die-cut platform / fitment",
+            "Jars, tins, compacts, sets in rigid boxes",
+            "Opening must match product footprint closely"
+          ],
+          [
+            "Divider grid",
+            "Multiple jars, bottles, chocolates, vials",
+            "Cell size plus wall thickness sets box size"
+          ],
+          [
+            "Formed tray",
+            "Single hero product, gift sets, electronics-style presentation",
+            "Tooling and minimums vary by material"
+          ],
+          [
+            "Neck / shoulder collar",
+            "Perfume, oils, tall bottles",
+            "Must grip without scuffing labels or caps"
+          ],
+          [
+            "Printed insert card",
+            "Thank-you, instructions, QR codes in mailers",
+            "Marketing piece, not protection \u2014 do not confuse the two"
+          ]
+        ],
+        "caption": "Packaging insert types compared. The printed card many brands call an insert does a different job from a protective fitment."
+      },
+      {
+        "type": "h2",
+        "text": "Size the insert first, then the box"
+      },
+      {
+        "type": "p",
+        "text": "The most common insert mistake is ordering the box first and forcing an insert into whatever space remains. Work the other way: measure each product at its widest points, decide the layout and spacing, add the insert's wall thickness and working clearance, and only then fix the inside dimensions of the box. Clearance is a balance \u2014 too tight and packing slows down and labels scuff; too loose and the product moves, which defeats the purpose. For glass, also think vertically: the insert should stop the product lifting and striking the lid, not just sliding sideways. If you are sketching sizes, our free [box template generator](/box-template-generator) helps you visualise a flat template and 3D box before you commit to dimensions."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/packaging-inserts-guide-detail.svg",
+        "alt": "Hands placing a glass jar into a die-cut cardboard packaging insert inside a bright yellow box",
+        "width": 1600,
+        "height": 900,
+        "caption": "A platform insert holds the product at a set height and stops sideways movement \u2014 fit is measured, not guessed."
+      },
+      {
+        "type": "h2",
+        "text": "Materials in generic terms"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Paperboard and corrugated card: economical, printable, widely recyclable where facilities accept it; the default for platforms and dividers.",
+          "Moulded pulp: formed fibre trays that cushion well and suit heavier or irregular products; surface finish is matte and fibrous.",
+          "Foam: the strongest cushioning for fragile or heavy items, with the weakest sustainability story; specify density, not just thickness.",
+          "Plastic trays: precise fit and a glossy retail look, but tooling costs and recycling questions need weighing before committing.",
+          "Whatever the material, ask what it is made from and how it should be disposed of before printing any sustainability claim on the box."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When an insert is worth it \u2014 and when it is not"
+      },
+      {
+        "type": "p",
+        "text": "An insert earns its cost when the product is fragile, heavy for its size, sold as a set, or priced on presentation. Glass, ceramics, candles in jars, fragrance, and multi-item gift sets almost always justify one. A single soft, unbreakable product in a correctly sized mailer often does not \u2014 tissue or a right-sized box may do the same job for less. The honest test is a packed sample: shake it, drop the parcel configuration you will actually ship, and open it as a customer would. If the product has moved, the insert (or the sizing) is wrong."
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Insert cost follows structure complexity, material, print coverage and quantity, and it interacts with box size: a divider grid can push you into a larger box, which costs more again. We do not publish per-unit insert prices because those variables interact; compare quotes at 300, 500 and 1,000 units for your exact product layout. Send product dimensions, weights and a photo of the set arranged as you want it presented \u2014 that one image prevents most sizing errors."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What are packaging inserts used for?",
+            "a": "Holding products still and upright inside a box, separating items in a set, cushioning fragile goods, and presenting the product deliberately when the lid opens."
+          },
+          {
+            "q": "How do I size a packaging insert?",
+            "a": "Measure each product at its widest points, plan the layout and spacing, add wall thickness and small working clearance, then size the box to the insert \u2014 not the other way round."
+          },
+          {
+            "q": "What materials do inserts come in?",
+            "a": "Paperboard or corrugated card for platforms and dividers, moulded pulp for formed trays, foam for maximum cushioning, and plastic for precise glossy trays. Confirm material and disposal route before making claims."
+          },
+          {
+            "q": "Do I need an insert for glass products?",
+            "a": "Almost always yes. A platform, divider or collar stops glass striking the box walls and lid, which is where chips and breakages happen."
+          },
+          {
+            "q": "What is the minimum order for custom packaging inserts?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted, so you can test fit with the real product first."
+          },
+          {
+            "q": "Is a printed thank-you card an insert?",
+            "a": "It is often called one, but it is a marketing piece, not protection. Many brands use both: a protective fitment under the product and a printed card on top."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to stop the rattle? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your product dimensions, weights and a photo of the set layout."
+      }
+    ]
+  },
+  {
+    "slug": "custom-chocolate-boxes-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2027-01-01",
+    "cover": "/images/blog/custom-chocolate-boxes-guide.svg",
+    "title": "Custom Chocolate Boxes: Counts, Dividers, Heat in Transit and Labelling",
+    "seoTitle": "Custom Chocolate Boxes: Sizes, Dividers & Labels Guide",
+    "excerpt": "Custom chocolate boxes from 300 units: sizing by piece count, divider and cup choices, shipping heat risks, label panels, samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Chocolate sells on appearance and arrives \u2014 or fails to \u2014 on temperature and handling. Custom chocolate boxes therefore have three jobs: present each piece as if it were placed by hand, stop pieces touching, scuffing or picking up odours, and carry the ingredient and allergen information food labelling requires. This guide covers sizing by piece count, divider choices, the heat problem nobody can design away, and what belongs on each panel."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so packaging ships to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Chocolate sits within our [food and beverage packaging](/industries/food-beverage-packaging) range, usually as a [rigid box](/products/rigid) for gifting or a [folding carton](/products/folding-carton) for retail bars and assortments."
+      },
+      {
+        "type": "h2",
+        "text": "Size by piece count and piece footprint"
+      },
+      {
+        "type": "p",
+        "text": "Start from the chocolate, not the box. Measure a finished piece in its cup or wrapper \u2014 diameter or footprint and height \u2014 then decide the count and grid: 4, 6, 9, 12, 16 and 24-piece assortments are the common retail and gift formats. Cell size is piece footprint plus clearance so pieces lift out cleanly; box inside dimensions are the grid plus divider wall thickness. Height must clear the tallest piece with the lid closed, without so much headroom that pieces jump their cells in transit. Bars are a different problem: a close-fitting carton or sleeve that stops the bar sliding and protects corners from snapping."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Format",
+          "Typical structure",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "4-6 piece gift box",
+            "Rigid or folding carton with divider",
+            "Small box, high presentation expectation"
+          ],
+          [
+            "9-12 piece assortment",
+            "Rigid two-piece with divider grid and cups",
+            "Grid accuracy; pieces must not touch"
+          ],
+          [
+            "16-24 piece sharing box",
+            "Larger rigid box, sometimes two layers",
+            "Layer separation so upper pieces do not mark lower ones"
+          ],
+          [
+            "Chocolate bars",
+            "Close-fitting folding carton or sleeve",
+            "Corner protection; label panel space"
+          ],
+          [
+            "Seasonal / corporate gifting",
+            "Rigid box with sleeve or belly band",
+            "Variant artwork on the sleeve, core box unchanged"
+          ]
+        ],
+        "caption": "Custom chocolate box formats compared. Piece size and count fix the grid; the grid fixes the box."
+      },
+      {
+        "type": "h2",
+        "text": "Dividers, cups and food-contact questions"
+      },
+      {
+        "type": "p",
+        "text": "Dividers keep pieces apart and create the ordered, jewel-box look customers expect; paper cups under each piece stop direct contact with the divider and catch cocoa butter marks. Before finalising materials, confirm with your supplier which components are suitable for direct food contact and which are secondary packaging only \u2014 that distinction matters for compliance and for what you can claim. If chocolates are individually wrapped, the box is presentation and protection; if they sit unwrapped in cups, every surface they touch needs that food-contact conversation, in writing, before production."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/custom-chocolate-boxes-guide-detail.svg",
+        "alt": "Hands lifting the black lid of a bright yellow custom chocolate box to reveal truffles in paper cups in a divider insert",
+        "width": 1600,
+        "height": 900,
+        "caption": "The divider and cups do the presentation and the separation \u2014 confirm food-contact suitability for every surface the chocolate touches."
+      },
+      {
+        "type": "h2",
+        "text": "Heat, bloom and shipping reality"
+      },
+      {
+        "type": "p",
+        "text": "No box makes chocolate heat-proof. Cocoa butter softens in warm conditions, and temperature cycling causes bloom \u2014 the grey-white surface that customers read as stale even when flavour is fine. Packaging choices that help are insulation and cold packs for summer shipping, fast transit options, and honest seasonal shipping policies; packaging choices that hurt are dark boxes left in sun and oversized shippers with warm air around the product. Test your full parcel configuration in the warmest conditions you will ship in, and decide your summer policy before customers decide it for you in reviews."
+      },
+      {
+        "type": "h2",
+        "text": "Panels and labelling"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Front: brand, assortment name, piece count and net weight, readable at shelf distance.",
+          "Back: ingredients, allergen information, nutrition panel and business name and address as your market requires \u2014 confirm current food labelling rules before artwork is finalised.",
+          "Allergens deserve prominence, not fine print: nuts, milk, soy and gluten are common in chocolate facilities.",
+          "Best-before or batch coding space: plan where it will be printed or applied before the design is locked.",
+          "Keep mandatory text uncovered by sleeves, ribbons or stickers."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Unit cost follows format first \u2014 folding carton versus rigid \u2014 then box size, divider complexity, print coverage and quantity. We do not publish per-unit chocolate box prices; compare quotes at 300, 500 and 1,000 units for your piece count and format. Sample with real chocolates, carry the box, tilt it, ship it to yourself in warm weather, and open it as a gift recipient would."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What size chocolate box do I need?",
+            "a": "Measure a finished piece in its cup, choose count and grid (commonly 4, 6, 9, 12, 16 or 24), then add divider wall thickness and clearance. Height must clear the tallest piece with the lid closed."
+          },
+          {
+            "q": "Do chocolate boxes need dividers?",
+            "a": "For assortments, yes \u2014 dividers stop pieces touching, scuffing and exchanging flavours, and create the ordered presentation customers expect. Paper cups under each piece help further."
+          },
+          {
+            "q": "Is the box suitable for direct food contact?",
+            "a": "Confirm with your supplier which components are food-contact suitable and which are secondary packaging only, especially if chocolates sit unwrapped. Get that confirmed before production."
+          },
+          {
+            "q": "How do I ship chocolate in summer?",
+            "a": "Insulation, cold packs, faster transit and a clear seasonal policy. No retail box alone prevents softening or bloom in heat, so test your parcel in warm conditions."
+          },
+          {
+            "q": "What must go on a chocolate box label?",
+            "a": "Brand, assortment, piece count and net weight on the front; ingredients, allergens, nutrition and business details as your market requires. Confirm current rules before finalising artwork."
+          },
+          {
+            "q": "What is the minimum order for custom chocolate boxes?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to box your assortment properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your piece dimensions, count and logo artwork."
+      }
+    ]
+  },
+  {
+    "slug": "custom-apparel-boxes-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2027-01-01",
+    "cover": "/images/blog/custom-apparel-boxes-guide.svg",
+    "title": "Custom Apparel Boxes: Sizing by Garment, Mailer vs Rigid, and Returns",
+    "seoTitle": "Custom Apparel Boxes: Sizes, Styles & Sizing Guide",
+    "excerpt": "Custom apparel boxes from 300 units: sizing for tees, hoodies and sets, mailer vs rigid vs folding carton, returns, and samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Apparel packaging has a quiet contradiction: the garment is soft and unbreakable, so almost any box works \u2014 yet the box is often the first physical proof of the brand, and the thing photographed for social media. Custom apparel boxes earn their money on presentation, sizing discipline and returns, not protection. This guide covers sizing by garment type, choosing between mailer, folding carton and rigid formats, and designing for the return journey as well as the outbound one."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so packaging ships to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Apparel brands typically choose between [custom mailer boxes](/products/mailer-boxes) for direct shipping, [folding cartons](/products/folding-carton) for retail, and [rigid boxes](/products/rigid) for premium gifting."
+      },
+      {
+        "type": "h2",
+        "text": "Size by folded garment, not by garment size"
+      },
+      {
+        "type": "p",
+        "text": "Fold the garment exactly as it will ship \u2014 with tissue, polybag or belly band if you use them \u2014 then measure length, width and thickness of the folded stack. Add small working clearance so packing is fast and the garment does not arrive creased by compression, but avoid oversizing: a tee swimming in a hoodie box looks like a mistake and costs freight on every order. Most brands need two or three footprints across a range, not one per SKU. If you are testing footprints, our free [box template generator](/box-template-generator) lets you visualise a box template and 3D mockup at your folded dimensions before ordering."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Garment",
+          "Typical folded footprint",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "T-shirt / light top",
+            "9 x 12 x 1-2 in",
+            "Thin box stacks and ships efficiently"
+          ],
+          [
+            "Hoodie / sweatshirt",
+            "12 x 15 x 3-4 in",
+            "Hood and cuffs add bulk \u2014 measure folded"
+          ],
+          [
+            "Denim / trousers",
+            "11 x 14 x 2-3 in",
+            "Weight concentrates; board grade matters"
+          ],
+          [
+            "Dress / occasionwear",
+            "14 x 18 x 3-5 in",
+            "Tissue and presentation carry the price point"
+          ],
+          [
+            "Sets / multi-item orders",
+            "Sized to the largest common bundle",
+            "Design for the bundle, not the single item"
+          ]
+        ],
+        "caption": "Typical custom apparel box sizes by folded garment. Always confirm against your own fold, tissue included."
+      },
+      {
+        "type": "h2",
+        "text": "Mailer vs folding carton vs rigid"
+      },
+      {
+        "type": "p",
+        "text": "A printed mailer box is the e-commerce default: it ships direct without an outer carton, carries branding outside and in, and opens with a tear strip or tuck that feels deliberate. A folding carton suits retail shelves and wholesale, where the box must stack squarely and carry size labels \u2014 but it needs a shipper for online orders. A rigid two-piece or magnetic box is a gifting and premium play: beautiful, reusable, and materially more expensive per unit, so the garment price has to support it. Many brands run a mailer for online and a rigid box for gifting on one artwork system."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/custom-apparel-boxes-guide-detail.svg",
+        "alt": "Open bright yellow custom apparel mailer box with a folded off-white hoodie and black tissue paper inside",
+        "width": 1600,
+        "height": 900,
+        "caption": "A printed mailer ships direct and carries the brand inside and out \u2014 size it to the folded garment, tissue included."
+      },
+      {
+        "type": "h2",
+        "text": "Designing the opening and the return"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Inside print or a printed insert card is where thank-you messages, care instructions and QR codes belong \u2014 confirm inside printing as an explicit quote line rather than assuming it.",
+          "Tissue, stickers and belly bands finish the presentation; price them as part of the pack, not an afterthought.",
+          "Returns: a resealable mailer or a spare adhesive strip saves customers hunting for tape and saves you damaged, re-taped parcels.",
+          "Size and SKU labels on an end or side panel keep warehouse picking fast without crowding the brand panels.",
+          "One footprint across colourways, with design changes only, usually beats a unique size per product on cost."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Unit cost follows format, box size, board grade, print coverage (inside printing changes the setup) and quantity; freight follows cube, so oversizing is a per-order tax. We do not publish per-unit apparel box prices \u2014 compare quotes at 300, 500 and 1,000 units for your folded dimensions and format. Sample each footprint, pack real garments, ship a box to yourself, and process a pretend return in it."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What size apparel box do I need?",
+            "a": "Measure the garment folded as it will ship, tissue included, and add small clearance. Typical starting points: tees around 9 x 12 x 1-2 inches, hoodies around 12 x 15 x 3-4 inches \u2014 your fold decides."
+          },
+          {
+            "q": "Mailer, folding carton or rigid for apparel?",
+            "a": "Mailer for direct-to-customer shipping, folding carton for retail shelves, rigid for premium gifting. Many brands run a mailer plus a rigid gift option on shared artwork."
+          },
+          {
+            "q": "Do apparel boxes need tissue paper?",
+            "a": "Not for protection, but tissue finishes presentation and stops garments shifting. Price it as part of the pack and include it when measuring folded thickness."
+          },
+          {
+            "q": "How should apparel packaging handle returns?",
+            "a": "A resealable mailer or spare adhesive strip, clear return instructions inside, and a box that opens without tearing so returned items can be resold."
+          },
+          {
+            "q": "What is the minimum order for custom apparel boxes?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted."
+          },
+          {
+            "q": "Can I print inside an apparel box?",
+            "a": "Ask for inside printing as an explicit line in your quote \u2014 it changes the print setup. Inside panels suit thank-you messages, care notes and QR codes."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to box your range properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your folded garment dimensions and logo artwork."
+      }
+    ]
+  },
+  {
+    "slug": "custom-toy-boxes-guide",
+    "category": "Guides",
+    "author": "Be Happy Packaging Team",
+    "date": "2027-01-01",
+    "cover": "/images/blog/custom-toy-boxes-guide.svg",
+    "title": "Custom Toy Boxes: Window vs Closed, Inserts, Safety Labels and Shelf Impact",
+    "seoTitle": "Custom Toy Boxes: Sizes, Windows & Labels Guide",
+    "excerpt": "Custom toy boxes from 300 units: sizing by toy type, window vs closed cartons, inserts that hold pieces, safety label panels, samples from $150.",
+    "body": [
+      {
+        "type": "p",
+        "text": "Toy packaging has to sell to two audiences at once: the child who wants the toy visible and exciting, and the adult who checks age guidance, safety warnings and price before buying. Custom toy boxes that work on a shelf \u2014 or in an online thumbnail \u2014 balance display, protection and mandatory information without any of the three crowding out the others. This guide covers sizing by toy type, window versus closed cartons, inserts for multi-piece toys, and the label panels you cannot skip."
+      },
+      {
+        "type": "p",
+        "text": "Our terms up front: a 300-unit minimum per design, samples from $150 depending on product size, printed or unprinted, and design support included. We are online-only, so boxes ship to you rather than being collected from our published Denver address (1500 N Grant St Ste C, Denver, CO 80203, United States). Toy boxes are usually a [folding carton](/products/folding-carton) for retail or a [rigid box](/products/rigid) for premium and gift toys, with [box inserts](/products/box-inserts) where pieces need holding."
+      },
+      {
+        "type": "h2",
+        "text": "Size by toy type and piece count"
+      },
+      {
+        "type": "p",
+        "text": "Measure the toy as it will sit in the box, including any base, stand or accessories laid out as presented. Multi-piece toys \u2014 building sets, playsets, puzzles \u2014 need a plan for every piece: a tray, divider or sealed inner bag, because loose pieces in an oversized box rattle, scratch painted surfaces and look second-hand when opened. Allow working clearance for packing speed, but remember shelf space is money in retail: an oversized box costs freight, warehouse cube and facing space on every unit."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Toy type",
+          "Typical structure",
+          "Watch for"
+        ],
+        "rows": [
+          [
+            "Plush / soft toys",
+            "Closed or window carton, light insert",
+            "Compression creases plush; size for loft"
+          ],
+          [
+            "Wooden / educational toys",
+            "Folding carton with tray or divider",
+            "Painted surfaces scuff if pieces move"
+          ],
+          [
+            "Building sets / playsets",
+            "Carton with inner bags and insert card",
+            "Piece count and instructions must be secured"
+          ],
+          [
+            "Puzzles / games",
+            "Two-piece or tuck carton, close fit",
+            "Lid must stay shut in transit and on shelf"
+          ],
+          [
+            "Premium / gift toys",
+            "Rigid box with fitted insert",
+            "Presentation carries the price point"
+          ]
+        ],
+        "caption": "Custom toy box structures by toy type. Confirm window film and insert materials as explicit quote lines."
+      },
+      {
+        "type": "h2",
+        "text": "Window vs closed carton"
+      },
+      {
+        "type": "p",
+        "text": "A window lets the toy sell itself and proves colour and scale in a way photography cannot \u2014 valuable for plush, figures and wooden toys. The trade-offs are real: window film is an extra material and process to confirm with your supplier, it complicates recycling claims, and a poorly placed window shows the insert and empty space instead of the toy. A closed carton gives you full print area for photography, age grading and storytelling, and suits toys bought online where the listing photos do the display work. Decide by channel first: shelf display argues for a window, e-commerce argues for print."
+      },
+      {
+        "type": "figure",
+        "src": "/images/blog/custom-toy-boxes-guide-detail.svg",
+        "alt": "Hands opening a bright yellow custom toy box to reveal a plush teddy bear seated in a fitted insert",
+        "width": 1600,
+        "height": 900,
+        "caption": "A fitted insert presents the toy upright and stops movement \u2014 the opening moment is part of the product."
+      },
+      {
+        "type": "h2",
+        "text": "Panels, age grading and safety information"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Front: toy name, age grading in large clear type, and piece count where relevant \u2014 readable at shelf distance.",
+          "Safety warnings and compliance marks as your market requires for the toy category and age group; confirm current requirements before artwork is finalised, and never let a window or sticker cover them.",
+          "Back: contents list, assembly or battery information where relevant, business name and address.",
+          "Barcode and SKU in a consistent position retailers can scan; plan it before design, not after.",
+          "Small-parts and choking-hazard wording depends on the toy and age grade \u2014 take the exact wording from your compliance advice, not from a competitor's box."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Retail, e-commerce and gift channels"
+      },
+      {
+        "type": "p",
+        "text": "In retail, the box must stack, face up well, and survive being picked up, shaken and put back hundreds of times. Online, it needs a protective mailer or shipper \u2014 a retail toy box shipped bare arrives crushed at the corners, which reads as a damaged gift. For gifting, rigid presentation and a clean opening moment justify their cost on higher-priced toys. If you sell across channels, one retail box plus a right-sized mailer usually beats redesigning the retail box for courier duty."
+      },
+      {
+        "type": "h2",
+        "text": "Cost factors and ordering well"
+      },
+      {
+        "type": "p",
+        "text": "Unit cost follows structure, box size, board grade, print coverage, any window or insert, and quantity. We do not publish per-unit toy box prices; compare quotes at 300, 500 and 1,000 units for your exact dimensions, and confirm window film, insert material and inside printing as explicit lines rather than assuming them. Sample with the real toy, shake the packed box, and check every mandatory panel is legible and uncovered."
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "What size toy box do I need?",
+            "a": "Measure the toy as presented, including base and accessories, and plan where every loose piece sits. Add small working clearance, but avoid oversizing \u2014 it costs freight and shelf space on every unit."
+          },
+          {
+            "q": "Should a toy box have a window?",
+            "a": "For shelf retail, a window lets the toy sell itself. For e-commerce, a closed printed carton usually works better. Confirm window film as an explicit quote line and consider recycling implications."
+          },
+          {
+            "q": "Do toy boxes need inserts?",
+            "a": "Multi-piece, painted or premium toys usually do \u2014 a tray or divider stops rattling, scuffing and pieces rearranging. Single soft toys may need only light support."
+          },
+          {
+            "q": "What safety information goes on a toy box?",
+            "a": "Age grading, safety warnings and compliance marks as your market requires for the category and age group, plus contents and business details. Confirm exact wording with compliance advice before finalising artwork."
+          },
+          {
+            "q": "What is the minimum order for custom toy boxes?",
+            "a": "Our minimum is 300 units per design. Samples start from $150 depending on product size, printed or unprinted."
+          },
+          {
+            "q": "Can toy boxes ship direct to customers?",
+            "a": "Ship the retail box inside a protective mailer or shipper. A bare retail box arrives corner-crushed, which undermines a gift purchase."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ready to box your toy properly? [Order a sample from $150](/samples) or [request a quote](/get-a-quote) with your toy dimensions, piece count and logo artwork."
+      }
+    ]
+  },
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
@@ -5488,8 +6068,12 @@ export const blogInternalLinks: Record<string, { href: string; label: string }[]
   "magnetic-gift-boxes-guide": [{ href: "/products/rigid", label: "custom rigid gift boxes" }, { href: "/products/box-inserts", label: "gift box inserts" }, { href: "/blog/custom-jewelry-boxes-guide", label: "custom jewelry boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
   "custom-soap-boxes-guide": [{ href: "/industries/cosmetic-beauty-packaging", label: "cosmetic and beauty packaging" }, { href: "/products/folding-carton", label: "custom folding cartons for soap" }, { href: "/blog/skincare-box-packaging-guide", label: "skincare box packaging guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
   "custom-retail-boxes-guide": [{ href: "/products/folding-carton", label: "custom retail folding cartons" }, { href: "/products/display", label: "display packaging for retail" }, { href: "/blog/custom-soap-boxes-guide", label: "custom soap boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" }],
-  "custom-gable-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/products/mailer-boxes", label: "custom mailer boxes for shipping" }, { href: "/blog/custom-pillow-boxes-guide", label: "custom pillow boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
-  "custom-pillow-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/industries/jewelry-packaging", label: "custom jewelry packaging" }, { href: "/blog/custom-gable-boxes-guide", label: "custom gable boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "custom-gable-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/products/mailer-boxes", label: "custom mailer boxes for shipping" }, { href: "/blog/custom-pillow-boxes-guide", label: "custom pillow boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } , { href: "/box-template-generator", label: "free box template generator" } ],
+  "custom-pillow-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/industries/jewelry-packaging", label: "custom jewelry packaging" }, { href: "/blog/custom-gable-boxes-guide", label: "custom gable boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } , { href: "/box-template-generator", label: "free box template generator" } ],
   "custom-perfume-boxes-guide": [ { href: "/industries/cosmetic-beauty-packaging", label: "cosmetic and beauty packaging" }, { href: "/products/rigid", label: "custom rigid perfume boxes" }, { href: "/blog/skincare-box-packaging-guide", label: "skincare box packaging guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
   "custom-shoe-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/products/mailer-boxes", label: "custom mailer boxes for shipping" }, { href: "/blog/custom-retail-boxes-guide", label: "custom retail boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "packaging-inserts-guide": [ { href: "/products/box-inserts", label: "custom box inserts" }, { href: "/products/rigid", label: "custom rigid boxes" }, { href: "/box-template-generator", label: "free box template generator" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "custom-chocolate-boxes-guide": [ { href: "/industries/food-beverage-packaging", label: "food and beverage packaging" }, { href: "/products/rigid", label: "custom rigid gift boxes" }, { href: "/blog/packaging-inserts-guide", label: "packaging inserts guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "custom-apparel-boxes-guide": [ { href: "/products/mailer-boxes", label: "custom mailer boxes for apparel" }, { href: "/products/rigid", label: "custom rigid gift boxes" }, { href: "/box-template-generator", label: "free box template generator" }, { href: "/samples", label: "order a packaging sample from $150" } ],
+  "custom-toy-boxes-guide": [ { href: "/products/folding-carton", label: "custom folding cartons" }, { href: "/products/box-inserts", label: "toy box inserts" }, { href: "/blog/custom-retail-boxes-guide", label: "custom retail boxes guide" }, { href: "/samples", label: "order a packaging sample from $150" } ],
 };
